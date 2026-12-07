@@ -218,8 +218,13 @@ def layout(people, edges, old, recompute):
             g.add_edge(a, b, weight=w)
         comps = sorted(nx.connected_components(g), key=lambda c: (-len(c), min(c)))
         placed, ring, angle = [], 0.0, 0.0
+        order = {p: i for i, p in enumerate(people)}
         for comp in comps:
-            sub = g.subgraph(comp)
+            # a new graph with the circles in the order of `people`: a subgraph view would keep the order
+            # of the set, which changes from run to run, and so would the positions
+            sub = nx.Graph()
+            sub.add_nodes_from(sorted(comp, key=order.get))
+            sub.add_edges_from(sorted(g.subgraph(comp).edges(data=True), key=lambda e: (order[e[0]], order[e[1]])))
             k = len(comp)
             if k == 1:
                 local = {next(iter(comp)): (0.0, 0.0)}
