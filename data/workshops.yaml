@@ -1,0 +1,74 @@
+# All ISCAS symposia (IEEE International Symposium on Circuits and Systems), held every year since 1968
+# (it began as the IEEE International Symposium on Circuit Theory). The proceedings carry no edition number;
+# here the symposium of 1968 is counted as the 1st, so n = year - 1967 (ISCAS 2026 = 59th).
+#
+# n        number of the symposium (counted from 1968, see above)
+# year     year it took place
+# dates    dates of the symposium
+# place    city and country
+# web      where dates and place were read: the dblp records of the proceedings (https://dblp.org/db/conf/iscas/)
+#          for the years dblp has, the table of past symposia in the ISCAS Organizing Guide of the IEEE Circuits and
+#          Systems Society (2026) for 1978-1998, the IEEE CAS list of conferences for 2027
+# program  the file in data/programs/ with its papers ("" = not added yet)
+# checked  true when dates and place were read on the proceedings' record or the society's own pages
+
+- {n: 1, year: 1968, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 2, year: 1969, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 3, year: 1970, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 4, year: 1971, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 5, year: 1972, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 6, year: 1973, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 7, year: 1974, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 8, year: 1975, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 9, year: 1976, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 10, year: 1977, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 11, year: 1978, dates: "May 17-19, 1978", place: "New York, NY, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 12, year: 1979, dates: "July 17-19, 1979", place: "Tokyo, Japan", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 13, year: 1980, dates: "April 28-30, 1980", place: "Houston, TX, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 14, year: 1981, dates: "April 27-29, 1981", place: "Chicago, IL, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 15, year: 1982, dates: "May 10-12, 1982", place: "Rome, Italy", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 16, year: 1983, dates: "May 2-4, 1983", place: "Newport Beach, CA, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 17, year: 1984, dates: "May 7-10, 1984", place: "Montreal, QC, Canada", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 18, year: 1985, dates: "June 5-7, 1985", place: "Kyoto, Japan", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 19, year: 1986, dates: "May 5-7, 1986", place: "San Jose, CA, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 20, year: 1987, dates: "May 4-7, 1987", place: "Philadelphia, PA, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "", checked: true}
+- {n: 21, year: 1988, dates: "June 7-9, 1988", place: "Espoo, Finland", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "iscas1988.txt", checked: true}
+- {n: 22, year: 1989, dates: "", place: "Portland, OR, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "iscas1989.txt", checked: true}
+- {n: 23, year: 1990, dates: "", place: "New Orleans, LA, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "iscas1990.txt", checked: true}
+- {n: 24, year: 1991, dates: "June 4-7, 1991", place: "Singapore", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "iscas1991.txt", checked: true}
+- {n: 25, year: 1992, dates: "May 10-13, 1992", place: "San Diego, CA, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "iscas1992.txt", checked: true}
+- {n: 26, year: 1993, dates: "May 3-6, 1993", place: "Chicago, IL, USA", web: "https://dblp.org/db/conf/iscas/", program: "iscas1993.txt", checked: true}
+- {n: 27, year: 1994, dates: "May 30 - June 2, 1994", place: "London, UK", web: "https://dblp.org/db/conf/iscas/", program: "iscas1994.txt", checked: true}
+- {n: 28, year: 1995, dates: "April 30 - May 3, 1995", place: "Seattle, WA, USA", web: "https://dblp.org/db/conf/iscas/", program: "iscas1995.txt", checked: true}
+- {n: 29, year: 1996, dates: "May 12-15, 1996", place: "Atlanta, GA, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "iscas1996.txt", checked: true}
+- {n: 30, year: 1997, dates: "June 9-12, 1997", place: "Hong Kong", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "iscas1997.txt", checked: true}
+- {n: 31, year: 1998, dates: "", place: "Monterey, CA, USA", web: "https://ieee-cas.org/files/ieeecass/2026-04/iscas-organizing-guide-2026.pdf", program: "iscas1998.txt", checked: true}
+- {n: 32, year: 1999, dates: "May 30 - June 2, 1999", place: "Orlando, FL, USA", web: "https://dblp.org/db/conf/iscas/", program: "iscas1999.txt", checked: true}
+- {n: 33, year: 2000, dates: "May 28-31, 2000", place: "Geneva, Switzerland", web: "https://dblp.org/db/conf/iscas/", program: "iscas2000.txt", checked: true}
+- {n: 34, year: 2001, dates: "May 6-9, 2001", place: "Sydney, Australia", web: "https://dblp.org/db/conf/iscas/", program: "iscas2001.txt", checked: true}
+- {n: 35, year: 2002, dates: "May 26-29, 2002", place: "Scottsdale, AZ, USA", web: "https://dblp.org/db/conf/iscas/", program: "iscas2002.txt", checked: true}
+- {n: 36, year: 2003, dates: "May 25-28, 2003", place: "Bangkok, Thailand", web: "https://dblp.org/db/conf/iscas/", program: "iscas2003.txt", checked: true}
+- {n: 37, year: 2004, dates: "May 23-26, 2004", place: "Vancouver, BC, Canada", web: "https://dblp.org/db/conf/iscas/", program: "iscas2004.txt", checked: true}
+- {n: 38, year: 2005, dates: "May 23-26, 2005", place: "Kobe, Japan", web: "https://dblp.org/db/conf/iscas/", program: "iscas2005.txt", checked: true}
+- {n: 39, year: 2006, dates: "May 21-24, 2006", place: "Kos, Greece", web: "https://dblp.org/db/conf/iscas/", program: "iscas2006.txt", checked: true}
+- {n: 40, year: 2007, dates: "May 27-30, 2007", place: "New Orleans, LA, USA", web: "https://dblp.org/db/conf/iscas/", program: "iscas2007.txt", checked: true}
+- {n: 41, year: 2008, dates: "May 18-21, 2008", place: "Seattle, WA, USA", web: "https://dblp.org/db/conf/iscas/", program: "iscas2008.txt", checked: true}
+- {n: 42, year: 2009, dates: "May 24-27, 2009", place: "Taipei, Taiwan", web: "https://dblp.org/db/conf/iscas/", program: "iscas2009.txt", checked: true}
+- {n: 43, year: 2010, dates: "May 30 - June 2, 2010", place: "Paris, France", web: "https://dblp.org/db/conf/iscas/", program: "iscas2010.txt", checked: true}
+- {n: 44, year: 2011, dates: "May 15-18, 2011", place: "Rio de Janeiro, Brazil", web: "https://dblp.org/db/conf/iscas/", program: "iscas2011.txt", checked: true}
+- {n: 45, year: 2012, dates: "May 20-23, 2012", place: "Seoul, Korea", web: "https://dblp.org/db/conf/iscas/", program: "iscas2012.txt", checked: true}
+- {n: 46, year: 2013, dates: "May 19-23, 2013", place: "Beijing, China", web: "https://dblp.org/db/conf/iscas/", program: "iscas2013.txt", checked: true}
+- {n: 47, year: 2014, dates: "June 1-5, 2014", place: "Melbourne, Australia", web: "https://dblp.org/db/conf/iscas/", program: "iscas2014.txt", checked: true}
+- {n: 48, year: 2015, dates: "May 24-27, 2015", place: "Lisbon, Portugal", web: "https://dblp.org/db/conf/iscas/", program: "iscas2015.txt", checked: true}
+- {n: 49, year: 2016, dates: "May 22-25, 2016", place: "Montreal, QC, Canada", web: "https://dblp.org/db/conf/iscas/", program: "iscas2016.txt", checked: true}
+- {n: 50, year: 2017, dates: "May 28-31, 2017", place: "Baltimore, MD, USA", web: "https://dblp.org/db/conf/iscas/", program: "iscas2017.txt", checked: true}
+- {n: 51, year: 2018, dates: "May 27-30, 2018", place: "Florence, Italy", web: "https://dblp.org/db/conf/iscas/", program: "iscas2018.txt", checked: true}
+- {n: 52, year: 2019, dates: "May 26-29, 2019", place: "Sapporo, Japan", web: "https://dblp.org/db/conf/iscas/", program: "iscas2019.txt", checked: true}
+- {n: 53, year: 2020, dates: "October 10-21, 2020", place: "virtual (planned for Seville, Spain)", web: "https://dblp.org/db/conf/iscas/", program: "iscas2020.txt", checked: true}
+- {n: 54, year: 2021, dates: "May 22-28, 2021", place: "Daegu, Korea (hybrid)", web: "https://dblp.org/db/conf/iscas/", program: "iscas2021.txt", checked: true}
+- {n: 55, year: 2022, dates: "May 27 - June 1, 2022", place: "Austin, TX, USA", web: "https://dblp.org/db/conf/iscas/", program: "iscas2022.txt", checked: true}
+- {n: 56, year: 2023, dates: "May 21-25, 2023", place: "Monterey, CA, USA", web: "https://dblp.org/db/conf/iscas/", program: "iscas2023.txt", checked: true}
+- {n: 57, year: 2024, dates: "May 19-22, 2024", place: "Singapore", web: "https://dblp.org/db/conf/iscas/", program: "iscas2024.txt", checked: true}
+- {n: 58, year: 2025, dates: "May 25-28, 2025", place: "London, UK", web: "https://dblp.org/db/conf/iscas/", program: "iscas2025.txt", checked: true}
+- {n: 59, year: 2026, dates: "May 24-27, 2026", place: "Shanghai, China", web: "https://ieee-cas.org/conference-events/society-conferences/past-conferences", program: "iscas2026.txt", checked: true}
+- {n: 60, year: 2027, dates: "June 6-9, 2027", place: "Bordeaux, France", web: "https://ieee-cas.org/conference-events/society-conferences/past-conferences", program: "", checked: true}

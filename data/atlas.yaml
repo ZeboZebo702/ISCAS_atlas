@@ -1,0 +1,27 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: iscas                      # short id, lower case; ids of papers start with it ("iscas2025:004")
+short: ISCAS
+name: IEEE International Symposium on Circuits and Systems
+edition_word: symposium        # "workshop" or "symposium" or "conference"
+repo: https://github.com/ZeboZebo702/ISCAS_atlas
+site: https://zebozebo702.github.io/ISCAS_atlas/
+intro: >-
+  Every circle is a person who wrote at least one paper at ISCAS (the IEEE International Symposium
+  on Circuits and Systems), the flagship symposium of the IEEE Circuits and Systems Society,
+  held every spring since 1968, with a thousand or more papers a year.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are authors who wrote alone at ISCAS.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles; the years dblp lacks
+  (1988-1992, 1996-1998 and some papers of other years) come from the IEEE records of the proceedings.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of ISCAS 1968-1987 (no open database has them), and sessions and session
+  chairs. Authors of the papers taken from the IEEE records are joined to a dblp person only when exactly
+  one fits; otherwise they are shown by the name as printed.
+talks_note: >-
+  The panels and keynotes that dblp lists are shown with a label and counted apart from the papers;
+  turn them off with the box “talks, panels and session chairs”. Session chairs will come later.
