@@ -1,0 +1,6 @@
+pyyaml>=6
+# only for "python3 tools/build_atlas.py --layout" (new positions of all circles)
+networkx>=3
+scipy>=1.10
+# only for "--layout" of a group of more than 20,000 people (ISCAS)
+igraph>=0.11

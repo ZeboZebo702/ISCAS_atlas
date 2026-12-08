@@ -1,0 +1,776 @@
+# ISCAS 1994
+# source: https://dblp.org/db/conf/iscas/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   + 2 items of the proceedings that dblp lacks, from OpenAlex and Crossref (IEEE DOI records, read 2026-12-07); authors not in dblp are written by name only
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
+# Left out: 0 records with no authors.
+# dblp lists this paper twice, kept once: Design of 2-D Allpass Digital Filters for Delay Equalisation
+Double Broadband Matching of a Lowpass Generator and a Lowpass Load by Equal Minima Gain Functions | Catherine Dehollain {Catherine Dehollain Dblpfexhaah}; Jacques Neirynck {Jacques Neirynck Dblpeexhjj}
+Forum: From 100 Milliwatts/MIPS to 10 Microwatts/MIPS | Eby G. Friedman {Eby G. Friedman Dblpgfxbejh}; Sung-Mo Kang {Sung-Mo Kang Dblpfhxcdib}; Eric A. Vittoz {Eric A. Vittoz Dblpijxdcji}; David J. Allstot {David J. Allstot Dblpjbxdbje}; Erik P. Harris {Erik P. Harris Dblpchxecgc}; Ran-Hong Yan {Ran-Hong Yan Dblpcixdjih}
+Novel Floating Point A/D- and D/A-Conversion Methods | Kari Kalliojärvi {Kari Kalliojärvi Dblpgjxdigf}; Jarmo Kontro {Jarmo Kontro Dblpbexfcjb}; Yrjö Neuvo {Yrjö Neuvo Dblpaixbeji}
+EDLICS: A New Relaxation-Based Electrical Circuit Simulation Technique | Jai-Cheol Lee {Jai-Cheol Lee Dblpedxbhdh}; Yu Hen Hu {Yu Hen Hu Dblpfexegef}
+Determination of Circular Arc Length and Midpoint by Hough Transform | Soo-Chang Pei {Soo-Chang Pei Dblppxsoochangpei}; Ji-Hwei Horng {Ji-Hwei Horng Dblpcbxfgba}
+Invariant Sets for General Second-Order Lowpaws Delta-Sigma Modulators with DC Inputs | Bo Zhang {Bo Zhang Dblpdgxccfj}; Montgomery Goodson {Montgomery Goodson Dblpefxcaed}; Richard Schreier {Richard Schreier Dblpccxeebh}
+Characterization of ADCs Using a Non-Iterative Procedure | Donald M. Hummels {Donald M. Hummels Dblpdexbhaa}; Fred H. Irons {Fred H. Irons Dblpgfxfdca}; R. W. Cook {R. W. Cook Dblpcgxjc}; Ioannis Papantonopoulos {Ioannis Papantonopoulos Dblpaixghaa}
+Sinusoidal Excitation on the Chua's Circuit Simulation of Limit Cycles and Chaos | Erik Lindberg {Erik Lindberg Dblpfgxdefa}
+Relaxation-Based Steady-State Analysis of Single- and Multi-Conductor Transmission Lines in Frequency Domain | Takeshi Senoo {Takeshi Senoo Dblpcfxghia}; Hiroaki Makino {Hiroaki Makino Dblpjaxgdja}; Hideki Asai {Hideki Asai Dblpdhxdjcg}
+Design of II Impedance Matching Networks | Yichuang Sun {Yichuang Sun Dblpjgxdeej}; J. Kel Fidler {J. Kel Fidler Dblpbgdxeejb}
+The Mahalanobis Distance Hough Transform with Extended Kalman Filter Refinement | Chengping Xu {Chengping Xu Dblpdaxcjjd}; Sergio A. Velastin {Sergio A. Velastin Dblpiexfhgd}
+An All-N-Logic High-Speed Single-Phase Dynamic CMOS Logic | Richard X. Gu {Richard X. Gu Dblpehxchbj}; Mohamed I. Elmasry {Mohamed I. Elmasry Dblpfjxdade}
+General Formulas for the Ideal Flat Gain in the Case of Double Broadband Matching | Catherine Dehollain {Catherine Dehollain Dblpfexhaah}; Jacques Neirynck {Jacques Neirynck Dblpeexhjj}
+Simulatikon of One-Dimensional Euler-Flow by Means of Multidimensional Wave Digital Filters | Michael Fries {Michael Fries Dblpghxecjf}
+A Two Stage Structure for High Order Multi-Bit Sigma-Delta ADC with Multiplier-less Digital Correction Logic | Baher Haroun {Baher Haroun Dblpggxbddf}; Chao Hua Wu {Chao Hua Wu Dblpafxdbfh}
+Mixed Mode Circuit Simulator SPLIT2.1 using Dynamic Network Separation and Selective Trace | Masakatsu Nishigaki {Masakatsu Nishigaki Dblpjdxgeda}; Nobuyuki Tanaka {Nobuyuki Tanaka Dblpfdxcced}; Hideki Asai {Hideki Asai Dblpdhxdjcg}
+Object Recognition with a 2-D Hough Domain | Pui-Kin Ser {Pui-Kin Ser Dblpjexbgjj}; Wan-Chi Siu {Wan-Chi Siu Dblpgbxfcad}
+A Glitch-Free Single-Phase CMOS DFF for Gigahertz Applications | Qiuting Huang {Qiuting Huang Dblpdixehab}; Robert Rogenmoser {Robert Rogenmoser Dblpihxbjff}
+Conversion Error in D/A Converters Employing Dynamic Element Matching | Paolo Carbone {Paolo Carbone Dblpahxgjie}; Ian Galtoon {Ian Galtoon Dblpdcxcfhd}
+An Analytical Least Squares Hough Transform | Marcello Fini {Marcello Fini Dblphgxdcdd}; Sergio A. Velastin {Sergio A. Velastin Dblpiexfhgd}
+Dynamic Characteristics of a Digital Transducer | Patrick A. Littlehales {Patrick A. Littlehales Dblpfdxdbai}; Christopher P. Lewis {Christopher P. Lewis Dblpdixdbad}; Steven R. Bishop {Steven R. Bishop Dblpgcxeggb}
+Inverter-based Models for Current Analysis of CMOS Logic Circuits | Abdolreza Nabavi-Lishi {Abdolreza Nabavi-Lishi Dblpdjxdifg}; Nicholas C. Rumin {Nicholas C. Rumin Dblpbhxigg}
+Circuit Model of Coupled Transmission Lines with Frequency-Dependent Transformations | Qingjian Yu {Qingjian Yu Dblpbbxdjbi}; Omar Wing {Omar Wing Dblpjexcdag}
+New CMOS Differential Logic Circuits for True-Single-Phase Pipelined Systems | Hong-Yi Huang {Hong-Yi Huang Dblpcjxgda}; Chung-Yu Wu {Chung-Yu Wu Dblpahxbaba}
+On a Fundamental Upper Limit for the Open-Circuit Resistance Measurable between any Two Terminals of a Positive Resistance Network | S. W. Drury {S. W. Drury Dblpeixccfe}; George P. H. Styan {George P. H. Styan Dblpbdxdhhf}; Gerald E. Subak-Sharpe {Gerald E. Subak-Sharpe Dblpddxgjfe}
+Chaotic Signals Generated by Digital Filter Overflow | Kristina Kutzer {Kristina Kutzer Dblpbexbcf}; Wolfgang M. Schwarz {Wolfgang M. Schwarz Dblpjdxcdfj}; Anthony C. Davies {Anthony C. Davies Dblpfaxbbei}
+Linear Phase Cosine Modulated Maximally Decimated Filter Banks with Perfect Reconstruction | Yuan-Pei Lin {Yuan-Pei Lin Dblpbbxgcgf}; P. P. Vaidyanathan {P. P. Vaidyanathan Dblpvxppvaidyanathan}
+A New Nonlinear Algorithm for the Removal of Impulse Noise from Highly Corrupted Images | Sanjit K. Mitra {Sanjit K. Mitra Dblpbexegaj}; Tian-Hu Yu {Tian-Hu Yu Dblphixeeea}
+Electro-Thermal Analysis of IC's | Krzysztof Zamlynski {Krzysztof Zamlynski Dblphgxeida}; Jan Ogrodzki {Jan Ogrodzki Dblpgjxgib}
+BiCMOS Active-Pull-Down Non-Threshold Logic Cicuits for High-Speed Low-Power Applications | Khaled M. Sharaf {Khaled M. Sharaf Dblpdbxffhb}; Mohamed I. Elmasry {Mohamed I. Elmasry Dblpfjxdade}
+Analysis of the Transient Bahviour of Unconstrained Frequency-Domain Adaptive Filters | Pius Estermann {Pius Estermann Dblphaxeggc}; August Kaelin {August Kaelin Dblpjgxjdf}
+Dynamics of a Simple Hysteresis Network | Kenya Jin'no {Kenya Jin'no Dblpgfxcjic}; Toshimichi Saito {Toshimichi Saito Dblpabxbjg}
+Hierarchical Techniques for Symbolic Analysis of Large Electronic Circuits | Shyh-Jye Jou {Shyh-Jye Jou Dblpbfxfde}; Mei-Fang Perng {Mei-Fang Perng Dblpcfxeaja}; Chauchin Su {Chauchin Su Dblpehxejgb}; C. K. Wang {C. K. Wang Dblpcaxgedd}
+Detection and Interpolation of Replacement Noise in Motion Picture Sequences Using 3D Autoregressive Nodelling | Anil C. Kokaram {Anil C. Kokaram Dblpehxcbed}; Peter J. W. Rayner {Peter J. W. Rayner Dblpibxfegi}
+Strange Behavior in Inifinite and Transfinite Networks | Armen H. Zemanian {Armen H. Zemanian Dblpfdxdaeg}
+Feedback-Controlled Enhance-Pull-Down BiCMOS for Sub-3-V Digital Circuit | Yuh-Kuang Tseng {Yuh-Kuang Tseng Dblpdjxgegi}; Kuo-Hsing Cheng {Kuo-Hsing Cheng Dblpcdxgaid}; Chung-Yu Wu {Chung-Yu Wu Dblpahxbaba}
+Decomposed Parametric Form of the State Model of a Piecewise-Linear System | Jaromír Brzobohatý {Jaromír Brzobohatý Dblpagxfgfa}; Jirí Pospísil {Jirí Pospísil Dblpaexfdij}; Zdenek Kolka {Zdenek Kolka Dblpbdxebaf}
+Symbolic Analysis of Large Analog Integrated Circuits by Approximation During Expression Generation | Francisco V. Fernández {Francisco V. Fernández Dblpfxfvffernandez}; Piet Wambacq {Piet Wambacq Dblphaxccdj}; Georges G. E. Gielen {Georges G. E. Gielen Dblphbxdbij}; Ángel Rodríguez-Vázquez {Ángel Rodríguez-Vázquez Dblpecxdjii}; Willy M. C. Sansen {Willy M. C. Sansen Dblpiixbcaa}
+Optimum Highpass Filter in Linear Phase Perfect Reconstruction QMF Bank | Kaoru Kurosawa {Kaoru Kurosawa Dblpacxdffc}; Isao Yamada {Isao Yamada Dblpigxffab}; Naonori Yamashita {Naonori Yamashita Dblpbixbbgc}; Toshiriro Komou {Toshiriro Komou Dblpcfxbbb}
+Efficient Gabor Filter Design Using Rician Output Statistics | Thomas P. Weldon {Thomas P. Weldon Dblpccxbfbf}; William E. Higgins {William E. Higgins Dblpejxcde}; Dennis F. Dunn {Dennis F. Dunn Dblpcfxcfjh}
+Equal Phase, Variable Crossover, Ladder Realizable, Diplexers using the Butterworth Polynomial | Frederick J. Winter {Frederick J. Winter Dblpgexdifd}
+Analysis of Timing Jitter in CMOS Ring Oscillators | Todd C. Weigandt {Todd C. Weigandt Dblphgxhhb}; Beomsup Kim {Beomsup Kim Dblpgcxfffc}; Paul R. Gray {Paul R. Gray Dblpgaxijj}
+Predicting Complex Chaotic Time Series via Complex Valued MLPs | Paolo Arena {Paolo Arena Dblphaxcbai}; Luigi Fortuna {Luigi Fortuna Dblpegxghgd}; Maria Gabriella Xibilia {Maria Gabriella Xibilia Dblpdfxfgje}
+Waveform Relaxation Synthesis of Distributed-Lumped Network Characteristic Models | Fung-Yuel Chang {Fung-Yuel Chang Dblpjexdedc}
+Direct Hierarchical Symbolic Transient Analysis of Linear Circuits | Scott E. Greenfield {Scott E. Greenfield Dblpfjxfiga}; Marwan M. Hassoun {Marwan M. Hassoun Dblpbfxegjf}
+A Necessary Condition for Linear Phase in Two Dimensional Perfect Reconstruction QMF Banks | Kaoru Kurosawa {Kaoru Kurosawa Dblpacxdffc}; Isao Yamada {Isao Yamada Dblpigxffab}; Masayuki Ihara {Masayuki Ihara Dblpdjxdedd}
+Three-Dimensional Linear Trajectory Filtering Using the DWT and the Mixed-Domain Approach | Michael S. Lazar {Michael S. Lazar Dblpffxbefc}; Leonard T. Bruton {Leonard T. Bruton Dblpadxdfgb}
+PLL/DLL System Noise Analysis for Low Jitter Clock Synthesizer Design | Beomsup Kim {Beomsup Kim Dblpgcxfffc}; Todd C. Weigandt {Todd C. Weigandt Dblphgxhhb}; Paul R. Gray {Paul R. Gray Dblpgaxijj}
+On Perfect-Reconstruction Allpass-Based Cosine-Modulated IIR Filter Banks | Truong Q. Nguyen {Truong Q. Nguyen Dblpcdxfifg}; Timo I. Laakso {Timo I. Laakso Dblpaexdije}; T. Engin Tuncer {T. Engin Tuncer Dblpjaxcdjj}
+A Discrete-Time Equivalent System Approach to the Periodic Response of Nonlinear Autonomous Circuits | Pere Palà-Schönwälder {Pere Palà-Schönwälder Dblpdjxbddg}; Joan M. Miró Sans {Joan M. Miró Sans Dblpdgxfafa}
+Correlation-feedback Approach to Computation of Optical Flow | J. N. Pan {J. N. Pan Dblpbcxdbga}; Yun Q. Shi {Yun Q. Shi Dblpsxyunqshi}; Chang-Qing Shu {Chang-Qing Shu Dblpiixcee}
+Analytic, Rational Approximation of square root of s | Omar Wing {Omar Wing Dblpjexcdag}
+An Approach to Integrated Numerical & Symbolic Circuit Analysis | Wlodzimierz M. Zuberek {Wlodzimierz M. Zuberek Dblpcaxcd}; Agnieszka Konczykowska {Agnieszka Konczykowska Dblpjdxgjbi}; D. Martin {D. Martin Dblpaaxbjbd}
+A New Retiming Algorithm for Circuit Design | Sven Simon {Sven Simon Dblpcixefeyb}; Ernst G. Bernard {Ernst G. Bernard Dblpjixfcba}; Matthias Sauer {Matthias Sauer Dblphexbbefyb}; Josef A. Nossek {Josef A. Nossek Dblpfaxcfag}
+A Novel Method in Compensating Random Perturbations in Eigen-Based Subspace Method | K. M. Cheung {K. M. Cheung Dblpifxggjj}; Sze-Fong Yau {Sze-Fong Yau Dblpcbxgchd}
+On the Design of a Jitter-Tolerant Synchronisation Subsystem for Optical Fibre PPM | Jaafar M. H. Elmirghani {Jaafar M. H. Elmirghani Dblpicxfacj}; Robert A. Cryan {Robert A. Cryan Dblphixecfb}
+Order of N Complexity Transform Domain Adaptive Filters | Behrouz Farhang-Boroujeny {Behrouz Farhang-Boroujeny Dblpgjxdcee}
+Time-Zone: A New Algorithm for Register Allocation in Data Path Synthesis | Ching-Chuen Jong {Ching-Chuen Jong Dblpffxdcfa}; Y. Y. H. Lam {Y. Y. H. Lam Dblpadxef}; S. S. Lim {S. S. Lim Dblpddxffhg}; T. S. Teng {T. S. Teng Dblpcexeici}
+The Multiple Input Floating Gate MOS Differential Amplifier An Analog Computational Building Block | Kewei Yang {Kewei Yang Dblpdixeecgyd}; Andreas G. Andreou {Andreas G. Andreou Dblpaxandreasgandreou}
+Design of an ASIC to Implement a New Data Tranfer Protocol for High Energy Physics | V. K. Raj {V. K. Raj Dblpbixfjij}; R. V. Idate {R. V. Idate Dblpgexdedf}; A. W. Booth {A. W. Booth Dblpbixcage}; M. Botlo {M. Botlo Dblpfdxfjfd}; J. Dorenbosch {J. Dorenbosch Dblpbfxghcc}; E. C. Milner {E. C. Milner Dblpaaxeaba}; E. M. Wang {E. M. Wang Dblpjfxijb}
+Convergence Analysis of Gradient Adaptive Algorithms for Arbitrary Inputs | Jinhui Chao {Jinhui Chao Dblpgdxjif}; Shinobu Kawabe {Shinobu Kawabe Dblpdexgede}; Shigeo Tsujii {Shigeo Tsujii Dblpdbxciag}
+Generalized Diakoptic Analysis for Large-Scale Piecewise-Linear Nonlinear Electircal Circuits | Mihai Iordache {Mihai Iordache Dblpibxfjdf}; Razvan Iordache {Razvan Iordache Dblpbjxcbaf}
+Adaptive Smart Imager for Pulse Structured Light Vision | F. Lavainne {F. Lavainne Dblpfgxggba}; Yang Ni {Yang Ni Dblphaxhhg}; Francis Devos {Francis Devos Dblpdaxedfh}; P. de Came {P. de Came Dblpcbxfhhe}
+Adaptive Volterra-DFE and Timing Recovery in Digital Magnetic Recording System | Jui-Yuan Lin {Jui-Yuan Lin Dblpaexdhad}; Che-Ho Wei {Che-Ho Wei Dblpejxdaja}
+Storage Allocation Strategies for Data Path Synthesis of ACICs | N. A. Ramakrishna {N. A. Ramakrishna Dblphixcjbj}; Magdy A. Bayoumi {Magdy A. Bayoumi Dblpbxmagdyabayoumi}
+5.8Gb/s 16: 1 Multiplexer and 1: 16 Demultiplexer Using 1.2µm BiCMOS | Jacob Midtgaard {Jacob Midtgaard Dblpidxeida}; Christer Svensson {Christer Svensson Dblpsxchristersvensson}
+Multiport Memory Based Data Path Allocation Focusing on Interconnection Optimization | Jer-Min Jou {Jer-Min Jou Dblpebxcjcf}; Ren-Der Chen {Ren-Der Chen Dblpedxbija}; Shiann-Rong Kuang {Shiann-Rong Kuang Dblpejxgifi}
+Algorithms for the Automatic Design of the Decomposed state Model of an One-Dimensional Piecewise-Linear System | Zdenek Kolka {Zdenek Kolka Dblpbdxebaf}; Jirí Pospísil {Jirí Pospísil Dblpaexfdij}
+Adaptive Video Coding using Mixed-Domain Filter Banks having Optimal-Shaped Subbands | Bo Liu {Bo Liu Dblpfixcgha}; Leonard T. Bruton {Leonard T. Bruton Dblpadxdfgb}
+Storage Enhancement Techniques for Digital Memory Based, Analog Computational Engines | Hitoshi Miwa {Hitoshi Miwa Dblpdgxdbba}; Kewei Yang {Kewei Yang Dblpdixeecgyd}; Philippe O. Pouliquen {Philippe O. Pouliquen Dblpdgxeahi}; Nagendra Kumar {Nagendra Kumar Dblpadxfjdyg}; Andreas G. Andreou {Andreas G. Andreou Dblpaxandreasgandreou}
+Symbol Timing Recovery in Digital Subscriber Loops in the Presence of Residual Echo & Impulsive Noise | Erdal Panayirci {Erdal Panayirci Dblpbhxgge}
+An Efficient VLSI Implementation of Vector-Radix 2-D DCT using Mesh-Connected 2-D Array | Kyung-Wook Shin {Kyung-Wook Shin Dblphaxhaai}; Heung-Woo Jeon {Heung-Woo Jeon Dblpagxdai}; Yong-Seum Kang {Yong-Seum Kang Dblpjaxceh}
+Wavelet-Based Time-Varying Linear System Modeling and Adaptive Filtering | Milos Doroslovacki {Milos Doroslovacki Dblpgfxefce}; Howard Fan {Howard Fan Dblpgbxehbi}
+On the Feasibility of SI for low-Power VLSI Biomedical Signal Processing | Gerson A. S. Machado {Gerson A. S. Machado Dblpbhxddbc}; Chris Toumazou {Chris Toumazou Dblptxchristofertoumazou}; Tor Sverre Lande {Tor Sverre Lande Dblphdxdbbb}
+Allocation of Multiport Memories in ASIC Data Path Synthesis | Kwangsoo Seo {Kwangsoo Seo Dblpiexejh}; Jeongyop Lee {Jeongyop Lee Dblpbdxbaja}; Moonkey Lee {Moonkey Lee Dblpgdxefff}
+A Time-Delay Differential-Algebraic Phasor Formulation of the Large Power System Dynamics | Vaithianathan Venkatasubramanian {Vaithianathan Venkatasubramanian Dblpbexceee}; Heinz Schättler {Heinz Schättler Dblpbcxddge}; John Zaborszky {John Zaborszky Dblphbxedgh}
+A 150 mW, 155 MHz phase locked loop with low jitter VCO | J. McNeill {John McNeill Dblpegxhabh}; R. Croughwell; L. DeVito; A. Gasinov
+A Power-Saving Technique for Bit-Serial DSP ASICs | Nianxiong Tan {Nianxiong Tan Dblpdbxdegf}; Sven Eriksson {Sven Eriksson Dblpcjxeegi}; Lars Wanhammar {Lars Wanhammar Dblpwxlarswanhammar}
+A Comparison of Algorithms for Least Absolute Value State Estimation in Electoric Power Networks | A. Bagchi {A. Bagchi Dblpefxcbbh}; K. A. Clements {K. A. Clements Dblpeixbcbi}; P. W. Davis {P. W. Davis Dblphcxcbig}; F. H. Maurais {F. H. Maurais Dblpfixgibe}
+Nullator-Norator Spproach for Diagnosis and Fault Prediction in Analog Circuits | Elisaveta D. Gadzheva {Elisaveta D. Gadzheva Dblpajxeijh}; Lyudmila H. Raykovska {Lyudmila H. Raykovska Dblpfaxcchc}
+DSP System Synthesis Including Variable Data Path Width | Bruce A. Johnston {Bruce A. Johnston Dblpgcxbiai}; Peter J. W. Graumann {Peter J. W. Graumann Dblpchxcbdi}; Laurence E. Turner {Laurence E. Turner Dblphixdhec}
+An Evolutionary Search Algorithm for Adaptive IIR Equalizer | Sin Chun Ng {Sin Chun Ng Dblpfixgejb}; Chi Yin Chung {Chi Yin Chung Dblpbffxhggf}; Shu Hung Leung {Shu Hung Leung Dblpefxegih}; Andrew Luk {Andrew Luk Dblpdaxeeaa}
+A Fully-Digital 2-MB/sec CMOS Data Separator | Rami Saban {Rami Saban Dblpfgxfbeg}; Avner Efendovich {Avner Efendovich Dblpebxbaae}
+Design of Novel Serial-Parallel Inner-Product Processors | Maher N. Fahmi {Maher N. Fahmi Dblpfexeajh}; Fayez El Guibaly {Fayez El Guibaly Dblpgixddh}; Sreenivasachar Sunder {Sreenivasachar Sunder Dblpeaxgjcf}; Dale J. Shpak {Dale J. Shpak Dblpdexhacc}
+On the Estimation of Bulk Delay & Length of Dispersive Region in Echo Cancellation | Simon S. F. Hau {Simon S. F. Hau Dblpeixcbc}; Yuk-Hee Chan {Yuk-Hee Chan Dblpibxgeih}; Peter C. K. Liu {Peter C. K. Liu Dblpacxdef}
+A Unified Algorithm for Estimation and Scheduling in Data Path Synthesis | Yuan Hu {Yuan Hu Dblpfbxgbcd}; Bradley S. Carlson {Bradley S. Carlson Dblpebxebca}
+Identifiability of Multichannel Linear Systems Driven by Colored Inputs and Its Application to Blidn Signal Separation | Yujiro Inouye {Yujiro Inouye Dblpfexfccc}; Boubacar Sako {Boubacar Sako Dblpefxbdja}
+A Method for Evaluating a Mapping Parameter for Power System Dynamic Stability Analysis | Hiroyuki Mori {Hiroyuki Mori Dblpdhxcchc}; Junya Kanno {Junya Kanno Dblpdfxddaa}
+A Homotopy Continuation Mapping for the Steiglitz-McBride Adaptive Algorithm | Sergio L. Netto {Sergio L. Netto Dblpnxsergiolnetto}; Panajotis Agathoklis {Panajotis Agathoklis Dblpddxeigh}
+Area-Time Analysis of Carry Lookahead Adders Using Enhanced Multiple Output Domino Logic | June Wang {June Wang Dblpdixcgid}; Zhongde Wang {Zhongde Wang Dblpacxdcbg}; Graham A. Jullien {Graham A. Jullien Dblpddxghhf}; William C. Miller {William C. Miller Dblpfgxdgab}
+ASAP: A Transistor Sizing Tool for Speed Area and Power Optimization of Static CMOS Circuits | Santanu Dutta {Santanu Dutta Dblpdexceii}; Sudip Nag {Sudip Nag Dblpaixbgif}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
+Parameter Tracking of the Poly-Phase Structure Adaptive Filtering Algorithm | Umashankar Iyer {Umashankar Iyer Dblpejxfheb}; Majid Nayeri {Majid Nayeri Dblpjaxhabc}; Hiroshi Ochi {Hiroshi Ochi Dblpcexecea}
+Closed-Loop Input Impedance of PWM Buck-Derived DC-DC Converters | Marian K. Kazimierczuk {Marian K. Kazimierczuk Dblpdgxeafd}; Robert Cravens II {Robert Cravens II Dblpcbxdbcf}; Alberto Reatti {Alberto Reatti Dblpcgxgdfh}
+Fault-Tolerant Architectures for Shared Buffer Memory Switch | Yeong-Fong Lin {Yeong-Fong Lin Dblpjfxbjej}; C. Bernard Shung {C. Bernard Shung Dblpchxfbeb}
+Fault Detection in Linear Bipolar ICs: Comparative Results Between Power Supply Current and Output Voltage Measurements | Dimitris K. Papakostas {Dimitris K. Papakostas Dblpiaxcbfc}; Alkis A. Hatzopoulos {Alkis A. Hatzopoulos Dblpifxehcd}
+Pseudo-Random Vector Compaction for Sequential Testability | Naim Ben-Hamida {Naim Ben-Hamida Dblpjexcdee}; Bozena Kaminska {Bozena Kaminska Dblpiixgfhi}; Yvon Savaria {Yvon Savaria Dblpsxyvonsavaria}
+High Level Synthesis with Testability Constraints | Naim Ben-Hamida {Naim Ben-Hamida Dblpjexcdee}; Bozena Kaminska {Bozena Kaminska Dblpiixgfhi}
+A VLSI Systolic Array Architecture for Lempel-Ziv-Based Data Compression | Bongjin Jung {Bongjin Jung Dblpgdxeefi}; Wayne P. Burleson {Wayne P. Burleson Dblpbxwaynepburleson}
+Measuring the Impulse Response of Linear Systems using an Analog Correlator | Harry W. Li {Harry W. Li Dblpfcxfedi}; Michael J. Dallabetta {Michael J. Dallabetta Dblphixgigg}; Howard B. Demuth {Howard B. Demuth Dblpicxffci}
+2-D Adaptive State-Space Digital Filters using LMS Algorithm | Mitsuji Muneyasu {Mitsuji Muneyasu Dblpcexbhbb}; Takao Hinamoto {Takao Hinamoto Dblpccxgfei}
+An Algorithm for Solving the Equations of Monotone Nonlinear Resistive Networks | Irwin W. Sandberg {Irwin W. Sandberg Dblpiaxcggg}
+A Distributed Reconfiguration Controller for Linear Array Harvest Problem: Hierarchically Quasi-Normalized Neural Approach | Sarwono Sutikno {Sarwono Sutikno Dblpgjxhje}; Mineo Kaneko {Mineo Kaneko Dblpgixghad}; Mahoki Onoda {Mahoki Onoda Dblpbdxehag}
+Performance Measurements in a Manufacturing Communication System | Célio Vinicius N. de Albuquerque {Célio Vinicius N. de Albuquerque Dblpeaxiaj}; Marcelo D. Nunes {Marcelo D. Nunes Dblpidxecib}; Otto Carlos Muniz Bandeira Duarte {Otto Carlos Muniz Bandeira Duarte Dblpbixcahh}
+A Neural Network for Blind Signal Separation | Xie-Ting Ling {Xieting Ling Dblpibxciaa}; Yih-Fang Huang {Yih-Fang Huang Dblpiixdhfe}; Ruey-Wen Liu {Ruey-Wen Liu Dblpaexddbg}
+Adaptive Impedance Matching | Anees S. Munshi {Anees S. Munshi Dblpiixcfaf}; David A. Johns {David A. Johns Dblpbixeabf}; Adel S. Sedra {Adel S. Sedra Dblpjhxeffe}
+Isolation Electromagnetically coupled DC and AC current sensor and detector | Alek Vainshtein {Alek Vainshtein Dblpvxalekvainshtein}; Igor M. Filanovsky {Igor M. Filanovsky Dblpeixeah}
+Why Cellular Automata are better than LFSRs as Built-in Self-test Generators for Sequential-type Faults | Shujian Zhang {Shujian Zhang Dblpiexdbja}; Rod Byrne {Rod Byrne Dblpahxbfbh}; Jon C. Muzio {Jon C. Muzio Dblpmxjoncmuzio}; D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}
+An Efficient Coding Technique for Multi-Transform Image Representation | Arun Ramaswamy {Arun Ramaswamy Dblpjcxdbfj}; Wasfy B. Mikhael {Wasfy B. Mikhael Dblpggxfagc}
+Approach to Simulating Acoustics in Supersonic Flow by means of Multidimensional Vector-WDFs | Gerald Hemetsberger {Gerald Hemetsberger Dblpgfxdfgg}; Roland Hellfajer {Roland Hellfajer Dblphcxfeia}
+Quantization Noise of 1-Bit Double-Loop Sigma-Delta Modulator | Ardeshir Namdar {Ardeshir Namdar Dblpeexgbcc}; Bosco H. Leung {Bosco Leung Dblpjgxbacjb}
+An Architecture for Real-Time Wavelet Image Decomposition | Roman Rumian {Roman Rumian Dblpghxcccc}
+Modular Realization of Bandstop and Bandpass FIR Digital Filters | Saed Samadi {Saed Samadi Dblpicxfedi}; Akinori Nishihara {Akinori Nishihara Dblpfgxcfch}; Nobuo Fujii {Nobuo Fujii Dblpahxcib}
+A Method of Representative Fault Selection in Digital Circuits for ATPG | Akachai Sang-In {Akachai Sang-In Dblpdhxbhhj}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}
+ASIC Design of a Generalized Covariance Matrix Processor for DOA Algorithms | Mohsin M. Jamali {Mohsin M. Jamali Dblpfexgefi}; S. Ravindranath {S. Ravindranath Dblpacxggee}; Subhash C. Kwatra {Subhash C. Kwatra Dblpghxccfa}; A. G. Eldin {A. G. Eldin Dblpecxbfbd}
+A New Strategy for Test Pattern Generation in Sequential Circuits | Beom-Ik Cheon {Beom-Ik Cheon Dblpfaxfjca}; Walter Anheier {Walter Anheier Dblpihxeeif}; Rainer Laur {Rainer Laur Dblpjexggbh}
+Calculation of Minimum Number of Registers in 2-D Discrete Wavelet Transforms Using Lapped Block Processing | Tracy C. Denk {Tracy C. Denk Dblpbaxegdg}; Keshab K. Parhi {Keshab K. Parhi Dblppxkeshabkparhi}
+Design and Implementation of Cosine-Modulated Dimensional Perfect Reconstruction FIR Filter Banks | Masaaki Ikehara {Masaaki Ikehara Dblpfaxcfgg}
+A Case Study of Mixed-Signal Integrated Circuit Testing: An Application of Current Testing Using the Upper Limit and the Lower Limit | Yukiya Miura {Yukiya Miura Dblpaexbcie}; Sachio Naito {Sachio Naito Dblpjaxfeih}; Kozo Kinoshita {Kozo Kinoshita Dblpgaxdddd}
+Studies on the Stability of Two Dimsensional Analog Nonlinear Circuits | Hari C. Reddy {Hari C. Reddy Dblpcexdja}; George S. Moschytz {George S. Moschytz Dblpjgxcfia}
+Systematic Design of Multi-Modulus/Multi-Function Residue Number System Processors | Vassilis Paliouras {Vassilis Paliouras Dblphgxfghf}; Thanos Stouraitis {Thanos Stouraitis Dblpeexdbbd}
+Two-Dimensional Sequential Array Architectures: Design for Testability Approaches | Cristiana Bolchini {Cristiana Bolchini Dblpbxcristianabolchini}; Franco Fummi {Franco Fummi Dblpfaxcaij}; Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}
+An Improved Biasing Circuit for High Input CMR Op Amps | J. Francisco Duque-Carrillo {J. Francisco Duque-Carrillo Dblpfcxdg}; Raquel Pérez-Aloe {Raquel Pérez-Aloe Dblpcaxgiec}; José M. Valverde {José M. Valverde Dblpdjxbfhe}
+A Real-Time Edge Detection ASIC Design | Mehdi N. Fesharaki {Mehdi N. Fesharaki Dblpdbxb}; Graham R. Hellestrand {Graham R. Hellestrand Dblpagxbcfd}
+Rigorous and Realistic Control of Piecewise Linear Chaos | Toshimichi Saito {Toshimichi Saito Dblpabxbjg}; Kunihiko Mitsubori {Kunihiko Mitsubori Dblpaexdfia}
+Increasing the Speed and Saving Mulitpliers in Block Parallel Digital Filters by a Linear Transformation | Markus Wintermantel {Markus Wintermantel Dblpddxghbd}; Ernst Lüder {Ernst Lüder Dblphbxhb}
+CMOS Reliability Improvements Through a New Fault Tolerant Technique | Cristiana Bolchini {Cristiana Bolchini Dblpbxcristianabolchini}; Giacomo Buonanno {Giacomo Buonanno Dblpfaxdbee}; Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}; Renato Stefanelli {Renato Stefanelli Dblpbcxdafi}
+A Simple and Robust Method for Controlling Chaotic Systems | Hervé Dedieu {Hervé Dedieu Dblpddxdjjc}; Maciej Ogorzalek {Maciej Ogorzalek Dblpcaxgeed}
+High Throughput CORDIC-Based Systolic Array Design for the Discrete Cosine Transform | Jue-Hsuan Hsiao {Jue-Hsuan Hsiao Dblpijxchif}; Liang-Gee Chen {Liang-Gee Chen Dblpfhxdccj}; Tzi-Dar Chiueh {Tzi-Dar Chiueh Dblpghxggib}; Chun-Te Chen {Chun-Te Chen Dblpaixegcd}
+A Super Fast & Memory Efficient Diagnostic Simulation Algorithm for Combinatorial Circuits | Jer-Min Jou {Jer-Min Jou Dblpebxcjcf}; Shung-Chih Chen {Shung-Chih Chen Dblpgexdeec}; Ren-Der Chen {Ren-Der Chen Dblpedxbija}
+Bit-Serial Generalized Median Filters | Barun K. Kar {Barun K. Kar Dblpgexdifb}; Khadem M. Yusuf {Khadem M. Yusuf Dblpcixfdag}; Dhiraj K. Pradhan {Dhiraj K. Pradhan Dblppxdhirajkpradhan}
+Large Bandwidth BiCMOS Operational Amplifiers for SC-Video-Applications | Gerhard Nebel {Gerhard Nebel Dblpbjgxgeee}; Ulrich Kleine {Ulrich Kleine Dblpagxeiea}; Hans-Jörg Pfleiderer {Hans-Jörg Pfleiderer Dblpjcxfcee}
+Reconfigurable Linear Feedback Register Design, Analysis & Applications | Randy E. Bolling {Randy E. Bolling Dblpbbxbbhg}; Sami A. Al-Arian {Sami A. Al-Arian Dblpggxfhjb}
+Novel Sorting Netowrk-Based Architectures for Rank Order Filters | Chaitali Chakrabarti {Chaitali Chakrabarti Dblpefxcice}; Li-Yu Wang {Li-Yu Wang Dblpiixbaij}
+Pipelined Recursive Digital Filters: Clustered Look-Ahead and Scattered Look-Ahead Techniques | KyungHi Chang {KyungHi Chang Dblpicxbecc}; Jinwoong Kim {Jinwoong Kim Dblphaxbca}
+A Redefinable Symbolic Simulation Technique to Testability Design Rules Checking | Mokhtar Hirech {Mokhtar Hirech Dblpghxgcgi}; Olivier Florent {Olivier Florent Dblpjgxbdaa}; Alain Greiner {Alain Greiner Dblpggxedej}; El Housseine Rejouan {El Housseine Rejouan Dblpgcxgcib}
+Controlling Chaotic Motions in Chua's Circuit via Tunnels | Makoto Itoh {Makoto Itoh Dblpjbxgbha}; Hiroyuki Murakami {Hiroyuki Murakami Dblpjaxgcfj}; Leon O. Chua {Leon O. Chua Dblpadxgij}
+A 50 MHz CMOS Differential Amplifier Channel for a Laser Range Finding Device | Tarmo Ruotsalainen {Tarmo Ruotsalainen Dblpagxejij}; Juha Kostamovaara {Juha Kostamovaara Dblpkxjuhakostamovaara}
+Analog Implementation of Class-IV Partial-Response Viterbi Detector | Mohammad Hossein Shakiba {Mohammad Hossein Shakiba Dblpcfgxifec}; David A. Johns {David A. Johns Dblpbixeabf}; Kenneth W. Martin {Kenneth W. Martin Dblpjfxbcah}
+Gate Level Optimisation of Primitive Operator Digital Filters using a Carry Save Decomposition | David R. Bull {David R. Bull Dblpaaxcac}; Graham Wacey {Graham Wacey Dblpfhxbiij}
+A Novel Input Differential Pair for Improved Linearity Buffer and S/H Amplifier Design | Khayrollah Hadidi {Khayrollah Hadidi Dblpaixecdb}; Gabor C. Temes {Gabor C. Temes Dblpigxdgbd}
+Associative Memory Architecture for Video Compression | Fayez M. Idris {Fayez M. Idris Dblpggxcgfd}; Sethuraman Panchanathan {Sethuraman Panchanathan Dblpdbxgfjb}
+Oscillation Fault Diagnosis for Analog Circuits based on Boundary Search with Perturbation Model | Mineo Kaneko {Mineo Kaneko Dblpgixghad}; Kazuhiro Sakaguchi {Kazuhiro Sakaguchi Dblpadxgijj}
+Modelling Sound with Chaos | Jonathan P. Mackenzie {Jonathan P. Mackenzie Dblpacxeead}; Mark B. Sandler {Mark B. Sandler Dblpsxmarkbsandler}
+Real Time Solution of Laplace equation using Analog VLSI Circuits | Jaime Ramírez-Angulo {Jaime Ramírez-Angulo Dblpecxcdhi}; Kevin Treece {Kevin Treece Dblpadxghcb}; Mark DeYong {Mark DeYong Dblphhxbfji}
+IC Implementation of Switched-Capacitor Chaotic Neuron | Yoshihiko Horio {Yoshihiko Horio Dblpicxbgc}; Ken Suyama {Ken Suyama Dblpgixegf}
+A Standardized Interface Control Unit for Heterogeneous Digital Signal Processors | Mohammad S. Khan {Mohammad S. Khan Dblpabxdjie}; Earl E. Swartzlander Jr. {Earl E. Swartzlander Jr. Dblpdfxejbb}
+VHF Fully-Differential Linearized CMOS Transconductance Element and its Applications | Stanislaw Szczepanski {Stanislaw Szczepanski Dblpbixchad}
+A New Design for A Frame Sampling Synchronizer | Jacqueline Walker {Jacqueline Walker Dblpacxdbe}; Antonio Cantoni {Antonio Cantoni Dblpdgxdahg}
+Optimal Placement of Heat Dissipating Elements | Mariusz Ziólko {Mariusz Ziólko Dblpbexgfib}
+A Comparison of Analog DFE Architectures for Disk-Drive Applications | James E. C. Brown {James E. C. Brown Dblpbgxefch}; Paul J. Hurst {Paul J. Hurst Dblpbaxeije}; Lawrence Der {Lawrence Der Dblpjaxbdii}; Iskender Agi {Iskender Agi Dblphdxecjg}
+Design of High Accuracy Video Comparator | Giuseppe Caiulo {Giuseppe Caiulo Dblpibxehed}; Franco Maloberti {Franco Maloberti Dblpcbxejgi}; Guido Torelli {Guido Torelli Dblpggxcjac}
+Current Feedback Amplifiers Based Sinusoidal Oscillators | Santiago Celma {Santiago Celma Dblpghxfjh}; Alfonso Carlosena {Alfonso Carlosena Dblpiaxeggf}; Pedro A. Martínez {Pedro A. Martínez Dblpdcxffeh}
+A Digital Fuzzy-Logic Controller with a Simple Architecture | Francisco Colodro Ruiz {Francisco Colodro Ruiz Dblpcaxbeh}; Antonio Jesús Torralba Silgado {Antonio Jesús Torralba Silgado Dblptxantoniotorralbayc}; Leopoldo García Franquelo {Leopoldo García Franquelo Dblpffxfafj}
+Nonlinear Dynamics of Chaotic Double-Loop Sigma Delta Modulation | Orla Feely {Orla Feely Dblphbxcbhc}
+Integration System as Adaptive Control System | H. Mauritz {H. Mauritz Dblpcdxcgcd}; Wolfgang Mathis {Wolfgang Mathis Dblpcexdjbc}
+Pulse-Stream Circuits for On-Chip Learning in Analogue VLSI Neural Networks | Robin Woodburn {Robin Woodburn Dblpfjxcfba}; H. Martin Reekie {H. Martin Reekie Dblpacxhff}; Alan F. Murray {Alan F. Murray Dblpfbxfcee}
+Performance of Yamakawa's Chaotic Chips and Chua's Circuits for Secure Communications | Makoto Itoh {Makoto Itoh Dblpjbxgbha}; Hiroyuki Murakami {Hiroyuki Murakami Dblpjaxgcfj}; Leon O. Chua {Leon O. Chua Dblpadxgij}
+A Class D Type High Frequency Tuned Power Amplifier with Class E Switching Conditions | Hirotaka Koizumi {Hirotaka Koizumi Dblpejxfgcg}; Minoru Iwadare {Minoru Iwadare Dblpgexfjag}; Shinsaku Mori {Shinsaku Mori Dblpdfxdeih}; Kazunaga Ikeda {Kazunaga Ikeda Dblpjhxgceg}
+Hybrid Additive Random Sampling and its Realization | K. C. Lo {K. C. Lo Dblpghxfefa}; Alan Purvis {Alan Purvis Dblpedxfeci}
+An Optically Triggered Monolithic Sample and Hold Circuit Using GaAs MESFET Technology | Richard Mason {Richard Mason Dblpjhxcicf}; John T. Taylor {John T. Taylor Dblpcbxecgb}
+Region Definition of Minimizing the Number of Switchboxes and Ordering Assignment | Jin-Tai Yan {Jin-Tai Yan Dblpdixddej}; Pei-Yung Hsiao {Pei-Yung Hsiao Dblpbjxgfd}
+High Speed Monolithic Read-Out System for High Energy Physics Experiments | Andrea Baschirotto {Andrea Baschirotto Dblpdcxebjg}; M. Bosetti {M. Bosetti Dblpbdxcdca}; Rinaldo Castello {Rinaldo Castello Dblpfixbachf}; Alberto Gola {Alberto Gola Dblpbeexdigh}; Gianluigi Ezio Pessina {Gianluigi Ezio Pessina Dblpdjxbjic}; Pier Giorgio Rancoita {Pier Giorgio Rancoita Dblpabxdeae}; M. Rattaggi {M. Rattaggi Dblpchxeagb}; M. Redaelli {M. Redaelli Dblpcjxegii}; G. Terzi {G. Terzi Dblpchxcjad}
+Approximate Computation of Signal Characteristics of On-chip RC Interconnect Trees | N. S. Nagaraj {N. S. Nagaraj Dblpchxdabe}; Paul Krivacek {Paul Krivacek Dblpdhxgfgb}; Mark Harward {Mark Harward Dblpjdxfgbb}
+Multimode Chaos in Two Coupled Chaotic Oscillators with Hard Nonlinearities | Yoshifumi Nishio {Yoshifumi Nishio Dblpjixfhab}; Akio Ushida {Akio Ushida Dblpaexdgbi}
+Analysis and Design of Low-Q and High-Q Filters Derived from Complementary Pole-Pair Filters | K. R. Pai {K. R. Pai Dblpjaxecbc}; K. V. V. Murthy {K. V. V. Murthy Dblpbhxdacc}; V. Ramachandran {V. Ramachandran Dblpfjxfhiayb}
+Designing DSP-based systems using Multiple Processor Hardware Platforms | Moe Razaz {Moe Razaz Dblpeaxdjfi}; Keith Marlow {Keith Marlow Dblpehxbgdh}
+Inverse Problem and Approximation of Fractal-like Images | Roberto Rinaldo {Roberto Rinaldo Dblphdxfihc}; Avideh Zakhor {Avideh Zakhor Dblpcixbjhe}
+Unification of Speed, Power, Area & Reliability in CMOS Tapered Buffer Design | Brian S. Cherkauer {Brian S. Cherkauer Dblpdixfabd}; Eby G. Friedman {Eby G. Friedman Dblpgfxbejh}
+Routing a Multi-Terminal Critical Net: Steiner Tree Construction in the Presence of Obstacles | Joseph L. Ganley {Joseph L. Ganley Dblpeexgbgg}; James P. Cohoon {James P. Cohoon Dblpghxeaci}
+Current Mode Integrated Filters using Wave Port Adaptors | Michael C. Layos {Michael C. Layos Dblpefxfidc}; Ioannis Haritantis {Ioannis Haritantis Dblpbgbxadgg}
+Torus Doubling and Hyperchaos in a Five Dimensional Hysteresis Circuit | Kunihiko Mitsubori {Kunihiko Mitsubori Dblpaexdfia}; Toshimichi Saito {Toshimichi Saito Dblpabxbjg}
+An Improved Wavelet-Fractal Coder | Roberto Rinaldo {Roberto Rinaldo Dblphdxfihc}; Giancarlo Calvagno {Giancarlo Calvagno Dblpbbxbihj}
+Implementation of Fast Bit-Serial Lattice Wave Digital Filters | Mark Vesterbacka {Mark Vesterbacka Dblpvxmarkvesterbacka}; Kent Palmkvist {Kent Palmkvist Dblpifxdicb}; Peter Sandberg {Peter Sandberg Dblpcexccdf}; Lars Wanhammar {Lars Wanhammar Dblpwxlarswanhammar}
+An Accurate and Matching-Free Threshold Voltage Extraction Scheme for MOS Transistors | Chong-Gun Yu {Chong-Gun Yu Dblpjgxfhf}; Randall L. Geiger {Randall L. Geiger Dblpadxejhd}
+New Algorithms in Piecewise Linear Resistive Simulation | J. Soares Augusto {J. Soares Augusto Dblpdjxbhab}; C. F. Beltrá Almeida {C. F. Beltrá Almeida Dblpifxchhc}
+Inversion of unimodular Matrices via State-Space Approach | Hung-Chou Chen {Hung-Chou Chen Dblpcaxhbg}; Fan-Ren Chang {Fan-Ren Chang Dblpcixeiif}; Gwo-Jeng Ju {Gwo-Jeng Ju Dblpicxdcb}
+Multiresolution Image Coding Using IIR Digital Filters | Q. S. Gu {Q. S. Gu Dblpbaxfaic}; M. N. S. Swamy {M. N. S. Swamy Dblpgexdca}
+Automated Placement for a Leaf Cell Generator | Dilvan de Abreu Moreira {Dilvan de Abreu Moreira Dblpijxcbba}; Les T. Walczowski {Les T. Walczowski Dblpfdxbggf}
+Design of a Mesh-Type Systolic Array Architecture for the Fast Computation of the Single Linkage Algorithm | Mohammed Y. Niamat {Mohammed Y. Niamat Dblpbjxdffi}; Mohsin M. Jamali {Mohsin M. Jamali Dblpfexgefi}; P. Y. Mohanty {P. Y. Mohanty Dblpdexdebg}
+Continuous-Time Adaptive Delay System | Shih-Chii Liu {Shih-Chii Liu Dblpbaxdgii}; Carver Mead {Carver Mead Dblpmxcarvermead}
+Floating Point Addition Errors and their Effect on the Roundoff Noise in Digital Signal Processing | Frank Hartwig {Frank Hartwig Dblpfcxijg}; Arild Lacroix {Arild Lacroix Dblpefxecih}
+An Analysis of Finite Register Length Effects on Arithmetic Codes | Shawmin Lei {Shawmin Lei Dblpdfxcfge}
+A Method for Solving Complex Linear Equation of AC Network by Interval Computation | Kohshi Okumura {Kohshi Okumura Dblphgxbfhb}; Satoru Higashino {Satoru Higashino Dblpgaxbbeh}
+Statistical Characterization and Modeling of Analog Functional Blocks | Ming Qu {Ming Qu Dblpfixedga}; M. A. Styblinski {M. A. Styblinski Dblpbcxfded}
+Analysis of Bifurcation Points of Nonlinear Resistive Circuits by Curve Tracing Method | Akio Ushida {Akio Ushida Dblpaexdgbi}
+A Low-Cost Strategy for Testing Analog Filters | Diego Vázquez {Diego Vázquez Dblpicxdbbf}; Adoración Rueda {Adoración Rueda Dblpicxffhe}; José L. Huertas {José L. Huertas Dblphxjoseluishuertas}
+A Current Mode Analog Circuits for Tent Maps Using Piecewise Linear Functions | J. T. Bean {J. T. Bean Dblpffxhia}; Peter J. Langlois {Peter J. Langlois Dblphjxffda}
+A Programmable Image Processing System using FPGA | Shing-Chow Chan {Shing-Chow Chan Dblpgaxgifj}; H. O. Ngai {H. O. Ngai Dblpajxehja}; Ka-Leung Ho {Ka-Leung Ho Dblpedxdhfj}
+Near-Lossless Compression of Continuous-Tone Still Images Using Fuzzy Logic Notions and the Binary Arithmetic Coder (Q-Coder) | John Ant. Hallas {John Ant. Hallas Dblphdxdfbb}; Michael K. Birbas {Michael K. Birbas Dblpdgxegh}; Alexios N. Birbas {Alexios N. Birbas Dblpfbxddgh}; John C. Kikidis {John C. Kikidis Dblpdhxdcjd}; Constantinos E. Goutis {Constantinos E. Goutis Dblpgxcostasegoutis}
+Stochastic Interpolation Model Scheme for Statistical Circuit Design | Jin-Qin Lu {Jin-Qin Lu Dblpdjxbbci}; Kimihiro Ogawa {Kimihiro Ogawa Dblpaaxhda}; Takehiko Adachi {Takehiko Adachi Dblpfcxcgbg}; Andrzej J. Strojwas {Andrzej J. Strojwas Dblpccxiga}
+Conditions for Hurwitz Stability of Interval Matrices | Ezra Zeheb {Ezra Zeheb Dblpghxfifg}
+High Speed FIR-Filter Architectures with Scalable Sample Rates | Martin Vaupel {Martin Vaupel Dblpggxcbai}; Heinrich Meyr {Heinrich Meyr Dblphcxbjjj}
+The Huber Concept in Device Modeling, Circuit Diagnosis and Design Centering | John W. Bandler {John W. Bandler Dblpjgxgceg}; S. H. Chen {S. H. Chen Dblpehxejbe}; R. M. Biernacki {R. M. Biernacki Dblpiaxeccd}; Kim Halskov Madsen {Kim Halskov Madsen Dblpehxejdd}
+Is it Possible to achieve a Teraflop/s on a chip? From High Performance Algorithms to Architectures | Francky Catthoor {Francky Catthoor Dblpgbxddac}; Ed F. Deprettere {Ed F. Deprettere Dblpijxgbfe}; Yu Hen Hu {Yu Hen Hu Dblpfexegef}; Jan M. Rabaey {Jan M. Rabaey Dblprxjmrabaey}; Heinrich Meyr {Heinrich Meyr Dblphcxbjjj}; Lothar Thiele {Lothar Thiele Dblptxlotharthiele}
+The Determination of the Searching Sequence for VQ Encoding | Yuk-Hee Chan {Yuk-Hee Chan Dblpibxgeih}; Wan-Chi Siu {Wan-Chi Siu Dblpgbxfcad}
+Hybrid Algorithm for the Computation of the Matrix Polynomial using a Fractal Number System | Vassil S. Dimitrov {Vassil S. Dimitrov Dblpacxgjea}; Todor Cooklev {Todor Cooklev Dblpcxtodorcooklev}
+A Variable Dimension Newton Method | S. W. Ng {S. W. Ng Dblpccxdih}
+High Sample Rate Architectures for Block Adaptive Filters | Srikanth Karkada {Srikanth Karkada Dblpfaxehai}; Chaitali Chakrabarti {Chaitali Chakrabarti Dblpefxcice}; Andreas Spanias {Andreas Spanias Dblpdixejgj}
+A New Approach to Design A-Stabel Linear Multistep Integration Algorithms | Thomas Felderhoff {Thomas Felderhoff Dblpedxhbe}
+Lossy Transmission Line Response via Numerical Laplace Transform Inversion | Ivan A. Maio {Ivan A. Maio Dblphdxcffg}; Flavio G. Canavero {Flavio G. Canavero Dblpiixcejf}
+Statistical Constrained Optimization of Analog CMOS Circuits using Empirical Performance Models | Hua Su {Hua Su Dblphcxgcic}; Christopher Michael {Christopher Michael Dblpgcxgab}; Mohammed Ismail {Mohammed Ismail Dblpfaxfejjyb}
+Image Coding Using Vector Filter Bank and Vector Quantization | John Wus {John Wus Dblpcgxfgg}; Weiping Li {Weiping Li Dblphhxehei}; Ya-Qin Zhang {Ya-Qin Zhang Dblpajxcbih}
+A Current-Mode DTCNN Universal Chip  | Hubert Harrer {Hubert Harrer Dblpedxejcg}; Josef A. Nossek {Josef A. Nossek Dblpfaxcfag}; Tamás Roska {Tamás Roska Dblpjcxcfdc}; Leon O. Chua {Leon O. Chua Dblpadxgij}
+A New Blocking Scheme for Transform Coding of Multidimensional Signals | Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+On Optimal Convergence Factor for IIR Adaptive Filters | Juan E. Cousseau {Juan E. Cousseau Dblphexgaca}; Paulo S. R. Diniz {Paulo S. R. Diniz Dblpjhxhaag}
+Application of the Piecewise Ellipsoidal Approximation Technique to Design Centering | Leszek J. Opalski {Leszek J. Opalski Dblpbaxchde}; Jacek Wojciechowski {Jacek Wojciechowski Dblpihxhaac}
+Multi-Parameter Homotopy Methods for Finding Periodic Solutions of Nonlinear Circuits | Denise Wolf {Denise Wolf Dblpdaxhacb}; Seth Sanders {Seth Sanders Dblpbdbxfehb}
+On the Double Biliniear Transformation and Nonessential Singularities of the Second Kind at Infinity | Sandra A. Yost {Sandra A. Yost Dblpfhxjfca}; Peter H. Bauer {Peter H. Bauer Dblpjixgedb}; Kasyapa Balemarthy {Kasyapa Balemarthy Dblpdjxeghc}
+Tree-Structure Architecture and VLSI Implementation for Vector Quantization Algorithms | Chung-Wei Ku {Chung-Wei Ku Dblpbdxffj}; Liang-Gee Chen {Liang-Gee Chen Dblpfhxdccj}; Tzi-Dar Chiueh {Tzi-Dar Chiueh Dblpghxggib}; Her-Ming Jong {Her-Ming Jong Dblpfixeaia}
+State Models of 2D Positive Systems | Ettore Fornasini {Ettore Fornasini Dblpcexfhdd}; Maria Elena Valcher {Maria Elena Valcher Dblpejxdhhc}
+VAMP: A Hierarchical Framework for Design for Manufacturability | Morie E. Malowany {Morie E. Malowany Dblpijxgdhd}; Gordon W. Roberts {Gordon W. Roberts Dblpacxccia}; Vinod K. Agarwal {Vinod K. Agarwal Dblpcfxdejc}
+Fault Tolerant Adaptive Filter Structure Based on the Generalized Subband Decomposition of FIR Filters | Mariane R. Petraglia {Mariane R. Petraglia Dblpedxgbgi}; Sanjit K. Mitra {Sanjit K. Mitra Dblpbexegaj}
+Low-Power Time-to-digital and Digital-to-time Converters for Novel Implementation of Telecommunication Building Blocks | Timo Rahkonen {Timo Rahkonen Dblphjxfhac}; Juha Kostamovaara {Juha Kostamovaara Dblpkxjuhakostamovaara}
+Optimization of Distributed Parameter Systems with a Combined Statisitcal-Deterministic Method | Joerg Schaepperle {Joerg Schaepperle Dblpcjxcage}; Ernst Lüder {Ernst Lüder Dblphbxhb}
+A 16x16-bit Static CMOS Wave-Pipelined Multiplier | Fabian Klass {Fabian Klass Dblpcfxeaae}; Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}; Ad J. van de Goor {Ad J. van de Goor Dblpagxgdii}
+A CAD Environment for Performance and Yield Driven Circuit Design Employing Electromagnetic Field Simulators | John W. Bandler {John W. Bandler Dblpjgxgceg}; R. M. Biernacki {R. M. Biernacki Dblpiaxeccd}; S. H. Chen {S. H. Chen Dblpehxejbe}; P. A. Grobelny {P. A. Grobelny Dblpdaxbjhc}
+On Multidimensional Linear Phase Perfect Reconstruction Filter Banks | Sankar Basu {Sankar Basu Dblpjdxecei}; Han-Mook Choi {Han-Mook Choi Dblpeaxecaj}
+Hybrid Multivariate Marginal Median Filters | Kari-Pekka Estola {Kari-Pekka Estola Dblphgxccff}; Risto Suoranta {Risto Suoranta Dblpejxcdb}
+A New Digital Filter Structure Generated by the Schwarz Matrix Form | Apostolos Kanellakis {Apostolos Kanellakis Dblpcjdxcehg}; Panajotis Agathoklis {Panajotis Agathoklis Dblpddxeigh}
+Adaptive Control of Sampling Rate Using a Local Time-Domain Sampling Theorem | Philip E. Luft {Philip E. Luft Dblpcfxbfja}; Timo I. Laakso {Timo I. Laakso Dblpaexdije}
+High-Throughput Data Compressor Designs Using Content Addressable Memory | Ren-Yang Yang {Ren-Yang Yang Dblphhxeaj}; Chen-Yi Lee {Chen-Yi Lee Dblpijxbeib}
+IC Variability Minimization using a New Cp and Cpk Based Variability/Performance Measure | Syed A. Aftab {Syed A. Aftab Dblpcaxdici}; M. A. Styblinski {M. A. Styblinski Dblpbcxfded}
+A BICMOS Limiting Amplifier for SONET OC-3 | Chen-Yi Huang {Chen-Yi Huang Dblpiixcaee}; Yung-Chow Peng {Yung-Chow Peng Dblpgdxgcib}; Chrong-Kuang Wang {Chrong-Kuang Wang Dblpbfxffd}
+Design and Characterization of an Integrated Optical Switch Driver Circuit | P. Debie {P. Debie Dblpidxdaac}; R. Coppoolse {R. Coppoolse Dblphbxeidg}; K. De Kesel {K. De Kesel Dblpbexeegj}; Peter Van Daele {Peter Van Daele Dblpfcxeibe}; Jan Vandewege {Jan Vandewege Dblpdaxgcaj}; Luc Martens {Luc Martens Dblpdbxcifj}
+Iterative Waveform Relaxation Bounds for General RC Circuits | Corneliu A. Marinov {Corneliu A. Marinov Dblpebxgbbb}; Jukka-Pekka Santanen {Jukka-Pekka Santanen Dblpgjxcgch}
+A Fast Two-Dimensional Quasi-Newton Adaptive Filter | Jeffrey C. Strait {Jeffrey C. Strait Dblpbjxiic}; W. Kenneth Jenkins {W. Kenneth Jenkins Dblpcixfhdj}
+Synchronous Traffic to Asynchronous Switch-Fabric Shaper | Karel Adriaensen {Karel Adriaensen Dblpdcxbfac}; Pascal Roobrouck {Pascal Roobrouck Dblpjgxejbi}
+Microstrip Implementation of Optimal Pulse Position Modulation Pre-detection Fitlers | Robert A. Cryan {Robert A. Cryan Dblphixecfb}; A. Hussain {A. Hussain Dblphjxbfac}; T. Hartley {T. Hartley Dblpidxfhhh}
+Modular Approach for Analog VLSI Fuzzy Control Implementation and Piecewise Linear Approximation | Jaime Ramírez-Angulo {Jaime Ramírez-Angulo Dblpecxcdhi}
+Power Oscillator Design: Class E | Kim Fung Tsang {Kim Fung Tsang Dblpdjxbeec}; G. B. Morgan {G. B. Morgan Dblpeixdegh}; Peter C. L. Yip {Peter C. L. Yip Dblpaixfhaj}; Wing Shing Chan {Wing Shing Chan Dblpjixgfee}
+Improved Methods for the Design of 1-D and 2-D QMF Banks | Hua Xu {Hua Xu Dblpdbxebbe}; Wu-Sheng Lu {Wu-Sheng Lu Dblpgjxfidh}; Andreas Antoniou {Andreas Antoniou Dblpehxcbfa}
+Worst Case Design of Digital Integrated Circuits | J. C. Zhang {J. C. Zhang Dblpgdxgced}
+A Low-Power and Low-Complexity DCT/IDCT VLSI Architecture Based On Backward Chebyshev Recursion | An-Yeu Wu {An-Yeu Wu Dblpjexccde}; K. J. Ray Liu {K. J. Ray Liu Dblpgixdbgd}
+On the Design of Stabilizing Control for Structured Uncertain Singularly perturbed Systems | B. Bandyopadhyay {B. Bandyopadhyay Dblpgexefhi}; Jayalekshmi Nair {Jayalekshmi Nair Dblpgixbejc}; M. C. Srisailam {M. C. Srisailam Dblpcgxcccd}
+Implementation and Performance Considerations for a PPM Correlator-synchroniser | Jaafar M. H. Elmirghani {Jaafar M. H. Elmirghani Dblpicxfacj}; Robert A. Cryan {Robert A. Cryan Dblphixecfb}
+Generation of Signals in a Buck Converter with Sliding Mode Contol | Enric Fossas {Enric Fossas Dblpjjxgjjf}; Josep M. Olm {Josep M. Olm Dblpgbxdeig}
+A Floorplanner driven by Structural & Timing Constraints | Abdelhakim Safir {Abdelhakim Safir Dblpjixhhd}; Baher Haroun {Baher Haroun Dblpggxbddf}; Krishnaiyan Thulasiraman {Krishnaiyan Thulasiraman Dblpchxffci}
+A New Approach to the Design of Three-Channel Perfect-Reconstruction Linear-Phase FIR Filter Banks | Parviz Saghizadeh {Parviz Saghizadeh Dblphbxddfd}; Alan N. Willson Jr. {Alan N. Willson Jr. Dblpwxalannwillsonjr}
+Virtual Hardware and the Limits of Computational Speed-up | Osama T. Albaharna {Osama T. Albaharna Dblpdfxejbe}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}; Thomas J. Clarke {Thomas J. Clarke Dblpgdxcfgj}
+A New Approach to Floorplan Area Optimization: To Slice or not to Slice? | Cheng-Hsi Chen {Cheng-Hsi Chen Dblpbjxddde}; Ioannis G. Tollis {Ioannis G. Tollis Dblpffxfeii}
+Sign Haar Transform | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Susanto Rahardja {Susanto Rahardja Dblpjixdade}
+A Fast Adaptive RAM-based Decision Feedback Equalizer for Partial-Response Nonlinear Recording Channels | H. C. Hwang {H. C. Hwang Dblpaixdbbd}; C. H. Wei {C. H. Wei Dblpbaxfdab}
+An Approach to Testability Improvement of Mixed-Signal Boards | José Silva Matos {José Silva Matos Dblpcexddc}; João Canas Ferreira {João Canas Ferreira Dblpfcxfhje}; Ana C. Leão {Ana C. Leão Dblpgbxgbh}; José Machado da Silva {José Machado da Silva Dblphexgdhj}
+Spectra of Graphs with Circulant Blocks and their Applications | Jacek Wojciechowski {Jacek Wojciechowski Dblpihxhaac}; Jirí Vlach {Jirí Vlach Dblphcxfbib}
+Forum: Wave-pipelining: Is it Practical? | Wayne P. Burleson {Wayne P. Burleson Dblpbxwaynepburleson}; Leonard W. Cotten {Leonard W. Cotten Dblpjcxbjfg}; Fabian Klass {Fabian Klass Dblpcfxeaae}; Maciej J. Ciesielski {Maciej J. Ciesielski Dblpcxmjciesielski}
+Maximally Continuous Windows | Magdy T. Hanna {Magdy T. Hanna Dblpifxbaag}
+Design and Simulation of Nonlinear Switched Capacitor Autonomous Circuits Containing Nonlinear Active Resistor | Xing Dong Jia {Xing Dong Jia Dblpfcxdeed}; Richard M. M. Chen {Richard M. M. Chen Dblphdxcbfi}
+A Floorplanning Method with Topological Constraint Manipulation | Tetsushi Koide {Tetsushi Koide Dblpjaxdbcf}; Yoshinori Katsura {Yoshinori Katsura Dblpfaxeaij}; Katsumi Yamatani {Katsumi Yamatani Dblpecxdbjg}; Shin'ichi Wakabayashi {Shin'ichi Wakabayashi Dblpdaxbfhg}; Noriyoshi Yoshida {Noriyoshi Yoshida Dblpbixceh}
+A Set of Youla's Equivalent Constraints on Broadband Matching | Jin-Liang Wan {Jin-Liang Wan Dblpghxegj}; Wai-Kai Chen {Wai-Kai Chen Dblpfdxjgd}
+Design of a Fast Sequential Decoding Algorithm Based on Dynamic Searching Strategy | Wen-Wei Yang {Wen-Wei Yang Dblpdjxgdbd}; Li-Fu Jeng {Li-Fu Jeng Dblpahxfjcg}; Chen-Yi Lee {Chen-Yi Lee Dblpijxbeib}
+The Chip Design of A 32-b Logarithmic Number System | Sheng-Chieh Huang {Sheng-Chieh Huang Dblpjdxdbfj}; Liang-Gee Chen {Liang-Gee Chen Dblpfhxdccj}; Thou-Ho Chen {Thou-Ho Chen Dblpcgxdcaj}
+Interior Point Methods for Placement | P. Chin {P. Chin Dblpbfxjid}; Anthony Vannelli {Anthony Vannelli Dblpacxcbcb}
+Application Specific Memories for ATM Packet Switching | Alex G. Dickinson {Alex G. Dickinson Dblpicxddjf}; Chris J. Nicol {Chris J. Nicol Dblpacxeade}; Sailesh K. Rao {Sailesh K. Rao Dblpffxgde}; Mehdi Hatamian {Mehdi Hatamian Dblpbfixdieb}
+Multirate Operations for Exact Interpolation and Iterative Subdivision Schemes | Cormac Herley {Cormac Herley Dblpefxbedh}
+Theory of Information Network - Properties of Minimum Response Time Network | Hitoshi Watanabe {Hitoshi Watanabe Dblphfxdcbd}
+HD and IMD Prediction Techniques for Active Filters | X. Zeng {X. Zeng Dblpdgxgjf}; P. Bowron {P. Bowron Dblphhxcada}; A. A. Muhieddine {A. A. Muhieddine Dblpihxdffc}
+On the Reduction of Recorder Buffer Size for Discrete Fourier Transform Processor Design | Wen-Zen Shen {Wen-Zen Shen Dblpjdxfcba}; Yi-Hsin Tao {Yi-Hsin Tao Dblpgaxggbf}; Lan-Rong Dung {Lan-Rong Dung Dblpgaxcdgd}
+Explicit Circuit Models of Multi-Dimensional Piecewise-Linear Networks | Jaromír Brzobohatý {Jaromír Brzobohatý Dblpagxfgfa}; Jirí Pospísil {Jirí Pospísil Dblpaexfdij}; Stanislav Hanus {Stanislav Hanus Dblpicxegbb}
+Equalizer and Crosstalk Compensation Filters for DFT Polyphase Transmultiplexer Filter Banks | Norbert J. Fliege {Norbert J. Fliege Dblpjaxeeag}; Günter Rösel {Günter Rösel Dblpfgxfidh}
+The Dynamic Locking Heuristic - A New Graph Partitioning Algorithm | Achim G. Hoffmann {Achim G. Hoffmann Dblphxachimghoffmann}
+On Three-Way Graph Partitioning | Yoko Kamidoi {Yoko Kamidoi Dblpdaxfbi}; Shin'ichi Wakabayashi {Shin'ichi Wakabayashi Dblpdaxbfhg}; Noriyoshi Yoshida {Noriyoshi Yoshida Dblpbixceh}
+Formulation of Multirate Filter Design as an Approximation Problem | Ram G. Shenoy {Ram G. Shenoy Dblpfexbaibf}
+Circuit Synthesis of Clock Distribution Networks Based on Non-Zero Clock Skew | José Luis Neves {José Luis Neves Dblpgixgaad}; Eby G. Friedman {Eby G. Friedman Dblpgfxbejh}
+Fuzzy Partitioning applied to VLSI-Floorplanning and Placement | Carsten F. Ball {Carsten F. Ball Dblpgjxecjj}; Peter V. Kraus {Peter V. Kraus Dblpecxgied}; Dieter A. Mlynski {Dieter A. Mlynski Dblpbjxbibg}
+Design of Fuzzy Filters by Genetic Algorithms | Riccardo Caponetto {Riccardo Caponetto Dblpcbxfaaj}; Luigi Fortuna {Luigi Fortuna Dblpegxghgd}; C. Vinci {C. Vinci Dblpjcxbicb}
+Model-Assisted Coding of Video Teleconferencing Sequences at Low Bit Rates | Alexandros Eleftheriadis {Alexandros Eleftheriadis Dblpadxeiig}; Arnaud E. Jacquin {Arnaud E. Jacquin Dblpiexbihf}
+Exact Deteministic and Stochastic Analysis of Multirate Systems with Application to Fractional Sampling Rate Alteration | Ute Petersohn {Ute Petersohn Dblpgcxghec}; Horst Unger {Horst Unger Dblpifxbacc}; Norbert J. Fliege {Norbert J. Fliege Dblpjaxeeag}
+Application of Passive Nonlinear Network Concept in Digital Signal Processing | P. A. Ramamoorthy {P. A. Ramamoorthy Dblpbhxgfdf}; Aleksandar Zavaljevski {Aleksandar Zavaljevski Dblpeixgbdc}
+High Performance CMOS Macromodule Layout Synthesis | Jaewon Kim {Jaewon Kim Dblpaaxejdg}; Sung-Mo Kang {Sung-Mo Kang Dblpfhxcdib}; Sachin S. Sapatnekar {Sachin S. Sapatnekar Dblpsxsachinssapatnekar}
+Finite State Vector Quantization with Multi-Path Tree Search Strategy for Image/Video Coding | Shih-Chou Juan {Shih-Chou Juan Dblpgjxehci}; Yen-Jean Chao {Yen-Jean Chao Dblpdixdebc}; Chen-Yi Lee {Chen-Yi Lee Dblpijxbeib}
+Nonuniform Sampling of Signals & Applications | Ram G. Shenoy {Ram G. Shenoy Dblpfexbaibf}
+Twin-Chaos - Simultaneous Asynchronous Oscillations of Chaos | Katsunori Suzuki {Katsunori Suzuki Dblpifxehjj}; Yoshifumi Nishio {Yoshifumi Nishio Dblpjixfhab}; Shinsaku Mori {Shinsaku Mori Dblpdfxdeih}
+A Stochastic Reward & Punishment Neural Network Algorithm for Circuit Bipartitioning | M. Kemal Unaltuna {M. Kemal Unaltuna Dblpghxccbh}; Vijay Pitchumani {Vijay Pitchumani Dblphbxdaea}
+An Approximation Algorithm for the Legal Firing Sequence Problem of Petri Nets | Masahiro Yamauchi {Masahiro Yamauchi Dblpefxdeg}; Toshimasa Watanabe {Toshimasa Watanabe Dblpfdxbgei}
+Efficient Algorithms for Two and Three-Layer Over-the-Cell Channel Routing | Paul-Waie Shew {Paul-Waie Shew Dblpiixdbcd}; Jin-Tai Yan {Jin-Tai Yan Dblpdixddej}; Pei-Yung Hsiao {Pei-Yung Hsiao Dblpbjxgfd}; Yong-Ching Lim {Yong-Ching Lim Dblpibxdfaa}
+The Generalized Bilinear System: a Class of Nonlinear Discrete Systems | Tamal Bose {Tamal Bose Dblphfxbehd}; Kyung Sub Joo {Kyung Sub Joo Dblpicxbfji}
+Exact Reconstruction Filter Banks Using Cosine Modulation: Matrix Formalization for Arbitrary Length Prototype Filters | Christine Guillemot {Christine Guillemot Dblpeaxbjfb}; Patrice Onno {Patrice Onno Dblpggxfeih}
+Training Recursive Structures for Weighted Order Statistic Filtering | Lori Lucke {Lori Lucke Dblpebxeggh}; Randall A. Kroenke {Randall A. Kroenke Dblpgaxehcc}
+Low Power Circuit Techniques for Generating Kilovolt "Staircase" Waveforms | John McNeill {John McNeill Dblpegxhabh}
+A New Approach of Fractional-Dimension Based Module Clustering for VLSI Layout | Masahiko Toyonaga {Masahiko Toyonaga Dblpbhxdjej}; Shih-Tsung Yang {Shih-Tsung Yang Dblpgbxgcda}; Toshiro Akino {Toshiro Akino Dblpbfxdicg}; Isao Shirakawa {Isao Shirakawa Dblpfixhaad}
+An Efficient Four Layer Over-the-Cell Router | Sreekrishna Madhwapathy {Sreekrishna Madhwapathy Dblpdfxgiec}; Naveed A. Sherwani {Naveed A. Sherwani Dblpifxciij}; Siddharth Bhingarde {Siddharth Bhingarde Dblpfbxcfgh}; Anand Panyam {Anand Panyam Dblphfxidi}
+Improved Two-Layer Coding Schemes for Motion Picture Sequences | Shang-Pin Chang {Shang-Pin Chang Dblpbcxchi}; Tsorng-Yang Mei {Tsorng-Yang Mei Dblpcdxgedg}; Hsueh-Ming Hang {Hsueh-Ming Hang Dblpjbxdbba}
+Automatic Functional Cell Generation in the Sea-of-Gates Layout Style | Yhonkyong Choi {Yhonkyong Choi Dblpdcxbghh}; Juhyun Lee {Juhyun Lee Dblphexcej}; Chong S. Rim {Chong S. Rim Dblpcaxdfcd}
+On Estimation of Nonlinear Systems by Nonparametric Techniques | Adam Krzyzak {Adam Krzyzak Dblpkxadamkrzyzak}; Rolf Unbehauen {Rolf Unbehauen Dblpiaxgijb}
+Context-Dependent Modeling in Alphabet Recognition | Philipos C. Loizou {Philipos C. Loizou Dblpbfxeeaa}; Andreas Spanias {Andreas Spanias Dblpdixejgj}
+Distortion Compensation of Multi-Mesfet Circuits | D. R. Webster {D. R. Webster Dblphixdahf}; David G. Haigh {David G. Haigh Dblpgixgcac}; Anthony E. Parker {Anthony E. Parker Dblpeaxcbfi}
+Comparative Analysis of New CMOS Leaf Cells for OTC Routing | Pramod Anne {Pramod Anne Dblpijxeejh}; Aditya Reddy {Aditya Reddy Dblpaixefgd}; Naveed A. Sherwani {Naveed A. Sherwani Dblpifxciij}; Anand Panyam {Anand Panyam Dblphfxidi}; Siddharth Bhingarde {Siddharth Bhingarde Dblpfbxcfgh}
+A Maximum Clique Derivation Algorithm for Simplification of Incompletely Specified Machines | Masaki Hashizume {Masaki Hashizume Dblpajxffca}; Takeomi Tamesada {Takeomi Tamesada Dblpjbxchih}; Akio Sakamoto {Akio Sakamoto Dblpbaxbefd}
+Development of a Cinfinty-Continuous Small-Signal Model for a MOS Transistor | Benjamín Iñíguez {Benjamín Iñíguez Dblpbhxgdge}; Eugenio García-Moreno {Eugenio García-Moreno Dblpdbxbcaj}
+Iterative Signal Extrapolation Algorithms with Wavelets | Li-Chien Lin {Li-Chien Lin Dblpghxdiaj}; C.-C. Jay Kuo {C.-C. Jay Kuo Dblpkxccjaykuo}
+A Partitioning-based Method to Determine the Uniqueness of the DC Operating Points of Transistor Circuits | Arturo Sarmiento-Reyes {Arturo Sarmiento-Reyes Dblpiaxggee}; Jan Davidse {Jan Davidse Dblpbgxjie}; Eduard Kleihorst {Eduard Kleihorst Dblpihxdeie}; Arthur H. M. van Roermund {Arthur H. M. van Roermund Dblpggxceca}
+On the Coding Gain of Wavelet Transforms | Eduardo A. B. da Silva {Eduardo A. B. da Silva Dblpsxeduardoabdasilva}; Mohammed Ghanbari {Mohammed Ghanbari Dblpgxmohammedghanbari}
+Logic Value Assignment Contribution to Testability Analysis | H. J. Kadim {H. J. Kadim Dblpcjxeibg}; G. E. Taylor {G. E. Taylor Dblpbfxciah}
+The Optimisation of Multiplier-Free Directed Graphs: an Approach using Genetic Algorithms | David R. Bull {David R. Bull Dblpaaxcac}; Alexis Aladjidi {Alexis Aladjidi Dblpjgxdecg}
+The Heaviside Tehory of Lumped Circuits and Differential Systems Based on Causality | Artice M. Davis {Artice M. Davis Dblpbjxddab}
+Efficient Algorithms for the Calculation of Arithmetic Spectrum from OBDD & Synthesis of OBDD from Arithmetic Spectrum for Incompletely Specified Boolean Functions | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Chip-Hong Chang {Chip-Hong Chang Dblpjfxbdh}
+On the Geometrical Structure of Network Equations | Steffen Paul {Steffen Paul Dblpfhxdej}; Knut Hüper {Knut Hüper Dblphjxgabj}; Josef A. Nossek {Josef A. Nossek Dblpfaxcfag}
+Very Low Bit Rate Segmented Video Coding for Visual Telephony | K. W. Sum {K. W. Sum Dblpegxgfj}; Ross D. Murch {Ross D. Murch Dblpmxrossdmurch}
+Improving the Testability of VLSI Circuits through Partitioning | Sami A. Al-Arian {Sami A. Al-Arian Dblpggxfhjb}; Randy E. Bolling {Randy E. Bolling Dblpbbxbbhg}
+Error Accumulation of Repetitive Image Coding | Shih-Fu Chang {Shih-Fu Chang Dblpcxshihfuchang}; Alexandros Eleftheriadis {Alexandros Eleftheriadis Dblpadxeiig}
+Cupland - A Behavioral Level Description Compiler for Designing of PLD/EPLD-Based Systems | Stanislaw Deniziak {Stanislaw Deniziak Dblphhxfeah}; Krzysztof Sapiecha {Krzysztof Sapiecha Dblpbcxegfh}
+A Realization Method of the Transfer Functions Containing Variable Parameter | Atsushi Kawakami {Atsushi Kawakami Dblphgxfehd}
+Jitter in Ring Oscillators | John McNeill {John McNeill Dblpegxhabh}
+The PBF of One Weight Weighted Median Filters | Tong Sun {Tong Sun Dblpjjxfaiiyc}; Moncef Gabbouj {Moncef Gabbouj Dblpaixgfjh}; Yrjö Neuvo {Yrjö Neuvo Dblpaixbeji}
+VLSI Architectures for Computing Exponentiations, Multiplicative Inverses, and Divisions in GF(2m) | Shyue-Win Wei {Shyue-Win Wei Dblpedxceea}
+A Semi-Analytical Procedure to Describe Lossless Two-Ports with Mixed Lumped and Distributed Elements | Ahmet Aksen {Ahmet Aksen Dblpfdxbidi}; B. Siddik Yarman {B. Siddik Yarman Dblpjaxdica}
+Scheduling of Signal Transition Graphs under Timing Constraints | Uwe F. Baake {Uwe F. Baake Dblpiaxebfa}; Sorin A. Huss {Sorin A. Huss Dblphxsorinahuss}
+The Wavelet Scalar Quantization Compression Standard for Digital Fingerprint Images | Jonathan N. Bradley {Jonathan N. Bradley Dblphbxbcai}; Christopher M. Brislawn {Christopher M. Brislawn Dblpdfxhab}
+On the Synchronization of Oscillators Coupled by One Negative Resistor | Hiroyuki Kanasugi {Hiroyuki Kanasugi Dblpdhxhdi}; Seiichiro Moro {Seiichiro Moro Dblpebxgidc}; Yoshifumi Nishio {Yoshifumi Nishio Dblpjixfhab}; Shinsaku Mori {Shinsaku Mori Dblpdfxdeih}
+A Robustness Approach to Envelope-Constrained Filtering | Wei Xing Zheng {Wei Xing Zheng Dblphdxcchd}; Antonio Cantoni {Antonio Cantoni Dblpdgxdahg}; Kok Lay Teo {Kok Lay Teo Dblptxkoklayteo}
+A Digit-Serial Architecture for Gray-Scale Morphological Filtering | Lori Lucke {Lori Lucke Dblpebxeggh}; Chaitali Chakrabarti {Chaitali Chakrabarti Dblpefxcice}
+Influecne of the Drive-Signal Resonant Overtone on Subharmonic Injection-Locking Characteristics | Enrico F. Calandra {Enrico F. Calandra Dblpeixfjcd}; Antonino M. Sommariva {Antonino M. Sommariva Dblpebxdbjb}
+FPGA-Memory Tradeoff in the High-Level Synthesis of FPGA-Based Reconfigurable Systems | Jazi Eko Istiyanto {Jazi Eko Istiyanto Dblphexbhae}; Sean Monaghan {Sean Monaghan Dblpefxeice}
+Parallel Architectures of 3-Step Search Block-Matching Algorithm for Video Coding | Her-Ming Jong {Her-Ming Jong Dblpfixeaia}; Liang-Gee Chen {Liang-Gee Chen Dblpfhxdccj}; Tzi-Dar Chiueh {Tzi-Dar Chiueh Dblpghxggib}
+A Test Structurefor Extraction of Resistance Matching Properties | Frode Larsen {Frode Larsen Dblpcfxdaj}; Mohammed Ismail {Mohammed Ismail Dblpfaxfejjyb}; Ali Iranmanesh {Ali Iranmanesh Dblpcbxdcch}
+Parametric Analysis of Weighted Order Statistic Filters | Ruikang Yang {Ruikang Yang Dblpidxefdc}; Moncef Gabbouj {Moncef Gabbouj Dblpaixgfjh}; Pao-Ta Yu {Pao-Ta Yu Dblpejxgbig}
+A Fast Array Architecture for Block Matching Algorithm | Jongseob Baek {Jongseob Baek Dblphcxcfcf}; Seunghyun Nam {Seunghyun Nam Dblpigxbbfg}; Moonkey Lee {Moonkey Lee Dblpgdxefff}; Chuldong Oh {Chuldong Oh Dblpbgxcjgg}; Kisoo Hwang {Kisoo Hwang Dblpdixbfbe}
+A Linear Time Algorithm for Timing Directed Circuit Optimizations | Sanjive Agarwala {Sanjive Agarwala Dblpjjxefbd}; Patrick W. Bosshart {Patrick W. Bosshart Dblpjexdcid}
+Design of 2-D Allpass Digital Filters For Delay Equalisation | Martin S. Anderson {Martin S. Anderson Dblpdaxdjce}; Stuart S. Lawson {Stuart S. Lawson Dblpidxfegh}
+Compact and Accurate MOST Model for Analog Circuit Hand Calculations | Farbod Aram {Farbod Aram Dblpbaxgdag}; Aria Eshraghi {Aria Eshraghi Dblpjaxigg}; Terri S. Fiez {Terri S. Fiez Dblpjgxdafc}
+Motion Compensated Video Compression and Dense Motion Field Coding | Navid Haddadi {Navid Haddadi Dblpjcxccdj}; C.-C. Jay Kuo {C.-C. Jay Kuo Dblpkxccjaykuo}
+Synchronization Phenomena in RC Oscillators Coupled by One Resistor | Seiichiro Moro {Seiichiro Moro Dblpebxgidc}; Yoshifumi Nishio {Yoshifumi Nishio Dblpjixfhab}; Shinsaku Mori {Shinsaku Mori Dblpdfxdeih}
+Direct design of 2-D recursive N-th band digital filters and polyphase filter banks | M.S. Anderson {Martin S. Anderson Dblpdaxdjce}; S.S. Lawson {Stuart S. Lawson Dblpidxfegh}
+VLSI Architectures for Hierarchical Block Matching | Gagan Gupta {Gagan Gupta Dblpcaxigayc}; Chaitali Chakrabarti {Chaitali Chakrabarti Dblpefxcice}
+Principles of nonlinearity Cancellation in Linear MOS Systems using MRC Circuits | Zdzislaw Czarnul {Zdzislaw Czarnul Dblpdixdfja}; Shigetaka Takagi {Shigetaka Takagi Dblpjbxdbij}; Nobuo Fujii {Nobuo Fujii Dblpahxcib}; Tetsuya Iida {Tetsuya Iida Dblpbaxddb}; Takeshi Yanagisawa {Takeshi Yanagisawa Dblphjxfeda}
+Single-Layer CNN Simulator | Chi-Chien Lee {Chi-Chien Lee Dblpafxdjbh}; José Pineda de Gyvez {José Pineda de Gyvez Dblpeexegcc}
+Exploring Delay/Area Trade-Offs of an LDI Filter Using a Natural Based Algorithm | Chris J. Rousse {Chris J. Rousse Dblpeixcdea}; Alison J. Carter {Alison J. Carter Dblphgxbdjc}
+Video Motion Estimation Using a Neural Network | S. S. Skrzypkowiak {S. S. Skrzypkowiak Dblpdaxcjdh}; Vijay K. Jain {Vijay K. Jain Dblpjxvijaykjain}
+Convergence Control of Relaxation Processes with Fine-Grain Locally-Connected Two-Scale Automata Networks | Patricia Planet {Patricia Planet Dblpbfxfbef}; Gilles Privat {Gilles Privat Dblpehxeggb}
+Design of Optimum Totally Perfect Connection-Blocks of FPGA | Kunihiro Fujiyoshi {Kunihiro Fujiyoshi Dblpihxcfcg}; Yoji Kajitani {Yoji Kajitani Dblpabxdcd}; Hiroshi Niitsu {Hiroshi Niitsu Dblpadxcdec}
+Perturbations of CNNs | Mark P. Joy {Mark P. Joy Dblpgcxejjb}; Vedat Tavsanoglu {Vedat Tavsanoglu Dblpiexbdja}
+A Pipelined Systolic Arrays Architecture for the Hierarchical Block-Matching Algorithm | Hyung Chul Kim {Hyung Chul Kim Dblpicxfiej}; Seung Ryoul Maeng {Seung Ryoul Maeng Dblpmxseungryoulmaeng}
+On Periodically Time-Varying Two-Dimensional State-Space Filters | Desmond C. McLemon {Desmond C. McLemon Dblpejxjaf}
+Optimal Order for Signal and System Modeling | Andreas Poncet {Andreas Poncet Dblpbaxdfce}; George S. Moschytz {George S. Moschytz Dblpjgxcfia}
+Optimization of Real-Time VLSI Architectures for Distributed Arithmetic-Based Algorithms: Application to HDTV Filters | Kamal Nourji {Kamal Nourji Dblpggxbbig}; Nicolas Demassieux {Nicolas Demassieux Dblpcbxdbdc}
+Training of Artificial Neural Network for Tomographic Reconstruction of Time Varying Object | Ying Ha Chiu {Ying Ha Chiu Dblpggxfeid}; Sze-Fong Yau {Sze-Fong Yau Dblpcbxgchd}
+Further Generalization of Higher Order Elements: State Characterization and Synthesis | Liviu Goras {Liviu Goras Dblpeexceei}; Adrian Leuciuc {Adrian Leuciuc Dblpbexeehb}
+A Weighted Lattice Structure for 2-D Denominator-Separable Digital Filters | Xiaoning Nie {Xiaoning Nie Dblpfaxdjba}; Rolf Unbehauen {Rolf Unbehauen Dblpiaxgijb}
+Stereo Correspondence with Discrete-Time Cellular Neural Networks | Sungjun Park {Sungjun Park Dblpcjxebac}; Seung-Jai Min {Seung-Jai Min Dblpjaxeigd}; Soo-Ik Chae {Soo-Ik Chae Dblpicxggaa}
+A Systolic Graph Partitioning Algorithm for VLSI Design | Shin'ichi Wakabayashi {Shin'ichi Wakabayashi Dblpdaxbfhg}; Kazunori Isomoto {Kazunori Isomoto Dblpffxdgjb}; Tetsushi Koide {Tetsushi Koide Dblpjaxdbcf}; Noriyoshi Yoshida {Noriyoshi Yoshida Dblpbixceh}
+Partitioning and Retiming of Multi-Dimensional Systems | Nelson L. Passos {Nelson L. Passos Dblppxnelsonlpassos}; Edwin Hsing-Mean Sha {Edwin Hsing-Mean Sha Dblpchxcdhg}; Steven C. Bass {Steven C. Bass Dblpjhxbdbj}
+A Robust Quasi-Newton Adaptive Filtering Algorithm | Marcello L. R. de Campos {Marcello L. R. de Campos Dblpbgxhibj}; Andreas Antoniou {Andreas Antoniou Dblpehxcbfa}
+Synthesis of Customized Hardware from ADA | Michael F. Dossis {Michael F. Dossis Dblpiixbbid}; James M. Noras {James M. Noras Dblpbaxhdd}; Gary J. Porter {Gary J. Porter Dblpaexbee}
+Lost Motion Vector Recovery Algorithm | Choon Soo Park {Choon Soo Park Dblpdixgbe}; Jongchul Ye {Jongchul Ye Dblpecxhadb}; Sang Uk Lee {Sang Uk Lee Dblplxsanguklee}
+Behavioral Testing of Cellular Neural Networks | John Willis {John Willis Dblpcfxbggi}; José Pineda de Gyvez {José Pineda de Gyvez Dblpeexegcc}
+Research on Stepsize Control in the BDF Method for Solving Differential Algebraic Equations | M. Zhuang {M. Zhuang Dblpfbxbfhc}; Wolfgang Mathis {Wolfgang Mathis Dblpcexdjbc}
+Multi-Threaded Processor for Image Generation | Takayuki Sagishima {Takayuki Sagishima Dblpijxcjcc}; Kozo Kimura {Kozo Kimura Dblpaaxigg}; Hiroaki Hirata {Hiroaki Hirata Dblphbxebdf}; Tokuzo Kiyohara {Tokuzo Kiyohara Dblpibxdjcc}; Shigeo Asahara {Shigeo Asahara Dblpdaxdich}; Takao Onoye {Takao Onoye Dblpdjxfjef}; Isao Shirakawa {Isao Shirakawa Dblpfixhaad}
+A New Efficient 2-D LMS Adaptive Filtering Algorithm | Sau-Gee Chen {Sau-Gee Chen Dblpdbxhjd}; Yung-An Kao {Yung-An Kao Dblpbgxdgac}
+An Analog Radial Basis Function Circuit Using a Compact Euclidean Distance Calculator | Steve Collins {Steve Collins Dblpgaxbiaa}; Gillian F. Marshall {Gillian F. Marshall Dblpfaxeijh}; D. R. Brown {D. R. Brown Dblpbixdad}
+NEAT: An Object Oriented High-Level Synthesis Interface | M. J. M. Heijiligers {M. J. M. Heijiligers Dblpajxejjg}; H. A. Hilderink {H. A. Hilderink Dblphdxgbci}; Adwin H. Timmer {Adwin H. Timmer Dblpbixbbj}; Jochen A. G. Jess {Jochen A. G. Jess Dblpcixgbce}
+On non-Linear Multi-FET Analysis | Carlos A. Losada {Carlos A. Losada Dblpeexdfg}; David G. Haigh {David G. Haigh Dblpgixgcac}
+Probabilistic Fault Diagnosis in Communications Architectures | John Narraway {John Narraway Dblpajxggje}
+A General Approach to Design VLSI Arrays for the Multi-dimensional Discrete Hartley Transform | Jiun-In Guo {Jiun-In Guo Dblpddxdafj}; Chi-Min Liu {Chi-Min Liu Dblpedxci}; Chein-Wei Jen {Chein-Wei Jen Dblphgxfdc}
+DC Analysis of Networks Containing Ideal Diodes, using the Decomposed State Model of a One-Dimensional Piecewise-Linear System | Jaromír Brzobohatý {Jaromír Brzobohatý Dblpagxfgfa}; Jirí Pospísil {Jirí Pospísil Dblpaexfdij}; Zdenek Kolka {Zdenek Kolka Dblpbdxebaf}
+Fast Convergence with Low Precision Weights in ART1 Networks | Jean-François Crespo {Jean-François Crespo Dblpfcxejhj}; Pierre Lavoie {Pierre Lavoie Dblpfdxjch}; Yvon Savaria {Yvon Savaria Dblpsxyvonsavaria}
+A Single Chip Implementation of Receive Path Termination for SONET OC-12c and Quadruple SONET OC-3c | Srini W. Seetharam {Srini W. Seetharam Dblpjcxccab}; Gary J. Minden {Gary J. Minden Dblpchxgajj}; Joseph B. Evans {Joseph B. Evans Dblpexjbevans}
+Convergence Properties of Analytic Signal-Based Gradient Adaptive Lattice Filter | Tetsuya Shimamura {Tetsuya Shimamura Dblpbdxdhhg}; Jouji Suzuki {Jouji Suzuki Dblphcxjfg}
+Output Column Folding for Cellular-Architecture FPGAs | Ning Song {Ning Song Dblpjjxfihf}; Malgorzata Chrzanowska-Jeske {Malgorzata Chrzanowska-Jeske Dblpdcxdgic}
+A High Performance FPGA with Hierarchical Interconnection Structure | Ping-Tsung Wang {Ping-Tsung Wang Dblpbcxbge}; Kun-Nen Chen {Kun-Nen Chen Dblpjjxfcda}; Yen-Tai Lai {Yen-Tai Lai Dblpgixebgi}
+An Improved Algorithm for Boolean Factoring | Giuseppe Caruso {Giuseppe Caruso Dblpijxeg}
+On Absolute Stability of Neural Networks | Mauro Forti {Mauro Forti Dblpchxefhe}; A. Liberatore {A. Liberatore Dblpgjxejgi}; Stefano Manetti {Stefano Manetti Dblpfhxa}; Mauro Marini {Mauro Marini Dblpbixfdjg}
+Vector Nonlinear Data Depended Filters | Spiros Fotopoulos {Spiros Fotopoulos Dblpiixebhg}; George Economou {George Economou Dblpebxbihdyc}; Nikolaos A. Laskaris {Nikolaos A. Laskaris Dblpbexgaei}; Dimitris Sindoukas {Dimitris Sindoukas Dblpbehxgcba}
+An Improved Point-to-Multipoint GB(N) ARQ Scheme for High Speed Satellite Communications | Heliomar Medeiros de Lima {Heliomar Medeiros de Lima Dblpicxcfjd}; Otto Carlos Muniz Bandeira Duarte {Otto Carlos Muniz Bandeira Duarte Dblpbixcahh}
+Device Circuit Interaction in the Common Source Amplifier | D. R. Webster {D. R. Webster Dblphixdahf}; Anthony E. Parker {Anthony E. Parker Dblpeaxcbfi}; David G. Haigh {David G. Haigh Dblpgixgcac}; Paul M. Radmore {Paul M. Radmore Dblpcbxgfbi}
+A 21/2-Dimensional Systolic Array Architecture | Stephen P. S. Lam {Stephen P. S. Lam Dblphexgcba}
+New Results on Stability Theory of Time-Varying Linear Systems | Jinhui Chao {Jinhui Chao Dblpgdxjif}; Teruyuki Sato {Teruyuki Sato Dblpfjxfigg}; Kohichi Sakaniwa {Kohichi Sakaniwa Dblpehxgbgg}; Shigeo Tsujii {Shigeo Tsujii Dblpdbxciag}
+Modeling Cell Processing Hardware with Action Diagrams | Karim Khordoc {Karim Khordoc Dblpjcxbcgb}; Eduard Cerny {Eduard Cerny Dblpeexgde}
+Exact Data Retrieval of Associative Memory with Further Reduced Cross Talk | Yukio Kumagai {Yukio Kumagai Dblphjxfbbh}
+A Pipelined Architecture to Map ATM Cells to 622 Mb/s SONET OC-12 Payloads | Srini W. Seetharam {Srini W. Seetharam Dblpjcxccab}; Gary J. Minden {Gary J. Minden Dblpchxgajj}; Joseph B. Evans {Joseph B. Evans Dblpexjbevans}
+An Estimation of Time-Varying Parameters using Multi-AR Lattice Models in Subbands | Jun'ya Shimizu {Jun'ya Shimizu Dblpghxfgae}; Yoshikazu Miyanaga {Yoshikazu Miyanaga Dblpihxhcg}; Koji Tochinai {Koji Tochinai Dblpajxbgd}
+Synthesis of Fault Tolerant Architectures for Molecular Dynamics | Shalini Yajnik {Shalini Yajnik Dblpcexgggh}; Niraj K. Jha {Niraj K. Jha Dblpjxnirajkjha}
+Neural Network Control of FES in Paraplegics for Patient-Responsive Ambulation | Daniel Graupe {Daniel Graupe Dblpjexcfgh}; Hubert Kordylewski {Hubert Kordylewski Dblpigxcefc}
+Synthesis of Quasi-Cascade Orthogonal Digital Filters via State-State Technique | Adam Okninski {Adam Okninski Dblpjfxdaci}; Marian Piekarski {Marian Piekarski Dblphaxdgc}
+Estimating Performance Characteristics of Loop Transformations | Minjoong Rim {Minjoong Rim Dblpcexdgda}; Rajiv Jain {Rajiv Jain Dblpjfxbcd}
+A New Cost Function Allowing Parallel Processing of Adaptive Filters | Yoji Yamada {Yoji Yamada Dblpjexfahe}; Shigenori Kinjo {Shigenori Kinjo Dblphhxgfcj}; Hiroshi Ochi {Hiroshi Ochi Dblpcexecea}
+Boundary Matching Detection for Progressive Transmission of VQ Indices over Noisy Channels | W. J. Zeng {W. J. Zeng Dblpgdxchbj}; Y. F. Huang {Y. F. Huang Dblpaaxehji}
+A RISC Controller with Customisation Facility for Flexible System Integration | Philippe Duc {Philippe Duc Dblpghxgcjf}; Didier Nicoulaz {Didier Nicoulaz Dblpfexgfhc}; Daniel Mlynek {Daniel Mlynek Dblpgaxggjb}
+Asynchronus Implementation for the Add Compare Select Processor for Communication Systems | Aria Eshraghi {Aria Eshraghi Dblpjaxigg}; Terri S. Fiez {Terri S. Fiez Dblpjgxdafc}; Thomas R. Fischer {Thomas R. Fischer Dblpccxbhfa}
+Computer Formulation of Averaged Models for Periodically-Switched Networks | William Y. M. Lai {Yuk-Ming Lai Dblpejxbae}; C. K. Tse {Chi K. Tse Dblptxcktse}; C. H. Szeto {C. H. Szeto Dblpafxfief}
+Application of Adaptive CPWL Filter in Impulsive Noise Removal | Ji-Nan Lin {Ji-Nan Lin Dblpbdxbadj}; Rolf Unbehauen {Rolf Unbehauen Dblpiaxgijb}
+Multilayer Neural Network Structures as Volterra Filter | Stanislaw Osowski {Stanislaw Osowski Dblpcexg}; Than Vu Quang {Than Vu Quang Dblpiexehdb}
+Effect of the Transistor Mismatches on the Performance of Fully-Differential OTAS | José Silva-Martínez {José Silva-Martínez Dblphexbhfa}
+Multipurpose Chip for Physiological Measurements | Maini Williams {Maini Williams Dblpfaxegjg}; Jari Nurmi {Jari Nurmi Dblpdgxgfcj}
+A Decoding Strategy Using Graph Partitioning for Continuous-Speech Recognition | John R. Deller Jr. {John R. Deller Jr. Dblpdxjrdeller}; C. C. Chiu {C. C. Chiu Dblpfjxbaai}; Y. P. Yang {Y. P. Yang Dblpeaxgajb}
+Pattern Recognition and System Control with a Neural Processor | James Donald {James Donald Dblpfgxcbfj}; Lex A. Akers {Lex A. Akers Dblpcgxbjdf}
+Feedback Cancellation in Hearing Aids: Results from using Frequency-Domain Adaptive Filters | Pius Estermann {Pius Estermann Dblphaxeggc}; August Kaelin {August Kaelin Dblpjgxjdf}
+A New Tuning Technique for Implementing Very High Q, Continuous-Time, Bandpass Filters in Radio Receiver Applications | William B. Kuhn {William B. Kuhn Dblpbcixbgfh}; Aicha Elshabini-Riad {Aicha Elshabini-Riad Dblpdcexffch}; F. William Stephenson {F. William Stephenson Dblpdcexegic}
+Graphical Specification Methods for Digital Telecommuniation ASICs | Jukka Lahti {Jukka Lahti Dblpfaxggfb}
+A Novel Bit-Serial Design of Comb Filters for Oversampling A/D Converters | Nianxiong Tan {Nianxiong Tan Dblpdbxdegf}; Sven Eriksson {Sven Eriksson Dblpcjxeegi}; Lars Wanhammar {Lars Wanhammar Dblpwxlarswanhammar}
+On a New Predictor for the Waveform Coding of Speech Signal by Using the Dual Autocorrelation and the Sigma Delta Technique | MyungJin Bae {MyungJin Bae Dblpfcxhbjf}; DaeSik Kim {DaeSik Kim Dblpbcbxabii}; HongYeol Jeon {HongYeol Jeon Dblpbcxchcc}; SouGuil Ann {SouGuil Ann Dblphfxefjj}
+An Image Binarization and Reconstruction with Resistive Network | Yasutami Chigusa {Yasutami Chigusa Dblpcjxgbcj}; Kensuke Suzuki {Kensuke Suzuki Dblpahxbcci}; Mamoru Tanaka {Mamoru Tanaka Dblpejxbcie}
+A Novel Method for Discrete Coefficient FIR Digital Filter Design | Tolga Çiloglu {Tolga Çiloglu Dblpfgxcdjc}; Zafer Ünver {Zafer Ünver Dblpebxecea}
+Design of Optimal Dynamic Range Integrated Mixer-Filter Systems | Michiel H. L. Kouwenhoven {Michiel H. L. Kouwenhoven Dblpcexeeih}; G. L. E. Monna {G. L. E. Monna Dblpffxbeec}; Chris J. M. Verhoeven {Chris J. M. Verhoeven Dblpfbxcihi}; Arthur H. M. van Roermund {Arthur H. M. van Roermund Dblpggxceca}
+An FFT-Based Fault Tolerant FIR Adaptive Filter | Bernard A. Schnaufer {Bernard A. Schnaufer Dblpfixcaja}; W. Kenneth Jenkins {W. Kenneth Jenkins Dblpcixfhdj}
+Use of Multiplier Blocks to Reduce Filter Complexity | Andrew G. Dempster {Andrew G. Dempster Dblpfdxdhdi}; Malcolm D. Macleod {Malcolm D. Macleod Dblpibxggab}
+Adaptive RBF Neural Network in Signal Detection | Wahid Ahmed {Wahid Ahmed Dblpccxeeag}; Donald M. Hummels {Donald M. Hummels Dblpdexbhaa}; Mohamad T. Musavi {Mohamad T. Musavi Dblpcbxge}
+Variable Step-Size LMS Algorithm: New Developments and Experiments | Behrouz Farhang-Boroujeny {Behrouz Farhang-Boroujeny Dblpgjxdcee}
+An Overall FIR Filter Optimization Tool for High Granularity Implementation Technologies | Jouni Isoaho {Jouni Isoaho Dblpjcxgic}; Jari Nurmi {Jari Nurmi Dblpdgxgfcj}
+3-D Subband Video Coding Technique Using Adaptive Wavelet Packet Bases | Yong Kwan Kim {Yong Kwan Kim Dblpffxcjei}; Sang Uk Lee {Sang Uk Lee Dblplxsanguklee}
+Canonical Realisation of Ladder Based Transconductor-capacitor Filters | Lu Yue {Lu Yue Dblpbhxdihc}; John I. Sewell {John I. Sewell Dblpfdxeabh}; Nigel P. J. Greer {Nigel P. J. Greer Dblpcahxddff}
+VLSI Array Processors Implementation of Block-State IIR Digital Filtentrs | A. Tawfik {A. Tawfik Dblpehxddda}; Fayez El Guibaly {Fayez El Guibaly Dblpgixddh}; Panajotis Agathoklis {Panajotis Agathoklis Dblpddxeigh}
+Mixed Analog-Digital Simulation: The tools are here... is anyone really using them? | John Harris {John Harris Dblpgcxcff}; Mark Chadwick {Mark Chadwick Dblpjjxegbg}; Tom Quan {Tom Quan Dblpefxbhdj}; Norbert Diesing {Norbert Diesing Dblpjgxgjfe}; Edward MacRobbie {Edward MacRobbie Dblphdxgfhd}
+Neural Networks for Optimization Problems in Graph Theory | Jenn-Shiang Lai {Jenn-Shiang Lai Dblphexccbj}; Sy-Yen Kuo {Sy-Yen Kuo Dblpfhxcge}; Ing-Yi Chen {Ing-Yi Chen Dblpcaxdicc}
+Filters Derived from the Addtion or Subtraction of Two m-D All-Pass Filters | Venkat Ramachandran {Venkat Ramachandran Dblpeaxfgec}; Majid Ahmadi {Majid Ahmadi Dblpjixgfaj}; Christian S. Gargour {Christian S. Gargour Dblpebxegcb}
+Comparison of Decimation and Interpolation Methods in Case of Multiple Repeated RGB-YCbCr Colour Image Format Conversions | Kari Saarinen {Kari Saarinen Dblpdcxgjif}
+Frequency and Phase Tuning of Continuous-Time Integrated Filters using Common-Mode Signals | Adam Wyszynski {Adam Wyszynski Dblpdixcbda}; Rolf Schaumann {Rolf Schaumann Dblpjgxhabe}
+A Fast DCT Processor, Based on Special Purpose CORDIC Rotators | Evaggelinos P. Mariatos {Evaggelinos P. Mariatos Dblpcexcaic}; D. E. Metafas {D. E. Metafas Dblpbfxejbf}; John Ant. Hallas {John Ant. Hallas Dblphdxdfbb}; Constantinos E. Goutis {Constantinos E. Goutis Dblpgxcostasegoutis}
+Four-Quadrant CMOS/BiCMOS Multipliers Using Linear-Region MOS Transistors | Christopher J. Abel {Christopher J. Abel Dblphixcfch}; Satoshi Sakurai {Satoshi Sakurai Dblpdfxffdb}; Frode Larsen {Frode Larsen Dblpcfxdaj}; Mohammed Ismail {Mohammed Ismail Dblpfaxfejjyb}
+A New Non Competitive Unsupervised Neural Network for Clustering | Giuseppe Acciani {Giuseppe Acciani Dblphdxfbhd}; Ernesto Chiarantoni {Ernesto Chiarantoni Dblpigxcaag}; M. Minenna {M. Minenna Dblpebxdiib}
+Symmetric Extension Methods for Parallel M-Channel PR LP FIR Analysis/Synthesis Systems | Li Chen {Li Chen Dblpcxlichenyd}; Truong Q. Nguyen {Truong Q. Nguyen Dblpcdxfifg}; Kwok Ping Chan {Kwok Ping Chan Dblpfexihj}
+A Homotopy Continuation Method for Parameter Estimation in MRF Models and Image Restoration | P. K. Nanda {P. K. Nanda Dblpbfxhcd}; Uday B. Desai {Uday B. Desai Dblpfhxdcia}; P. G. Poonacha {P. G. Poonacha Dblpdixdhaa}
+Fast Spectrum Computation for Logic Functions using Binary Decision Diagrams | Masahiro Fujita {Masahiro Fujita Dblpfgxbhgi}; Jerry Chih-Yuan Yang {Jerry Chih-Yuan Yang Dblpyxjerrychihyuanyang}; Edmund M. Clarke {Edmund M. Clarke Dblpcxedmundmclarke}; Xudong Zhao {Xudong Zhao Dblpacxhdfyf}; Patrick C. McGeer {Patrick C. McGeer Dblpdbxbdcc}
+A 60-MBaud Single-Chip QAM-Processor for the Complete Base-Band Signal Processing of QAM Demodulators | Erik De Man {Erik De Man Dblpgixjh}; Matthias Schöbinger {Matthias Schöbinger Dblpahxgiag}; Tobias G. Noll {Tobias G. Noll Dblphdxdigc}; Georg Sebald {Georg Sebald Dblpfgxfgeb}
+A Temporal Neural System | Jay Heeb {Jay Heeb Dblpdhxcjib}; Lex A. Akers {Lex A. Akers Dblpcgxbjdf}
+Design of Motion Compensation Filters for Frequency Scalable Coding - Drift Reduction | Masahiro Iwahashi {Masahiro Iwahashi Dblpecxbbif}; Koichi Ohyama {Koichi Ohyama Dblpbjxcecf}; Wataru Kameyama {Wataru Kameyama Dblpjexbcjj}; Noriyoshi Kambayashi {Noriyoshi Kambayashi Dblpgixbbbb}
+Generalized Linear-Phase Lapped Orthogonal Transforms | Ricardo L. de Queiroz {Ricardo L. de Queiroz Dblpggxbhea}; Truong Q. Nguyen {Truong Q. Nguyen Dblpcdxfifg}; K. R. Rao {K. R. Rao Dblpejxbahjf}
+A Novel Transconductance Block Eliminates the Need for Common-Mode Feedback in Fully Differential Circuits | Paul D. Walker {Paul D. Walker Dblpbhxdbdf}; Michael M. Green {Michael M. Green Dblpbcxfgdb}
+Current Mode Techniques for Multiple Valued Arithmetic and Logic | C. T. Clark {C. T. Clark Dblpjhxeadi}; Graham R. Nudd {Graham R. Nudd Dblpfdxcjga}; Stephen Summerfield {Stephen Summerfield Dblpdexeeaa}
+Using Binary Decision Diagrams to Speed up the Test Pattern Generation of Behavioral Circuit Descriptions Written in Hardware Description Languages | Loïc Vandeventer {Loïc Vandeventer Dblpcbxfjjc}; Jean François Santucci {Jean François Santucci Dblpfaxgdhd}
+A Fast Learning Algorithm for Gabor Transform Extraction | Ayman E. Ibrahim {Ayman E. Ibrahim Dblpbbxehf}; Mahmood R. Azimi-Sadjadi {Mahmood R. Azimi-Sadjadi Dblpjfxecgi}; Sassan Sheedvash {Sassan Sheedvash Dblpdexdfje}
+On Generalization of Order Statistics Based Filters | Ji-Nan Lin {Ji-Nan Lin Dblpbdxbadj}; Rolf Unbehauen {Rolf Unbehauen Dblpiaxgijb}
+Extraction of Depth Information by Cellular Neural Networks | Mamoru Tanaka {Mamoru Tanaka Dblpejxbcie}; Miotsuhiko Awata {Miotsuhiko Awata Dblpcjxih}
+Avoiding Common-Mode Feedback in Continuous-Time Gm-C Filters by Use of Lossy Integrators | Adam Wyszynski {Adam Wyszynski Dblpdixcbda}; Rolf Schaumann {Rolf Schaumann Dblpjgxhabe}
+Retiming and Clock Skew for Synchronous Systems | Liang-Fang Chao {Liang-Fang Chao Dblpdgxgifb}; Edwin Hsing-Mean Sha {Edwin Hsing-Mean Sha Dblpchxcdhg}
+Synthesis of Current Mode Building Blocks for Fuzzy Logic Control Circuits | Marek J. Patyra {Marek J. Patyra Dblphixgabj}; John E. Long {John E. Long Dblpiexecec}
+Low Distortion Interfaces and Anti-alias Filters for Switched Current Applications | Richard A. H. Balmford {Richard A. H. Balmford Dblphexbfbe}; William Redman-White {William Redman-White Dblphbxebfe}; John B. Hughes {John B. Hughes Dblpjbxhhj}
+Subband Coding of Video Using Adaptive Quantization | Ragnar H. Jónsson {Ragnar H. Jónsson Dblpbbxcaij}; Russell M. Mersereau {Russell M. Mersereau Dblphdxehhf}
+Analogue and Digital Neural VLSI: Duet or Duel? | Alan F. Murray {Alan F. Murray Dblpfbxfcee}; Igor Aleksander {Igor Aleksander Dblpgfxggbj}; Andreas G. Andreou {Andreas G. Andreou Dblpaxandreasgandreou}; Misha Mahowald {Misha Mahowald Dblpjbxghf}
+Biorthonormal Filter Banks and the Theory of Transfer Matrix Inversion | P. P. Vaidyanathan {P. P. Vaidyanathan Dblpvxppvaidyanathan}
+A Switched-Current Sigma Delta Converter for Direct Photodiode Interfacing | Mark Bracey {Mark Bracey Dblpiaxbcb}; William Redman-White {William Redman-White Dblphbxebfe}; John B. Hughes {John B. Hughes Dblpjbxhhj}
+Detecting Symmetric Variables in Boolean Functions using Generalized Reel-Muller Forms | Chien-Chung Tsai {Chien-Chung Tsai Dblpgjxcga}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}
+Cellular Neural Networks: the Analogic Microprocessor? | Martin Hasler {Martin Hasler Dblphxmhasler}; Leon O. Chua {Leon O. Chua Dblpadxgij}; Josef A. Nossek {Josef A. Nossek Dblpfaxcfag}; Ángel Rodríguez-Vázquez {Ángel Rodríguez-Vázquez Dblpecxdjii}; Tamás Roska {Tamás Roska Dblpjcxcfdc}; Joos Vandewalle {Joos Vandewalle Dblpvxjoosvandewalle}
+Zero-Voltage Switching in Switched Current Circuits | David G. Nairn {David G. Nairn Dblpaexjgbc}
+A New Technique for the Exact Design of High-Quality LDI Jaumann Digital Filters | Behrouz Nowrouzian {Behrouz Nowrouzian Dblpdgxedec}; L. M. Smith {L. M. Smith Dblpefxbghg}
+Data-Dependent Alpha-Trimmed Mean Fitlers for Image Restoration | Akira Taguchi {Akira Taguchi Dblphhxdhff}
+A Synthesis Framework Based on Trace and Automata Theory | Jérôme Fron {Jérôme Fron Dblpcaxdecj}; Jerry Chih-Yuan Yang {Jerry Chih-Yuan Yang Dblpyxjerrychihyuanyang}; Maurizio Damiani {Maurizio Damiani Dblpchxbgag}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+The Design of Fast Asynchronous Adder Structures and their Implementation Using D.C.V.S. Logic | Marc Renaudin {Marc Renaudin Dblpfjxeajc}; Bachar El-Hassan {Bachar El-Hassan Dblpicxbcje}
+A Novel Edge Detector Based on Nonlinear Local Operations | George Economou {George Economou Dblpebxbihdyc}; Spiros Fotopoulos {Spiros Fotopoulos Dblpiixebhg}; M. Vemis {M. Vemis Dblpjbxefde}
+A Switched-Current Double Sampling Bilinear Z-Transform Filter Technique | John B. Hughes {John B. Hughes Dblpjbxhhj}; Kenneth W. Moulding {Kenneth W. Moulding Dblpdhxbjhd}
+Infinite Precision Analysis of the Fast QR Decomposition RLS Algorithm | Marcio G. Siqueira {Marcio G. Siqueira Dblpiexbjhj}; Paulo S. R. Diniz {Paulo S. R. Diniz Dblpjhxhaag}; Abeer A. Alwan {Abeer A. Alwan Dblpeaxgfig}
+Improved Lower Bounds for the Scheduling Optimization Problem | Yuan Hu {Yuan Hu Dblpfbxgbcd}; Bradley S. Carlson {Bradley S. Carlson Dblpebxebca}
+Searching over DOA Parameter Space via Neural Networks | Sheng Lin {Sheng Lin Dblpibxgfjf}; Qin-Ye Yin {Qinye Yin Dblpacxbchbyb}
+General Modular Multiplication by Block Multiplication and Table Lookup | Cheng-Wen Wu {Cheng-Wen Wu Dblphexbaaa}; Yung-Fa Chou {Yung-Fa Chou Dblpddxhaed}
+Constrained Image Representation Using Multi-Transforms | Wasfy B. Mikhael {Wasfy B. Mikhael Dblpggxfagc}; Arun Ramaswamy {Arun Ramaswamy Dblpjcxdbfj}
+Trading Off Sspeed Versus Dynamic Range in Switched Current Circuits | Peter Shah {Peter Shah Dblpbixbdgd}; Chris Toumazou {Chris Toumazou Dblptxchristofertoumazou}
+Fast Design Algorithms for FIR Notch Filters | Miroslav Vlcek {Miroslav Vlcek Dblphaxbajd}; Ladislav Jires {Ladislav Jires Dblpgfxgcfd}
+Detecting hard faults with combined approximate forward/backward symbolic techniques | Gianpiero Cabodi {Gianpiero Cabodi Dblphaxcjhb}; Paolo Camurati {Paolo Camurati Dblpbcxbej}; Stefano Quer {Stefano Quer Dblpfixghgh}
+A Pulse Coded Winner-Take-All Circuit | Jack L. Meador {Jack L. Meador Dblpfjxegcd}; Paul Hylander {Paul Hylander Dblpeexcdfe}
+A Two-Stage Neural Network DC Fault Dictionary | Jerzy Rutkowski {Jerzy Rutkowski Dblpegxdihj}
+Two-Type-Interlaced Structure and LBR Test Applied to the Conventional Filter Realization | Il-Taek Lim {Il-Taek Lim Dblpagxedfi}; Byeong Gi Lee {Byeong Gi Lee Dblpcixgacd}
+A Comparison of First and Second Generation Switched-Current Cells | Peter M. Sinn {Peter M. Sinn Dblpegxbidg}; Gordon W. Roberts {Gordon W. Roberts Dblpacxccia}
+High Speed Analog Filtering Using Feedforward Neural Network Architectures | Yiren Chu {Yiren Chu Dblpibxdjef}; Iuri Mehr {Iuri Mehr Dblpcixecag}; Terry Sculley {Terry Sculley Dblpiaxfbic}
+An Approach for UIO Generation for FSM Verification and Validation | D. Schin {D. Schin Dblpahxdejh}; Yinan N. Shen {Yinan N. Shen Dblpjdxechd}; Fabrizio Lombardi {Fabrizio Lombardi Dblplxfabriziolombardi}
+Efficient and Robust Test Generation-Based Timing Analysis | João P. Marques Silva {João Marques-Silva Dblpdeaxggieyb}; Karem A. Sakallah {Karem A. Sakallah Dblpdexfdhe}
+A Low Voltage Wave SI Filter Implementation using Improved Delay Elements | Bengt E. Jonsson {Bengt E. Jonsson Dblpfjxbadfa}; Sven Eriksson {Sven Eriksson Dblpcjxeegi}
+Almost Distortion-Free IIR Subband Filters using a Nested Structure | S. Radhakrishnan Pillai {S. Radhakrishnan Pillai Dblpjaxebib}; Gregory H. Allen {Gregory H. Allen Dblpjdxbajg}
+Neural Networks for Quaternion-valued Function Approximation | Paolo Arena {Paolo Arena Dblphaxcbai}; Luigi Fortuna {Luigi Fortuna Dblpegxghgd}; Luigi G. Occhipinti {Luigi G. Occhipinti Dblpjfxdcdd}; Maria Gabriella Xibilia {Maria Gabriella Xibilia Dblpdfxfgje}
+A Dual Basis Systolic Divider for GF(2m) | Sebastian T. J. Fenn {Sebastian T. J. Fenn Dblpgcxcech}; David Taylor {David Taylor Dblpdexgbfj}; Mohammed Benaissa {Mohammed Benaissa Dblpjixefcd}
+Direct Synthesis of Efficient Speed-Independent Circuits from Deterministic Signal Transition Graphs | Sung Tae Jung {Sung Tae Jung Dblpbdxgjdb}; Chu Shik Jhon {Chu Shik Jhon Dblpbfxdecb}
+Carry Save & Pipelining Techniques for Wave Digital Filters | Damian Harris-Dowsett {D. K. Harris-Dowsett Dblphcxdafh}; Stephen Summerfield {Stephen Summerfield Dblpdexeeaa}
+Switched-Current Ladder Band-Pas Filters | Antônio Carlos M. de Queiroz {Antônio Carlos M. de Queiroz Dblpdcxeebf}; Paulo R. Melo Pinheiro {Paulo R. Melo Pinheiro Dblpeixghdg}
+An Analog MOS Model for Circuit Simulation and Benchmark Test Results | Robert Chen-Hao Chang {Robert Chen-Hao Chang Dblpaaxihij}; Bing J. Sheu {Bing J. Sheu Dblpabxdhaj}
+Shortest Path Searching for the Robot Walking Using an Analog Resistive Network | Mitsuhisa Kanaya {Mitsuhisa Kanaya Dblpgjxggah}; Gui-Xin Cheng {Gui-Xin Cheng Dblpbbxghgf}; Kouichiro Watanabe {Kouichiro Watanabe Dblpcgxedeg}; Mamoru Tanaka {Mamoru Tanaka Dblpejxbcie}
+A Fast Radix-4 Division Algorithm | Hosahalli R. Srinivas {Hosahalli R. Srinivas Dblpigxegbh}; Keshab K. Parhi {Keshab K. Parhi Dblppxkeshabkparhi}
+An Integrated Fully-Differential Switched-Current Ladder Filter | Kari Halonen {Kari Halonen Dblpbixbifc}; Kimmo Koli {Kimmo Koli Dblpcjxgbig}; Jukka Wallinheimo {Jukka Wallinheimo Dblpjcxgbbj}; Harri Kimppa {Harri Kimppa Dblpgexfhee}
+An Extended Overlap-Add Method and -Save Method for Sampling Rate Conversion | Shogo Muramatsu {Shogo Muramatsu Dblpgbxhada}; Hitoshi Kiya {Hitoshi Kiya Dblpbgxfjga}
+Floating Gate Charge-Sharing: a Novel Circuit for Analog Trimming | Weinan Gao {Weinan Gao Dblpcbxfadj}; W. Martin Snelgrove {W. Martin Snelgrove Dblphixccjd}
+A Neural Network Approach for 3-D Object Recognition | Tsuyoshi Kawaguchi {Tsuyoshi Kawaguchi Dblpfcxbcj}; Tatsuya Setoguchi {Tatsuya Setoguchi Dblpgaxdej}
+Modeling Symmetry in Analog Electronic Circuits | M. E. Kole {M. E. Kole Dblpiaxfheg}; J. Smith {J. Smith Dblpdbxbi}; Otto E. Herrmann {Otto E. Herrmann Dblpddxdhee}
+Modulo-Free Architecture for Binary to Residue Transformation with respect to {2m-1, 2m, 2m+1} Moduli Set | F. Pourbigharaz {F. Pourbigharaz Dblpbdxeecg}; H. M. Yassine {H. M. Yassine Dblpcdxbgjb}
+A Study of the Sensitivity of Switched-Current Wave Analog Filters to Mismatching and Clock-Feedthrough Errors | Alberto Yufera {Alberto Yufera Dblpgdxhia}; Adoración Rueda {Adoración Rueda Dblpicxffhe}; José L. Huertas {José L. Huertas Dblphxjoseluishuertas}
+A Multibit Delta-Sigma D/A Converter Using a Charge Integrating Sub-Converter | Daejong Kim {Daejong Kim Dblpfgxcije}; Jaejin Park {Jaejin Park Dblpafxgede}; Sungjoon Kim {Sungjoon Kim Dblpfjxgjdh}; Deog-Kyoon Jeong {Deog-Kyoon Jeong Dblpbcxbfhf}; Wonchan Kim {Wonchan Kim Dblpbixcchd}
+A Recurrent Neural Network for Solving the Shortest Path Problem | Jun Wang {Jun Wang Dblpwxjunwangc}
+GODPE: Global Optimization in Small Signal Device Model Parameter Extraction | Dongfeng Zhao {Dongfeng Zhao Dblpadxecbh}; Ray R. Chen {Ray R. Chen Dblpdcxdeaj}
+Switched-Current Multirate Filtering | Ping Wang {Ping Wang Dblpdhxbdae}; José E. Franca {José E. Franca Dblpaexfeia}
+On the Synthesis of Optimal Stack Filters under Structural Constraints | Lin Yin {Lin Yin Dblpibxfhda}
+Handwritten Numeral Recognition with Multiple Features andd Multistage Classifiers | Jun Cao {Jun Cao Dblpagxddbdyd}; Majid Ahmadi {Majid Ahmadi Dblpjixgfaj}; Malayappan Shridhar {Malayappan Shridhar Dblpigxbcfd}
+A BiCMOS Dynamic Multiplier Using Wallace Tree Reduction Architecture and 1.5V Full-Swing BiCMOS Dynamic Logic Circuit | James B. Kuo {James B. Kuo Dblpijxefaf}; K. W. Su {K. W. Su Dblphdxfjih}; J. H. Lou {J. H. Lou Dblpefxbbfc}
+On the Modelling of a CMOS Magnetic Sensor | Jack Lau {Jack Lau Dblpaaxbdcd}; Ping K. Ko {Ping K. Ko Dblpjaxechb}; Philip C. Chan {Philip C. Chan Dblpahxfdgf}
+An Alorithmic Analog-to-Digital Converter with low Ratio-and Gain-Sensitivities and 4N-Clock Conversion Cycle | Shu-Yuan Chin {Shu-Yuan Chin Dblpddxgjfg}; Chung-Yu Wu {Chung-Yu Wu Dblpahxbaba}
+A Formal Approach To Pipeline Optimization in Synthesis of Digital Signal Processors with Fine Grain Parallelism | Steffen Zimmermann {Steffen Zimmermann Dblphbxbaec}; Ernst Lueder {Ernst Lüder Dblphbxhb}
+Simulating Nonuniform Lossy Lines with Frequency Dependent Parameters by the Method of Characteristics | Ali El-Zein {Ali El-Zein Dblpecxeibc}; Monjurul Haque {Monjurul Haque Dblpfdxdeab}; Salim Chowdhury {Salim Chowdhury Dblpabxfegd}
+A VDMOS transistor model taking into account the thermoelectrical interactions | Christophe Lallement {Christophe Lallement Dblpjaxgiai}; R. Bouchakour {R. Bouchakour Dblpfdxcdii}; T. Maurel {T. Maurel Dblpgfxeije}
+Character Recognition by Neural Networks with Single-Layer Training and Rejection Mechanism | Joonho Lim {Joonho Lim Dblpiexdffg}; Eel-Wan Lee {Eel-Wan Lee Dblphaxgjfe}; Soo-Ik Chae {Soo-Ik Chae Dblpicxggaa}
+An Angledetector Based on Magnetic Sensing | Thomas Kaulberg {Thomas Kaulberg Dblpfcxfiic}; Gudmundur Bogason {Gudmundur Bogason Dblpcixfaij}
+On the Formal Derivaiton of a Systolic Array for Recursive Least Squares Estimation | Ian K. Proudler {Ian K. Proudler Dblpggxebgh}; John G. McWhirter {John G. McWhirter Dblpeexhhj}; Marc Moonen {Marc Moonen Dblpebxghgc}
+Transient Simulation of Nonuniform Transmission Lines by Asymptotic Waveform Evaluation | Monjurul Haque {Monjurul Haque Dblpfdxdeab}; Ali El-Zein {Ali El-Zein Dblpecxeibc}; Salim Chowdhury {Salim Chowdhury Dblpabxfegd}
+A Radical-Partitioned Neural Network System Using a Modified Sigmoid Function and a Wight-Dotted Radical Selector for Large-Volume Chinese Characters Recognition VLSI | James B. Kuo {James B. Kuo Dblpijxefaf}; B. Y. Chen {B. Y. Chen Dblphhxdbae}; Mark W. Mao {Mark W. Mao Dblphixbadf}
+Behavioural Modelling of Mixed Signal ASICs: A new multi-level approach | David I. Long {David I. Long Dblphcxgbja}; Saad Sabih Ahmed Medhat {Saad Sabih Ahmed Medhat Dblphbxfffj}
+Quantiser Gain in Nth-Order Sigma-Delta Modulator Linear Models: Its Determination Based on Constant Output Power Criterion | Paul T. Maguire {Paul T. Maguire Dblpfaxghgb}; Qiuting Huang {Qiuting Huang Dblpdixehab}
+Graceful Degradation in Algorithm-Based Fault Tolerant Multiprocessor Systems | Shalini Yajnik {Shalini Yajnik Dblpcexgggh}; Niraj K. Jha {Niraj K. Jha Dblpjxnirajkjha}
+Macromodel Simplification Using Dimensional Analysis | Ayman I. Kayssi {Ayman I. Kayssi Dblphbxfjja}; Karem A. Sakallah {Karem A. Sakallah Dblpdexfdhe}
+PNS Modules for the Synthesis of Parallel Self-Organizing Hierarchical Neural Networks | Faramarz Valafar {Faramarz Valafar Dblphgxccbc}; Okan K. Ersoy {Okan K. Ersoy Dblpdfxfhic}
+Current Input TSPC Latch for High Speed, Complex Switching Trees | P. Zhou {P. Zhou Dblphdxfeba}; J. C. Czilli {J. C. Czilli Dblphaxfbic}; Graham A. Jullien {Graham A. Jullien Dblpddxghhf}; William C. Miller {William C. Miller Dblpfgxdgab}
+Effects of Quantiation noise in Parallel Arrays of Analog-to-Digital Converters | Antonio Petraglia {Antonio Petraglia Dblpaexchdb}; Marcos Aurélio de Andrade Pinheiro {Marcos Aurélio de Andrade Pinheiro Dblpgfxcji}
+Propagation of Measurement Errors through the DFT | Abbie L. Warrick {Abbie L. Warrick Dblphcxdhbb}; Pamela A. Delaney {Pamela A. Delaney Dblpadxdgcd}
+Adaptive Photoreceptor with Wide Dynamic Range | Tobi Delbruck {Tobi Delbruck Dblpdxtobidelbruck}; Carver Mead {Carver Mead Dblpmxcarvermead}
+Accurate Modelling of the Non-Linear Settling Behaviour of Current Memory Circuits | Nicolas Moenclaey {Nicolas Moenclaey Dblpbgxfcfe}; Andreas Kaiser {Andreas Kaiser Dblpjixdhjj}
+A Conceptual Associative Memory with Full Memory Capacity and Ability to Associate Arbitrary Patterns | Cheng-Juei Wu {Cheng-Juei Wu Dblpecxbbfb}
+Properties and Fast Transforms for Generalized Walsh Transform | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}
+Error Analysis of Parallel Analog to Digital Converters | Jorge R. Fernandes {Jorge R. Fernandes Dblpeexdfba}; Manuel Medeiros Silva {Manuel Medeiros Silva Dblpbaxbadcf}
+Modeling of Frequency-dependent Hysteresis with SPICE | Hans Georg Brachtendorf {Hans Georg Brachtendorf Dblpgjxdaic}; Rainer Laur {Rainer Laur Dblpjexggbh}
+A Multilayer Feedforward Neural Network Model for Digital Hardware Implementation | Hon Keung Kwan {Hon Keung Kwan Dblpgexici}; Chuan Zhang Tang {Chuan Zhang Tang Dblpgixgegg}
+A Fast Low-Power Driver for Long Interconnections in VLSI Systems | Mohamed Nekili {Mohamed Nekili Dblpcdxcdff}; Yvon Savaria {Yvon Savaria Dblpsxyvonsavaria}; Guy Bois {Guy Bois Dblpagxddg}
+High-Linearity Calibration of Low-Resolution Digital-to-Analog Converters | João Goes {João Goes Dblphfxciag}; José E. Franca {José E. Franca Dblpaexfeia}; Nuno F. Paulino {Nuno Paulino Dblpcdaxjaah}; Jorge A. Grilo {Jorge A. Grilo Dblpbfdxjhfe}; Gabor C. Temes {Gabor C. Temes Dblpigxdgbd}
+Filter-Bank Interpretation and Fixed-Point Numerical Accuracy of Subband FFT | Ulrich Heute {Ulrich Heute Dblpiixdgdi}; Abdulnasir Hossen {Abdulnasir Hossen Dblpjjxejje}
+A Comparative Study of Single-Phase Clocked Latches Using Estimation Criteria | Sameh Ghannoum {Sameh Ghannoum Dblpigxfbcj}; Dmitri Chtchvyrkov {Dmitri Chtchvyrkov Dblpdixcdij}; Yvon Savaria {Yvon Savaria Dblpsxyvonsavaria}
+Analog VLSI Chip for Stereocorrespondence | Misha Mahowald {Misha Mahowald Dblpjbxghf}
+A Novel Method for the Fault Detection of Analog Integrated Circuits | Zhihua Wang {Zhihua Wang Dblpggxgiacyb}; Georges G. E. Gielen {Georges G. E. Gielen Dblphbxdbij}; Willy M. C. Sansen {Willy M. C. Sansen Dblpiixbcaa}
+The Zak Transform and Decimated Spectrograms | John R. O'Hair {John R. O'Hair Dblpcdxbedb}; Bruce W. Suter {Bruce W. Suter Dblpaexfibb}
+On the Stability and Configuration of Sigma Data Modulators | Gary Ushaw {Gary Ushaw Dblpefxbajfg}; Steve McLaughlin {Stephen McLaughlin Dblpdjxdcaa}
+Analog Fault Diagnosis - A Practical Approach | Salman Ahmed {Salman Ahmed Dblpiaxggij}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}
+A Novel Reduced Swing CMOS Bus Interface Circuit for High Speed Low Power VLSI Systems | Reza Golshan {Reza Golshan Dblpbaxbejj}; Baher Haroun {Baher Haroun Dblpggxbddf}
+Design of Analogue Synapse Circuits using Non-Volatile a-Si:H Memory Devices | A. J. Holmes {A. J. Holmes Dblpfdxbgc}; Stephen Churcher {Stephen Churcher Dblpbdxgche}; J. Hajto {J. Hajto Dblpgexgjih}; Alan F. Murray {Alan F. Murray Dblpfbxfcee}; M. J. Rose {M. J. Rose Dblpdixgahi}
+A Bandpass Subsampled Delta-Sigma Modulator for Narrowband Cellular Mobile Communications | Frédéric Gourgue {Frédéric Gourgue Dblpjaxbaid}; Maurice G. Bellanger {Maurice G. Bellanger Dblpbbxfceb}; Sabrina Azrouf {Sabrina Azrouf Dblpfexbcie}; Vincent Bruneau {Vincent Bruneau Dblpjjxhih}
+Intermediate Signed-Digit Stage to Perform Residue to Binary Transformations Based on CRT | F. Pourbigharaz {F. Pourbigharaz Dblpbdxeecg}; H. M. Yassine {H. M. Yassine Dblpcdxbgjb}
+Low Power CMOS Clock Buffer | Kei-Yong Khoo {Kei-Yong Khoo Dblpjgxcejb}; Alan N. Willson Jr. {Alan N. Willson Jr. Dblpwxalannwillsonjr}
+Constraint Generation & Placement for Automatic Layout Design of Analog Integrated Circuits | Margherita Pillan {Margherita Pillan Dblpigxia}; Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}
+A CMOS Current-Mode PWM Technique for Analog Neural Network Implementations | Hong-Kui Yang {Hong-Kui Yang Dblpdcxgcfe}; Ezz I. El-Masry {Ezz I. El-Masry Dblpjgxbjfb}
+Combining Subband Decomposition and Sigma Delta Modulation for Wideband A/D Conversion | Ronald F. Cormier Jr. {Ronald F. Cormier Jr. Dblpebxdbgd}; Terry L. Sculley {Terry L. Sculley Dblpebxebjd}; Roberto H. Bamberger {Roberto H. Bamberger Dblpcaxgdgh}
+Novel Design for Binary to RNS Converters | P. V. Ananda Mohan {P. V. Ananda Mohan Dblpbixchce}
+Analog Cellular Neural Network with Application to Artial Differential Equations with Variable Mesh-Size | Desa Gobovic {Desa Gobovic Dblpfhxjhcc}; Mona E. Zaghloul {Mona E. Zaghloul Dblpdfxcjd}
+A Fast CMOS Voltage-Controlled Ring Oscillator | Yvon Savaria {Yvon Savaria Dblpsxyvonsavaria}; Dmitri Chtchvyrkov {Dmitri Chtchvyrkov Dblpdixcdij}; John F. Currie {John F. Currie Dblpfixcedh}
+Towards Expandable and Generalised Analogue Design Automation | K. K. Wee {K. K. Wee Dblpidxjje}; R. J. Mack {R. J. Mack Dblphjxbjcc}
+Associative Positive Boolean Functions and their Maxium Stacking Vector Representations | Rong-Chung Chen {Rong-Chung Chen Dblpjexcbca}; Pao-Ta Yu {Pao-Ta Yu Dblpejxgbig}
+Stability Predictions for High-Order SigmaDelta Modulators Based on Quasilinear Modeling | Lars Risbo {Lars Risbo Dblpaaxgffa}
+Circuit Implementation of a Nonmonotone Activation Function | Iulian B. Ciocoiu {Iulian B. Ciocoiu Dblpfdxedfj}
+Sensitivity-Driven Placement of Analog Modules | Ronald S. Gyurcsik {Ronald S. Gyurcsik Dblpfbxdhhg}; George Gad-El-Karim {George Gad-El-Karim Dblphjxcggd}; Griff L. Bilbro {Griff L. Bilbro Dblpfcxdfej}
+Building Blocks for a Temperature-Compensated Analog VLSI Neural Network with On-Chip Learning | Antonio J. Montalvo {Antonio J. Montalvo Dblpdfxggdj}; Ronald S. Gyurcsik {Ronald S. Gyurcsik Dblpfbxdhhg}; John J. Paulos {John J. Paulos Dblpefxddbd}
+Stability Analysis of the Second Order Sigma-Delta Modulator | Philip Steiner {Philip Steiner Dblpghxcg}; Woodward Yang {Woodward Yang Dblpjbxbibh}
+Computation of the Time-Frequency Q-Distribution of Altes | Tomasz P. Zielinski {Tomasz P. Zielinski Dblpfcxeheh}
+A Fuzzy-logic based Tool for Topology Selection in Analog Synthesis | Jorge Chávez Orzáez {Jorge Chávez Orzáez Dblpaexdfc}; Antonio Jesús Torralba Silgado {Antonio Jesús Torralba Silgado Dblptxantoniotorralbayc}; Leopoldo García Franquelo {Leopoldo García Franquelo Dblpffxfafj}
+Analogue CMOS VLSI Implementation of Cellular Neural Networks with Continuously Programmable Templates | Peter R. Kinget {Peter R. Kinget Dblpkxpeterrkinget}; Michiel Steyaert {Michiel Steyaert Dblpcixehia}
+A New Block Adaptive Algorithm Using Order Recursive UD Factorization Method | Toshihiro Furukawa {Toshihiro Furukawa Dblphixdebg}; Sadanobu Yoshimoto {Sadanobu Yoshimoto Dblpcfxchgg}; Hajime Kubota {Hajime Kubota Dblphaxdcge}
+A 12 Bit, 2V Current-Mode Pipelined A/D Converter Nonlinearity | Ligang Zhang {Ligang Zhang Dblphexfgaf}; Terry L. Sculley {Terry L. Sculley Dblpebxebjd}; Terri S. Fiez {Terri S. Fiez Dblpjgxdafc}
+A Methodology for Automatic Generation of Data Conversion Topologies from Algorithms | Nuno C. G. Horta {Nuno Horta Dblpeaxgdij}; José E. Franca {José E. Franca Dblpaexfeia}
+Subthreshold Analog Circuit for Computing the Maximum Principal Component of 3-D Data | Shanti S. Vedula {Shanti S. Vedula Dblpjbxgcii}; Fathi M. A. Salam {Fathi M. A. Salam Dblpcjxbjia}; Gamze Erten {Gamze Erten Dblpjbxbcf}
+Frequency-Domain Analysis of A/D Converter Nonlinearity | Zhiqiang Gu {Zhiqiang Gu Dblpejxfbca}; W. Martin Snelgrove {W. Martin Snelgrove Dblphixccjd}
+A Fast Algorithm for Solving Toeplitz Systems of Equations | James L. Sullivan {James L. Sullivan Dblpbeaxbgaf}; John W. Adams {John W. Adams Dblpcixbajaa}
+Analog Design optimization by means of a Tabu Search Approach | Miguel Angel Aguirre Echánove {Miguel Angel Aguirre Echánove Dblpffxhf}; Jorge Chávez Orzáez {Jorge Chávez Orzáez Dblpaexdfc}; Antonio Jesús Torralba Silgado {Antonio Jesús Torralba Silgado Dblptxantoniotorralbayc}; Leopoldo García Franquelo {Leopoldo García Franquelo Dblpffxfafj}
+Pulse Stream VLSI Neural Systems: Into Robotics | Geoffrey Bruce Jackson {Geoffrey Bruce Jackson Dblpccxbaei}; Alister Hamilton {Alister Hamilton Dblpfjxfbdj}; Alan F. Murray {Alan F. Murray Dblpfbxfcee}
+Digitally-Controlled Analogue Signal Processing and Conversion Techniques Employing a Logarithmic Building Block | Jorge Guilherme {Jorge Guilherme Dblpbjxccbf}; José E. Franca {José E. Franca Dblpaexfeia}
+A Fast Convergence Median LMS Algorithm | K. F. Wan {K. F. Wan Dblpajxdhag}; P. C. Ching {Pak-Chung Ching Dblpgjxgbaf}
+Improving AWE Accuracy Using Multipoint Padé Approximation | Mustafa Çelik {Mustafa Çelik Dblpcihxcejf}; Ogan Ocali {Ogan Ocali Dblpcihxbeci}; Mehmet Ali Tan {Mehmet Ali Tan Dblpfbxgfdj}; Abdullah Atalar {Abdullah Atalar Dblpaixgdca}
+CMOS Design of Two Winner-Take-All Circuits Using Pulse Duty Cycle Synaptic Weighting | Gyu Moon {Gyu Moon Dblpcbxdbic}; Mona E. Zaghloul {Mona E. Zaghloul Dblpdfxcjd}; R. W. Newcomb {Robert W. Newcomb Dblpnxrobertwnewcomb}
+An Oversampled Modulator for A/D Conversion with Minimized Analog Content | Carlos Azeredo Leme {Carlos Azeredo Leme Dblpcaxbebi}; Piero Malcovati {Piero Malcovati Dblpibxdhce}; Henry Baltes {Henry Baltes Dblpbxhenrybaltes}
+A New Variable Step-size Algorithm using Genetic-Type Search | Shu Hung Leung {Shu Hung Leung Dblpefxegih}; Chi Yin Chung {Chi Yin Chung Dblpbffxhggf}; Sin Chun Ng {Sin Chun Ng Dblpfixgejb}
+A Simple Neural Learning Algorithm for Total Least-Squares Adaptive Filtering | Kegin Gao {Kegin Gao Dblpdixfdab}; M. Omair Ahmad {M. Omair Ahmad Dblpjdxdeg}; M. N. S. Swamy {M. N. S. Swamy Dblpgexdca}
+Compact Modelling in Circuit Simulation: the General Purpose Analyser OPTIMA-3 | Jan Ogrodzki {Jan Ogrodzki Dblpgjxgib}; Dariusz Bukat {Dariusz Bukat Dblpcixchbd}
+On Multiple Transition Branch Hidden Markov Models | Xixian Chen {Xixian Chen Dblpjbxghfb}; Xiaoming Ma {Xiaoming Ma Dblpghxedb}; Lie Zhang {Lie Zhang Dblpijxdbgf}; Shanpei Wu {Shanpei Wu Dblpjgxbgie}; Shilei Liu {Shilei Liu Dblpgjxbbie}
+General First and Second Order Current-Mode Building Blocks | John Gates {John Gates Dblphgxefih}; Ezz I. El-Masry {Ezz I. El-Masry Dblpjgxbjfb}; Brent Maundy {Brent Maundy Dblpiexcabe}
+High-Level Specification of Behavioural Hardware Models with MODES | Hans Peter Amann {Hans Peter Amann Dblpaaxfadi}; Philippe Moeschler {Philippe Moeschler Dblphaxcgjh}; Fausto Pellandini {Fausto Pellandini Dblpabxbaea}; Alain Vachoux {Alain Vachoux Dblpfaxbega}; Charles Munk {Charles Munk Dblpbaxbidg}; Daniel Mlynek {Daniel Mlynek Dblpgaxggjb}
+A Class of Order Statistics Learning Vector Quantizers | Ioannis Pitas {Ioannis Pitas Dblppxipitas}; Constantine Kotropoulos {Constantine Kotropoulos Dblpkxckotropoulos}; Nikos Nikolaidis {Nikos Nikolaidis Dblpnxnikosnikolaidis}; Ruikang Yang {Ruikang Yang Dblpidxefdc}; Moncef Gabbouj {Moncef Gabbouj Dblpaixgfjh}
+Efficient DOA Estimation by a Specific SVD Algorithm | A. Massetani {A. Massetani Dblpdaxdca}; Francesco Piazza {Francesco Piazza Dblpedxefji}; Aurelio Uncini {Aurelio Uncini Dblpdexdaba}
+Towards a True Current Operational Amplifier | Igor Mucha {Igor Mucha Dblpihxbef}
+A Novel Consistent MOSFET Model for CAD Application with Reduced Calculation Time | Mitiko Miura-Mattausch {Mitiko Miura-Mattausch Dblpccxghfg}; Alexander Rahm {Alexander Rahm Dblpaixbifj}; Michael Bollu {Michael Bollu Dblpgaxedae}; Ute Feldmann {Ute Feldmann Dblpiaxbgid}; Dominique Savignac {Dominique Savignac Dblpfdxehee}
+Neural Modeling & Identification of Nonlinear Systems | Rui J. P. de Figueiredo {Rui J. P. de Figueiredo Dblpdxruijpdefigueiredo}
+Using Noise-Feedback in Approximating ML Sequence Estimation for Channels with Infinite Intersymbol Interference | Thomas Ernst {Thomas Ernst Dblpchxeibeyc}; August Kaelin {August Kaelin Dblpjgxjdf}
+Systematic Generation of Current-Mode Second Order RC Oscillators | Dan Stiurca {Dan Stiurca Dblpefxccji}
+Small-Signal Analysis of Nonideal Switched-Capacitor Circuits | Hannu Jokinen {Hannu Jokinen Dblpddxgacd}; Martti Valtonen {Martti Valtonen Dblpgexfbdc}
+Performance Analysis of Hopfield Neural Networks for DOA Estimation | Sheng Lin {Sheng Lin Dblpibxgfjf}; Qin-Ye Yin {Qinye Yin Dblpacxbchbyb}
+Convergence of Adaptive Algorithms with Order Statistic Based Gradient Estimates | Yifeng Fu {Yifeng Fu Dblpjhxcdaj}; Geoffrey A. Williamson {Geoffrey A. Williamson Dblpddxgcjg}
+Transistor-Level Consideration of an RC Current-Mode Oscillator using Unity-Gain Current-Mirrors | Sitthichai Pookaiyaudom {Sitthichai Pookaiyaudom Dblpbexbgha}; Jitkasem Ngarmnil {Jitkasem Ngarmnil Dblpajxfeid}
+Arabitrarily Shaped Cell Placement by Three-Layer Self-Organizing Neural Networks | Ray-I Chang {Ray-I Chang Dblpcxrayichang}; Pei-Yung Hsiao {Pei-Yung Hsiao Dblpbjxgfd}
+An Integrated Modelling Technique for Hardware/Software Systems | Erik Stoy {Erik Stoy Dblpbixbfff}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Bayesian procedure for the Detection of Damped Signals | Petar M. Djuric {Petar M. Djuric Dblpaixbihf}; William B. Bishop {William B. Bishop Dblpafxeedd}; Douglas E. Johnston {Douglas E. Johnston Dblpgjxcjab}
+High Frequency Performance of Current-Mode Precision Full Wave Rectifiers | Khaled Hayatleh {Khaled Hayatleh Dblpfaxfgfh}; S. Porta {S. Porta Dblpbfxeagh}; F. J. Lidgey {F. J. Lidgey Dblphgxbgha}
+A Physical Charge-Based Model for the Space Charge Region of Abrupt and Linear Semiconductor Junctions | Paul Van Halen {Paul Van Halen Dblpbbxebbi}
+Minimal Training Set Size Estimation for Neural Network-Based Function Approximation | Aleksander Malinowski {Aleksander Malinowski Dblpigxdiej}; Jacek M. Zurada {Jacek M. Zurada Dblpidxfcff}; Peter B. Aronhime {Peter B. Aronhime Dblphjxficj}
+An Analogue Current-Mode Signal Processing ASIC for Interrogating Resistive Sensor Arrays | Philip I. Neaves {Philip I. Neaves Dblpfdxdgfh}; John V. Hatfield {John V. Hatfield Dblpeaxffdi}
+A Technique to Improve Convergence Speed of the LMS Algorithm | Kiyoshi Nishikawa {Kiyoshi Nishikawa Dblpehxdjde}; Hitoshi Kiya {Hitoshi Kiya Dblpbgxfjga}
+A Graph-Theoretic Approach to Clock Skew Optimization | Rahul B. Deokar {Rahul B. Deokar Dblpehxgcae}; Sachin S. Sapatnekar {Sachin S. Sapatnekar Dblpsxsachinssapatnekar}
+Time-Mulitplexing CNN Simulator | Chi-Chien Lee {Chi-Chien Lee Dblpafxdjbh}; José Pineda de Gyvez {José Pineda de Gyvez Dblpeexegcc}
+A Current-Mode FDNR Circuit Element using Capacitive Gyrators | Vladimir I. Prodanov {Vladimir I. Prodanov Dblpcgxfede}; Michael M. Green {Michael M. Green Dblpbcxfgdb}
+DC Offset Performance of Four LMS Adaptive Algorithms | Ayal Shoval {Ayal Shoval Dblpgaxbjdd}; David A. Johns {David A. Johns Dblpbixeabf}; W. Martin Snelgrove {W. Martin Snelgrove Dblphixccjd}
+Structural Pattern Compression and Recognition by Linear CNN | Gui-Xin Cheng {Gui-Xin Cheng Dblpbbxghgf}; Mamoru Tanaka {Mamoru Tanaka Dblpejxbcie}
+Iterated Timing Analysis with Dynamic Partitioning Technique for Bipolar Transistor Circuits | Masaki Ishida {Masaki Ishida Dblpeixeieg}; Koichi Hayashi {Koichi Hayashi Dblpbgxiij}; Masakatsu Nishigaki {Masakatsu Nishigaki Dblpjdxgeda}; Hideki Asai {Hideki Asai Dblpdhxdjcg}
+Some Thoughts on Least Squared Error Optimal Windows | Ramesh A. Gopinath {Ramesh A. Gopinath Dblpbbxgdjc}
+Design of the Wilson and Improved Wilson MOS Current Mirrors to Reach the Best Settling time | Gaetano Palumbo {Gaetano Palumbo Dblpgaxggcj}
+Arabic Text Recognition Using Neural Networks | Majid M. Altuwaijri {Majid M. Altuwaijri Dblpccxdddd}; Magdy A. Bayoumi {Magdy A. Bayoumi Dblpbxmagdyabayoumi}
+Concurrent Switch-Level Timing Simulation Based on Waveform Relaxation | Bengt-Arne Molin {Bengt-Arne Molin Dblpfjxjfg}; Sven Mattisson {Sven Mattisson Dblpfexbidh}
+Bayesian Detection and MMSE Frequency Estimation of Sinusoidal Signals via Adaptive Importance Sampling | Douglas E. Johnston {Douglas E. Johnston Dblpgjxcjab}; Petar M. Djuric {Petar M. Djuric Dblpaixbihf}
+A 16-Bit Current Sample/Hold Circuit Using a Digital CMOS Process | Iuri Mehr {Iuri Mehr Dblpcixecag}; Terry Sculley {Terry Sculley Dblpiaxfbic}
+Transient Simulation of Coupled Lossy Interconnects by Window Partitioning Technique | Vijaya Gopal Bandi {Vijaya Gopal Bandi Dblphjxdggb}; Hideki Asai {Hideki Asai Dblpdhxdjcg}
+Computationally-improved Optimal Filtering for Supervised Learning | Saida Benromdhane {Saida Benromdhane Dblpcjxchfa}; Fathi M. A. Salam {Fathi M. A. Salam Dblpcjxbjia}
+Optimum IIR Filters with Improved Bandwidth for Phased Array Radars | H. Al-Ahmad {H. Al-Ahmad Dblpgjxbaed}; B. Ibrahim {B. Ibrahim Dblpdixcjhi}
+Sigma-Delta Signal Processing | Victor da Fonte Dias {Victor da Fonte Dias Dblpejxebcf}
+Interval Finite-Difference Methods for Digital MOS Circuits Simulation | Ying-Wen Bai {Ying-Wen Bai Dblpbgxehaf}
+Search of Optimal Solutions in Multi-Level Neural Networks | Sa Hyun Bang {Sa Hyun Bang Dblpiaxeddb}; Bing J. Sheu {Bing J. Sheu Dblpabxdhaj}; Josephine C.-F. Chang {Josephine C.-F. Chang Dblpicxbjdi}
+A New Approach to Nonlinear Digital Signal Processing | Douglas Frey {Douglas Frey Dblpgfxebhb}
+Interlaced Sampling for Noise Reduction | V. Uhlemann {V. Uhlemann Dblphexcgib}; Bedrich J. Hosticka {Bedrich J. Hosticka Dblphexgeic}; Werner Brockherde {Werner Brockherde Dblpcfxgejj}
+Certain Facts about Kohonen's LVQ1 Algorithm | Claudia Diamantini {Claudia Diamantini Dblpafxgca}; Arnaldo Spalvieri {Arnaldo Spalvieri Dblpjgxbiec}
+A Multi-Mode Simulation System for GaAs Circuits | Keng-Hua Shi {Keng-Hua Shi Dblpchxgjch}; A. K. Jastrzebski {A. K. Jastrzebski Dblphbxegid}; Les T. Walczowski {Les T. Walczowski Dblpfdxbggf}; J. Barnaby {J. Barnaby Dblpadxdbbf}
+Mismatch Effects in Time-Interleaved Oversampling Converters | Ramin Khoini-Poorfard {Ramin Khoini-Poorfard Dblpjfxcgad}; David A. Johns {David A. Johns Dblpbixeabf}
+Lattice Wave Digital Filter Design for Arbitrarily Specified Amplitude Characteristics by Phase Approximation | Ibrahim Fathy Tarrad {Ibrahim Fathy Tarrad Dblphaxcbeb}; Tamás Henk {Tamás Henk Dblpaixeecc}
+A Discriminative Training Algorithm for Predictive Neural Network Models | KyungMin Na {KyungMin Na Dblpjbxjdeh}; JaeYeol Rheem {JaeYeol Rheem Dblpeexdcbd}; SouGuil Ann {SouGuil Ann Dblphfxefjj}
+A Model for MOS Effective Channel Mobility with Emphasis in the Subthreshold and Transition Region | Kewei Yang {Kewei Yang Dblpdixeecgyd}; Richard C. Meitzler {Richard C. Meitzler Dblpfhxcahg}; Andreas G. Andreou {Andreas G. Andreou Dblpaxandreasgandreou}
+Transfer Function Design for Delta-Sigma Converters | Stephen A. Jantzi {Stephen A. Jantzi Dblpcdaxjaea}; C. Ouslis {C. Ouslis Dblpcfxdhcf}; Adel S. Sedra {Adel S. Sedra Dblpjhxeffe}
+Evolutionary Biperiodogram | A. Salim Kayhan {A. Salim Kayhan Dblpgjxbahje}
+Faster, Higher-Quality Training of Feedforward Neural Network Models | John R. Deller Jr. {John R. Deller Jr. Dblpdxjrdeller}; S. D. Hunt {S. D. Hunt Dblpjgxdbei}
+Improved Delay and Current Models for Estimating Maximum Currents in CMOS VLSI Circuits | Harish Kriplani {Harish Kriplani Dblpefxbhig}; Farid N. Najm {Farid N. Najm Dblpnxfaridnnajm}; Ibrahim N. Hajj {Ibrahim N. Hajj Dblpcixdjef}
+A Dual-Quantization Multi-Bit Sigma Delta Analog/Digital Converter | Armond Hairapetian {Armond Hairapetian Dblphhxdbe}; Gabor C. Temes {Gabor C. Temes Dblpigxdgbd}
+Analysis of Tones in the Double Loop SigmaDelta Modulator with Unstable Filter Dynamics | Mariam Motamed {Mariam Motamed Dblpehxgdjf}; Seth Sanders {Seth Sanders Dblpbdbxfehb}; Avideh Zakhor {Avideh Zakhor Dblpcixbjhe}
+A Timing Model for VLSI CMOS Circuits Verification and Optimization | Luís Felipe Uebel {Luís Felipe Uebel Dblpbcxgbgc}; Sergio Bampi {Sergio Bampi Dblpiexfgjd}
+An Appraoch of Sequential-Like Parallel Algorithm in Boltzmann Machine | Hongbing Zhu {Hongbing Zhu Dblpagxcgbe}; Mamoru Sasaki {Mamoru Sasaki Dblpbgxghac}; Fumio Ueno {Fumio Ueno Dblpfexgcde}; Takahiro Inoue {Takahiro Inoue Dblphcxeace}
+Higher-Order Delta-Sigma Frequency to Digital Conversion | Ian Galton {Ian Galton Dblpgxiangalton}
+Fault-Tolerant Linear Convolution using Residue Number Systems | M. G. Parker {M. G. Parker Dblpajxgcgg}; Mohammed Benaissa {Mohammed Benaissa Dblpjixefcd}
+An Adaptive Neural Network VQ Algorithm and Its Implementation on the DSP32C Signal Processor | Fisseha Mekuria {Fisseha Mekuria Dblpdfxcfhe}; Tore Fjällbrant {Tore Fjällbrant Dblpbaxdcgd}
+Hierarchical Statistical Verification of Large Full Custom CMOS Circuits | A. B. van der Wal {A. B. van der Wal Dblpcdxeacb}; Robert G. J. Arendsen {Robert G. J. Arendsen Dblpacxgiba}; Aarnout Brombacher {Aarnout Brombacher Dblpahxbcii}; Otto E. Herrmann {Otto E. Herrmann Dblpddxdhee}
+Modeling OpAmp-Induced Harmonic Distorition for Switched-Capacitor Sigma-Delta Modulator Design | Fernando Medeiro {Fernando Medeiro Dblpmxfmmedeiroh}; Maria Belen Pérez-Verdú {Maria Belen Pérez-Verdú Dblpbjxchfe}; Ángel Rodríguez-Vázquez {Ángel Rodríguez-Vázquez Dblpecxdjii}; José L. Huertas {José L. Huertas Dblphxjoseluishuertas}
+A New Set of Complementary Subband Filters with Sharp Band Characteristics | S. Radhakrishnan Pillai {S. Radhakrishnan Pillai Dblpjaxebib}; Gregory H. Allen {Gregory H. Allen Dblpjdxbajg}
+A Systematic Search Method for Obtaining Multiple Local Optimal Solutions of Nonlinear Programming Problems | Hsiao-Dong Chiang {Hsiao-Dong Chiang Dblpigxfcf}; Chia-Chi Chu {Chia-Chi Chu Dblpefxiii}
+Sensitivity Analysis for Minimization of Input Data Dimension for Feedforward Neural Network | Jacek M. Zurada {Jacek M. Zurada Dblpidxfcff}; Aleksander Malinowski {Aleksander Malinowski Dblpigxdiej}; Ian Cloete {Ian Cloete Dblpehxdcjf}
+Tone Supression in General Double-Loop Sigma-Delta Modulators using Chaos | Søren Hein {Søren Hein Dblpdhxgaaa}
+Extending Winograd's Small Convolution Algorithm to Longer Lengths | Ivan W. Selesnick {Ivan W. Selesnick Dblpejxdajj}; C. Sidney Burrus {C. Sidney Burrus Dblpafxbgie}
+Wide-Range Variable Dynamics Using Switched-Capacitor Neuromorphs | John G. Elias {John G. Elias Dblpijxbifb}; David P. M. Northmore {David P. M. Northmore Dblpccxehgc}; Samer M. Meshreki {Samer M. Meshreki Dblpaixeffb}
+Pleasures, Perils and Pitfalls of Symbolic Analysis | Francisco V. Fernández {Francisco V. Fernández Dblpfxfvffernandez}; Georges G. E. Gielen {Georges G. E. Gielen Dblphbxdbij}; Lawrence Huelsman {Lawrence Huelsman Dblpbcxcigj}; Agnieszka Konczykowska {Agnieszka Konczykowska Dblpjdxgjbi}; Stefano Manetti {Stefano Manetti Dblpfhxa}; Willy M. C. Sansen {Willy M. C. Sansen Dblpiixbcaa}; Jirí Vlach {Jirí Vlach Dblphcxfbib}
+A Mixed Butterworth/Daubechies Wavelet Analysis/Synthesis System | Tyseer Aboulnasr {Tyseer Aboulnasr Dblpcjxcfch}
+A Complex Bandpass Delta-Sigma Converter for Digital Radio | Stephen A. Jantzi {Stephen A. Jantzi Dblpcdaxjaea}; Kenneth W. Martin {Kenneth W. Martin Dblpjfxbcah}; W. Martin Snelgrove {W. Martin Snelgrove Dblphixccjd}; Adel S. Sedra {Adel S. Sedra Dblpjhxeffe}
+Man: Mass Attraction Network | Mahmut Hilmi Erdem {Mahmut Hilmi Erdem Dblpijxdchd}; Yusuf Ozturk {Yusuf Ozturk Dblpejxfjbd}
+Analysis and Design of Adaptive Self-Trimming Technique for A/D Converters | Zhiqiang Gu {Zhiqiang Gu Dblpejxfbca}; W. Martin Snelgrove {W. Martin Snelgrove Dblphixccjd}
+Muliplierless Realization Structure of Adaptive Filters by Nonuniform Quantization of Input Signal | Dongning Li {Dongning Li Dblpagxejb}; Yong Ching Lim {Yong Ching Lim Dblphexdehf}
+Sensitivity to Errors in Artificial Neural Networks: a Behavioural Approach | Cesare Alippi {Cesare Alippi Dblpiexgddh}; Vincenzo Piuri {Vincenzo Piuri Dblpgcxfhh}; Mariagiovanna Sami {Mariagiovanna Sami Dblpagxbbab}
+Signal Integrity Analysis and Optimization of VLSI Interconnects using Neural Network Models | Qi-Jun Zhang {Qi-Jun Zhang Dblpdbxbdij}; Michel S. Nakhla {Michel S. Nakhla Dblpfgxeade}
+Limit Cycles and Asymptotic Stability of Delta-Operator Formulated Discrete-Time Systems in Fixed-Point Arithmetic | Kamal Premaratne {Kamal Premaratne Dblpccxhbg}; Peter H. Bauer {Peter H. Bauer Dblpjixgedb}
+A Mismatch Independent DNL Pipelined Analog to Digital Converter | John Wu {John Wu Dblpaaxeage}; Bosco Leung {Bosco Leung Dblpjgxbacjb}; Sehat Sutarja {Sehat Sutarja Dblpcaxbiig}
+Dynamically-Wiresized Elmore-Based Routing Constructions | Todd D. Hodes {Todd D. Hodes Dblpigxdigb}; Bernard A. McCoy {Bernard A. McCoy Dblphdxffbh}; Gabriel Robins {Gabriel Robins Dblpiixihf}
+The Back Propagation Method for CNN | Hikaru Mizutani {Hikaru Mizutani Dblpiaxdbib}
+A 6-Bit 50MHz Current-Subtracting Two Step Flash Converter | Andrew Cable {Andrew Cable Dblpahxcijc}; Ramesh Harjani {Ramesh Harjani Dblpccxchbc}
+Structure-Variant Transformation for Reducing the Roundoff Noise in Block Parallel Digital Filters | Markus Gaida {Markus Gaida Dblpbhfxdgfj}; M. Koeberle {M. Koeberle Dblpgfxbbc}; Ernst Lueder {Ernst Lüder Dblphbxhb}
+A Hierarchical Approach to Clock Routing in High Performance Systems | Wasim Khan {Wasim Khan Dblphaxeejc}; Sreekrishna Madhwapathy {Sreekrishna Madhwapathy Dblpdfxgiec}; Naveed A. Sherwani {Naveed A. Sherwani Dblpifxciij}
+Solution of the Missing Cure Problem by Artificial Neural Network | Kai-Kou R. Yu {Kai-Kou R. Yu Dblpcgxcibi}; Sze-Fong Yau {Sze-Fong Yau Dblpcbxgchd}
+Novel Self-Calibrated High-Speed D/A Converter using Trimmable Current Sources | Andrew T. K. Tang {Andrew T. K. Tang Dblpddxgfca}; Chris Toumazou {Chris Toumazou Dblptxchristofertoumazou}
+Recovery of Multiband Signals Using Finite Samples | Xiang-Gen Xia {Xiang-Gen Xia Dblpidxegdhyb}; C.-C. Jay Kuo {C.-C. Jay Kuo Dblpkxccjaykuo}; Zhen Zhang {Zhen Zhang Dblpbjxfbbcyba}
+Over-the-Cell Routing with Cell Orientations Consideration | T. W. Her {T. W. Her Dblpiaxeffj}; D. F. Wong {D. F. Wong Dblpwxmartindfwong}
+A Study on the Stochastic Computation Using the Ratio of One Pulses and Zero Pulses | Seung-Jai Min {Seung-Jai Min Dblpjaxeigd}; Eel-Wan Lee {Eel-Wan Lee Dblphaxgjfe}; Soo-Ik Chae {Soo-Ik Chae Dblpicxggaa}
+Low-Power Current-Mode Algorithmic ADC | Keng Leong Fong {Keng Leong Fong Dblpfcxgadf}; C. André T. Salama {C. André T. Salama Dblpdjxcggd}
+On Establishing the Bounds for Binary Scaled Coefficients of Fifth & Seventh Order Polyphase Half-Band Filters | Izzet Kale {Izzet Kale Dblpgaxegci}; N. Paul Murphy {N. Paul Murphy Dblpihxeagh}; M. V. Patel {M. V. Patel Dblpcbxcabe}
+Neural Networks Using Bit Stream Arithmetic: a Space Efficient Implementation | Valentina Salapura {Valentina Salapura Dblpafxdehi}
+A High Performance General Purpose Multi-Point Signal Router | Naresh Kumar Seghal {Naresh Kumar Seghal Dblpebxgaah}; C. Y. Roger Chen {C. Y. Roger Chen Dblpidxdgcj}; John M. Acken {John M. Acken Dblpcdxbbhi}
+Design of Limit-Cycle-Free Recursive Transfer Functions for Fixed-Point Direct Form Implementation | Timo I. Laakso {Timo I. Laakso Dblpaexdije}; Markus Lang {Markus Lang Dblpihxgdgj}; Tapio Saramäki {Tapio Saramäki Dblpsxtapiosaramaki}
+A Switched-Current Bandpass Delta-Sigma Modulator | Srinivas V. Pattamatta {Srinivas V. Pattamatta Dblpiixcij}; Praveen Manapragada {Praveen Manapragada Dblpfixcdbb}; Vineet Dalal {Vineet Dalal Dblpbjxddeb}; Richard Schreier {Richard Schreier Dblpccxeebh}
+A High-Speed Integrated Hamming Neural Classifier | David Grant {David Grant Dblpfgxbfjh}; John Taylor {John Taylor Dblpbexcefb}; Paul Houselander {Paul Houselander Dblphexeeje}
+Analysis and Experiments for a Parallel Solution to the All Pairs Shortest Path Problem | Ira Pramanick {Ira Pramanick Dblpgcxfdhg}; Hyder Ali {Hyder Ali Dblpacxbdaj}
+The Application of Redundant Number Systems to Digital Sigma-Delta Modulators | David M. Hossack {David M. Hossack Dblpabxbffh}; John I. Sewell {John I. Sewell Dblpfdxeabh}
+A Delta-Modulated Analog-to-Digital Conversion Techique for Digital Microsensors | Jenn-Yu Gary Lin {Jenn-Yu Gary Lin Dblpigxcaga}; Miran Milovic {Miran Milovic Dblpcbxgbjd}; Phillip E. Allen {Phillip E. Allen Dblpeexbifi}
+A Gaussian Synapse Circuit for Analog VLSI Neural Networks | Joongho Choi {Joongho Choi Dblpehxefi}; Bing J. Sheu {Bing J. Sheu Dblpabxdhaj}; Josephine C.-F. Chang {Josephine C.-F. Chang Dblpicxbjdi}
+A Simultaneous Placement and Global Routing Algorithm for FPGAs | Nozomu Togawa {Nozomu Togawa Dblpjexbejh}; Masao Sato {Masao Sato Dblpafxdie}; Tatsuo Ohtsuki {Tatsuo Ohtsuki Dblpjdxbhjc}
+Synthesis of Fixed Point Low Roundoff Noise Digital Filters with no Limit Cycle | Mamdouh F. Fahmy {Mamdouh F. Fahmy Dblpgixibag}; G. M. Abdel-Raheem {G. M. A. El-Raheem Dblpecxdcd}
+A Fully Differential Switched-Current Delta-Sigma Modulator Using a Single 3.3-V Power Supply Voltage | Nianxiong Tan {Nianxiong Tan Dblpdbxdegf}; Sven Eriksson {Sven Eriksson Dblpcjxeegi}
+CMOS Implementation of Associative Memory Using Cellular Neural Network Having Adjustable Template Coefficients | Ari Paasio {Ari Paasio Dblpagxbjjd}; Kari Halonen {Kari Halonen Dblpbixbifc}; Veikko Porra {Veikko Porra Dblpcfxceed}
+PHIroute: A Parallel Hierarchical Sea-of-Gates Router | Henning Spruth {Henning Spruth Dblpfixddid}; Frank M. Johannes {Frank M. Johannes Dblpahxgeje}; Kurt Antreich {Kurt Antreich Dblpaxkurtantreich}
+Floating-point Quasi-Maximum Accuracy Arithmetics for Digital Signal Processing | Adam Dabrowski {Adam Dabrowski Dblpbixcfig}; Marek Olejniczak {Marek Olejniczak Dblpbaxcfig}
+Optimal (Bandpass) Continuous-Time Sigma-Delta Modulator | Omid Shoaei {Omid Shoaei Dblpgfxbhcb}; W. Martin Snelgrove {W. Martin Snelgrove Dblphixccjd}
+Setting and Validating Precision Requirements in the Digital VLSI Implementation of a Neural Defect-Identifier for Machined Objects | Cesare Alippi {Cesare Alippi Dblpiexgddh}; Luciano Briozzo {Luciano Briozzo Dblpgfxifd}
+An Algorithm for the Place-and-Route Problem in the Layout of Analog Circuits | Juan A. Prieto {Juan A. Prieto Dblpiexghbc}; José M. Quintana {José M. Quintana Dblpbexchj}; Adoración Rueda {Adoración Rueda Dblpicxffhe}; José L. Huertas {José L. Huertas Dblphxjoseluishuertas}
+A 3.3 Volt Electronically Tunable Active Filter Usable to Beyond 1 GHz | Douglas Frey {Douglas Frey Dblpgfxebhb}
+High-Performance IIR QMF Banks for Speech Subband Coding | Zhongnong Jiang {Zhongnong Jiang Dblpjfxbhci}; Abeer A. Alwan {Abeer A. Alwan Dblpeaxgfig}; Alan N. Willson Jr. {Alan N. Willson Jr. Dblpwxalannwillsonjr}
+An Analogue CMOS Defuzzication Circuit with Representation of Triangular Membership Functions | S. Pammu {S. Pammu Dblpiixeagb}; Steven F. Quigley {Steven F. Quigley Dblpjaxcjid}
+A 1.75V Rail-to-Rail CMOS Op Amp | Abdulkerim L. Coban {Abdulkerim L. Coban Dblpijxbdfg}; Phillip E. Allen {Phillip E. Allen Dblpeexbifi}
+Polarity-Coincidence Filter Banks and Nondestructive Evaluation | Truong Q. Nguyen {Truong Q. Nguyen Dblpcdxfifg}; Sriram Jayasimha {Sriram Jayasimha Dblphhxggd}
+CMOS Current-Mode Chaotic Neurons | Manuel Delgado-Restituto {Manuel Delgado-Restituto Dblphexfiaf}; Ángel Rodríguez-Vázquez {Ángel Rodríguez-Vázquez Dblpecxdjii}
+Quadrature Modulated Filter Banks | S. C. Chan {Shing-Chow Chan Dblpgaxgifj}
+Lov-Voltage (3.3V) / Low-Power (100muW), 2MHZ CMOS Comparator for 12-BIT ADCS | Philippe Deval {Philippe Deval Dblpffxec}; Vlado Valencic {Vlado Valencic Dblpjhxbiid}; Francis Anghinolfi {Francis Anghinolfi Dblpffxeie}
+Analog CMOS Implementation of Neural Network for Adaptive Signal Processing | Hwa-Joon Oh {Hwa-Joon Oh Dblpchxbgbh}; Fathi M. A. Salam {Fathi M. A. Salam Dblpcjxbjia}
+On McClellan Transform and 2-D QMF Banks | Kaoru Kurosawa {Kaoru Kurosawa Dblpacxdffc}
+Low-Voltage Low-Power Fully-Integratable Automatic Gain Controls | Wouter A. Serdijn {Wouter A. Serdijn Dblpejxcaee}; Albert C. van der Woerd {Albert C. van der Woerd Dblpgexbjag}; Jan Davidse {Jan Davidse Dblpbgxjie}; Arthur H. M. van Roermund {Arthur H. M. van Roermund Dblpggxceca}
+Analog VLSI Circuits for Primitive Sensory Attention | Stephen P. DeWeerth {Stephen P. DeWeerth Dblpdxstephenpdeweerth}; Tonia G. Morris {Tonia G. Morris Dblpbhxbgc}
+A High-Speed CMOS Current Opamp for Very Low Supply Voltage Operation | Erik Bruun {Erik Bruun Dblpbxerikbruun}
+Analysis and Optimum Design of the FFB | Yong Ching Lim {Yong Ching Lim Dblphexdehf}; Behrouz Farhang-Boroujeny {Behrouz Farhang-Boroujeny Dblpgjxdcee}
+A Two-Stage Decimation Filter Design Technique for Oversampling Delta-Sigma A/D Converters | Nianxiong Tan {Nianxiong Tan Dblpdbxdegf}; Sven Eriksson {Sven Eriksson Dblpcjxeegi}
+The Design of CMOS Transconductor for High Frequency Continuous-Time Filter Applications | F. Yang {F. Yang Dblpfgxdahj}; PatrickSenn Loumeaeu {PatrickSenn Loumeaeu Dblpcicxjfic}; Kamran Azadet {Kamran Azadet Dblphbxbfid}; Patrice Senn {Patrice Senn Dblpgjxijg}
+A Multiple Exchange Remez Algorithm for Complex FIR Filter Design in the Chebyshev Sense | Lina J. Karam {Lina J. Karam Dblpkxljkaram}; James H. McClellan {James H. McClellan Dblpaexdbje}
+1-GHz Operational Amplifier with Multipath Nested Miller Compensation | Klaas-Jan de Langen {Klaas-Jan de Langen Dblpijxgeej}; Johan H. Huijsing {Johan H. Huijsing Dblpcgxdaed}
+Analysis of Digital IIR Filters Processing Finite Numbers of Samples with Single Frequency Initialisation | M. Musa {M. Musa Dblpaexigi}; H. Al-Ahmad {H. Al-Ahmad Dblpgjxbaed}
+A High Dynamic Range 100Mhz AGC-Amplifier with a Linear and Temperature Compensated Gain Control | H. Riihihuhta {H. Riihihuhta Dblpahxfbag}; Kari Halonen {Kari Halonen Dblpbixbifc}; Kari Koli {Kari Koli Dblpcexdagb}
+A Linear Phase Maximally Flat Low-Pass FIR Filter | Magdy T. Hanna {Magdy T. Hanna Dblpifxbaag}
+A BiCMOs Current-Feedback Operational Amplifier with a 60 dB Constant Bandwidth Range | Kimmo Koli {Kimmo Koli Dblpcjxgbig}; Kari Halonen {Kari Halonen Dblpbixbifc}
+Implementation of the IPFE Algorithm for Synthesis of High Order Recursive Filters | M. Price {M. Price Dblphaxdgbh}; Mark B. Sandler {Mark B. Sandler Dblpsxmarkbsandler}
+Low Voltage Current Mirrors for Built-in Current Sensors | Jaime Ramírez-Angulo {Jaime Ramírez-Angulo Dblpecxcdhi}
+A Design Technique for Polyphase Decimators with Binary Constrained Coefficients for High Resolution A/D Converters | Artur Krukowski {Artur Krukowski Dblpfexdhbi}; Izzet Kale {Izzet Kale Dblpgaxegci}; Richard C. S. Morling {Richard C. S. Morling Dblpibxcdeh}; Konrad Hejn {Konrad Hejn Dblpeixhahd}
+Thousand and One Improvements on Current Operational Amplifiers | Igor Mucha {Igor Mucha Dblpihxbef}
+Linear Phase IIR Filters Composed of Two Parallel Allpass Sections | Bartlomiej Jaworski {Bartlomiej Jaworski Dblpagxejcb}; Tapio Saramäki {Tapio Saramäki Dblpsxtapiosaramaki}
+Array Based Fuzzy Inference Mechanism Implemented with Current-Mode CMOS Circuits | Bin-Da Liu {Bin-Da Liu Dblpfhxgbbj}; Chun-Yueh Huang {Chun-Yueh Huang Dblpfbxejcd}
+Analysis of IC Op-Amp Power-Supply Current Sensing | W. J. Su {W. J. Su Dblpcfxdbbb}; F. J. Lidgey {F. J. Lidgey Dblphgxbgha}; S. Porta {S. Porta Dblpbfxeagh}; Q. S. Zhu {Q. S. Zhu Dblpcbxbbed}
+A New Nonlinear Optimization Algorithm for Asymmetric FIR Digital Filters | James L. Sullivan {James L. Sullivan Dblpbeaxbgaf}; John W. Adams {John W. Adams Dblpcixbajaa}
+Cascade/Parallel Form FIR Filters with Power-of-Two Coefficients | Woo Jin Oh {Woo Jin Oh Dblpfdxeabj}; Yong Hoon Lee {Yong Hoon Lee Dblpdcxfhcg}
+Wide Range Gain Programmable Class AB Current Mirrors for Low Supply Operation | Jaime Ramírez-Angulo {Jaime Ramírez-Angulo Dblpecxcdhi}
+The Design of the CMOS Current-Mode General-Purpose Analog Processor | Liang-Hung Lu {Liang-Hung Lu Dblpagxcfdi}; Chung-Yu Wu {Chung-Yu Wu Dblpahxbaba}
+Generalizations of Classical Recursive Digital Filters and Their Design with the Aid of a Remez-Tupe Algorithm | Tapio Saramäki {Tapio Saramäki Dblpsxtapiosaramaki}
+Low-Dimensional Conditions for Global Asymptotic Stability of M-D Nonlinear Digital Filters | Peter H. Bauer {Peter H. Bauer Dblpjixgedb}
+A Novel Approach for Designing Continuous-Time Filters based on CCII | Zhao Shujiang {Zhao Shujiang Dblpgcxgjjc}; Gu Liping {Gu Liping Dblpcdxcgcb}
+Synthesis of Optimal Nonrecursive Filters | Ashraf Alkhairy {Ashraf Alkhairy Dblpfixehcc}
+A Modular Current-Mode High-Precision Winner-Take-All Circuit | Teresa Serrano-Gotarredona {Teresa Serrano-Gotarredona Dblpbexbcha}; Bernabé Linares-Barranco {Bernabé Linares-Barranco Dblphixbjei}
+Estimation of the Stability Margin of 2-D State-Space Discrete Systems | Panajotis Agathoklis {Panajotis Agathoklis Dblpddxeigh}; Apostolos Kanellakis {Apostolos Kanellakis Dblpcjdxcehg}
+A CCCS for High Frequency Filters | Federico Gálvez-Durand {Federico Gálvez-Durand Dblpjjxfjbh}; Luiz Pereira Calôba {Luiz Pereira Calôba Dblpedxfig}; Antônio Carlos M. de Queiroz {Antônio Carlos M. de Queiroz Dblpdcxeebf}
+A New Algorithm and its VLSI Architecture Design for Connected Component Labelling | Shuenn-Der Jean {Shuenn-Der Jean Dblphjxhaeg}; Chi-Min Liu {Chi-Min Liu Dblpedxci}; Chih-Chi Chang {Chih-Chi Chang Dblpdcxbdai}; Zen Chen {Zen Chen Dblpccxehej}
+Efficient Noise Analysis Methods for Large Non-ideal SC and SI Circuits | Z. Q. Shang {Z. Q. Shang Dblpbdxbgbe}; John I. Sewell {John I. Sewell Dblpfdxeabh}
+Switched-Current Filters Using Component Simulation | Jones Schechtman {Jones Schechtman Dblpbjxhia}; Antônio Carlos M. de Queiroz {Antônio Carlos M. de Queiroz Dblpdcxeebf}; Luiz Pereira Calôba {Luiz Pereira Calôba Dblpedxfig}
+A Multi-Input Multi-Output Recursive Least Squares Algorithm with Applications to LORAN-C Transmitter | Murali Tummala {Murali Tummala Dblpefxcgge}; John D. Wood {John D. Wood Dblpehxbhch}
+Algorithms for Active Noise Cancellation without Exact Knowledge of the Error-Path Filter | Elias Bjarnasson {Elias Bjarnasson Dblpacxcghf}
+A Synthesis of Switched-Cpacitor Higher-Order Immittance Simulation Circuits | Toshio Ono {Toshio Ono Dblpjaxbhb}
+Stray Insensitive Implementation of Programmable Switched Capacitor Amplifiers | Sherif Michael {Sherif Michael Dblpbbxgaba}
+An Efficient Least-Squares Approach for the Design of Two-Dimensional Linear-Phase Nonrecursive Filters | S. Sunder {S. Sunder Dblpgbxecji}; Ravi Prakash Ramachandran {Ravi Prakash Ramachandran Dblpcgxegai}
+Two-Channel 1D and 2D Biorthonormal Filter Banks with Causal Stable IIR and Linear Phase FIR Filters | See-May Phoong {See-May Phoong Dblphcxchej}; P. P. Vaidyanathan {P. P. Vaidyanathan Dblpvxppvaidyanathan}
+Implementation of a Very Narrow Band Finite Gain Insensitive Pseudo-N-Path Filter | H. Shafeeu {H. Shafeeu Dblpfhxbffa}; A. K. Betts {A. K. Betts Dblpafxecje}; J. T. Taylor {J. T. Taylor Dblphhxehb}
+A New 2-D Zero Phase Digital Filter Design with Quadrantally Symmetric or Antisymmetric Properties | J. Y. Chang {J. Y. Chang Dblpchxdbch}; W. H. Wang {W. H. Wang Dblpeaxbiia}
+On Signal-Flow Graph Analysis of Multiphase SC Networks | Tomás Dostál {Tomás Dostál Dblpaixcbha}
+Audio Sigma-Delta-Modulator Implementaion using Class AB Compact Switched Current Memory Cells | Håkan Träff {Håkan Träff Dblpdhxgb}; Sven Eriksson {Sven Eriksson Dblpcjxeegi}
+Two-Dimensional Spectral Representation with Applications | Haoping Yu {Haoping Yu Dblphcxeehe}; Wasfy B. Mikhael {Wasfy B. Mikhael Dblpggxfagc}
+Optimal Minimax Two-Dimensional FIR Design Using a Multiple Simplex Exchange | Daniel Burnside {Daniel Burnside Dblpfgxgejc}; Thomas W. Parks {Thomas W. Parks Dblpcdbxifcd}
+Synthesis of Switched-Capacitor Inductance Simulation Circuits | Tomás Dostál {Tomás Dostál Dblpaixcbha}
+Switched Capacitor Dual-Collector Magnetotransistors | Piero Malcovati {Piero Malcovati Dblpibxdhce}; Ruggero Castagnetti {Ruggero Castagnetti Dblpbgixgcid}; Henry Baltes {Henry Baltes Dblpbxhenrybaltes}; Carlos Azeredo Leme {Carlos Azeredo Leme Dblpcaxbebi}; Franco Maloberti {Franco Maloberti Dblpcbxejgi}
+Stability of Mutually Inverse Rational 2-D Digital Transfer Functions | M. N. S. Swamy {M. N. S. Swamy Dblpgexdca}; Leonid M. Roytman {Leonid M. Roytman Dblphaxcbgi}
+Current-Mode Network Transformations | Mehul Desai {Mehul Desai Dblpjgxddhd}; Peter B. Aronhime {Peter B. Aronhime Dblphjxficj}; Jacek M. Zurada {Jacek M. Zurada Dblpidxfcff}
+Floating-Point Roundoff Noise Analysis of 2-D State-Space Digital Filters | Apostolos Kanellakis {Apostolos Kanellakis Dblpcjdxcehg}; Panajotis Agathoklis {Panajotis Agathoklis Dblpddxeigh}
+A Double-MOSFET Switched-Capacitor Auto-Tuned High Frequency Filter | Ming-Chang Hong {Ming-Chang Hong Dblpcbxcedf}; Wen-Chi Wu {Wen-Chi Wu Dblpaixedhf}; Chrong-Kuang Wang {Chrong-Kuang Wang Dblpbfxffd}
+On Multidimensional HARF and SHARF Algorithms | Alfredo C. Tan {Alfredo C. Tan Dblpjexgcig}; Sheng-Tsai Chen {Sheng-Tsai Chen Dblpeaxbiif}
+Current-Mode Feedback Amplifier Employing a Transistorized Feedback Network | Luis Magram {Luis Magram Dblpjbxbeha}; Arie Arbel {Arie Arbel Dblpcdxdehh}
+Microstatistic Recursive Least Squares | Steven Knudsen {Steven Knudsen Dblpagxjdb}; Donna Keddy {Donna Keddy Dblpcexecc}
+Part 1 - Electronics in Transition, The Tools and Technologies for 2000 AD | Barrie Gilbert {Barrie Gilbert Dblpiixdegd}
+Two-Dimensional Optimal Algorithms for Image Compression using ARMA predictors | Shomit M. Ghosh {Shomit M. Ghosh Dblpeexhabd}; Wasfy B. Mikhael {Wasfy B. Mikhael Dblpggxfagc}
+A Temporal Averaging Technique for Direction of Arrival Estimation in a Multipath Environment | Debajyoti Pal {Debajyoti Pal Dblpadxdebg}
+IFS Image Coding Using an Orthonormal Basis | Monson H. Hayes {Monson H. Hayes Dblphxmonsonhhayesiii}; Greg Vines {Greg Vines Dblpbexddeg}
+AR Spectrum Estimation Based on Wavelet Representation | Fernando Gil Resende {Fernando Gil Resende Dblpaexggee}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}; Mineo Kaneko {Mineo Kaneko Dblpgixghad}
+An Improved Tuning Technique for Switched Capacitor Filters | H. Shafeeu {H. Shafeeu Dblpfhxbffa}; A. K. Betts {A. K. Betts Dblpafxecje}; J. T. Taylor {J. T. Taylor Dblphhxehb}
+An Efficient Design Method for Optimal Weighted Median Filtering | Ruikang Yang {Ruikang Yang Dblpidxefdc}; Moncef Gabbouj {Moncef Gabbouj Dblpaixgfjh}; Yrjö Neuvo {Yrjö Neuvo Dblpaixbeji}
+Part 2 - 101 Ways to Make a Circuit Fail | Chris Toumazou {Chris Toumazou Dblptxchristofertoumazou}; James Bryant {James Bryant Dblpgbxbjcd}; Phillip E. Allen {Phillip E. Allen Dblpeexbifi}; Derek F. Bowers {Derek F. Bowers Dblpbjxdiab}; Barrie Gilbert {Barrie Gilbert Dblpiixdegd}; Aarnout Brombacher {Aarnout Brombacher Dblpahxbcii}
+Boundary Filters for Finite-Length Signals and Time-Varying Filter Banks | Cormac Herley {Cormac Herley Dblpefxbedh}
+A High-Precision, Fully Tunable OTA-C Second-Order Banpass Filter Implemented in GaAs MESFET Technology | Pasqualino Visocchi {Pasqualino Visocchi Dblpagxbcfa}; John T. Taylor {John T. Taylor Dblpcbxecgb}; Richard Mason {Richard Mason Dblpjhxcicf}; Andrew Betts {Andrew Betts Dblpfgxdiic}; David Haigh {David Haigh Dblpgexbbab}
+Block Optimal Structures for 2-D Separable-in-Denominator Digital Filters | Ali Zilouchian {Ali Zilouchian Dblpiexgafe}; Nurgun Erdol {Nurgun Erdol Dblphhxifaj}
+Design of Active RLC Integrated Filters with Application in the GHz Range | Spyros Pipilos {Spyros Pipilos Dblpffxdgah}; Yannis P. Tsividis {Yannis P. Tsividis Dblpicxgead}
+VHF/UHF High-Q Bandpass Tunable Filters Design Using CMOS Inverter-Based Transresistnace Amplifiers | Ping-Hsing Lu {Ping-Hsing Lu Dblpjaxdjfe}; Chung-Yu Wu {Chung-Yu Wu Dblpahxbaba}; Ming-Kai Tsai {Ming-Kai Tsai Dblpeexgdfc}
+A Programmable 1.8-18MHz High-Q Fully-Differential Continuous-Time Filter with 1.5-2 Power Supply | Joseph T. Nabicht {Joseph T. Nabicht Dblpdhxgdcj}; Edgar Sánchez-Sinencio {Edgar Sánchez-Sinencio Dblpbixgibd}; Jaime Ramírez-Angulo {Jaime Ramírez-Angulo Dblpecxcdhi}
+The Opto-Electronic Transconductor and Its Applications | Tongtod Vanisri {Tongtod Vanisri Dblpacxgech}; Chris Toumazou {Chris Toumazou Dblptxchristofertoumazou}
+Integrated BiCMOS IF-Modules for Mobile Telecommunication Applications | Kari Halonen {Kari Halonen Dblpbixbifc}; Veikko Porra {Veikko Porra Dblpcfxceed}; P. Alinikula {P. Alinikula Dblpcbxfgi}; Kimmo Koli {Kimmo Koli Dblpcjxgbig}; H. Riihihuhta {H. Riihihuhta Dblpahxfbag}; J. Hännikäinen {J. Hännikäinen Dblpiaxijh}
+Design of High-Frequency BiCMOS Continuous-Time Filters with Low-Output Impedance Transconductor | Andrea Baschirotto {Andrea Baschirotto Dblpdcxebjg}; Francesco Rezzi {Francesco Rezzi Dblpfdxcdia}; Roberto Alini {Roberto Alini Dblpdcdxjedd}; Rinaldo Castello {Rinaldo Castello Dblpfixbachf}
+Two Approaches for Current-Mode Filters using Voltage Follower and Transconductance Multipliers Building Blocks | Jaime Ramírez-Angulo {Jaime Ramírez-Angulo Dblpecxcdhi}; Edgar Sánchez-Sinencio {Edgar Sánchez-Sinencio Dblpbixgibd}
+Time Interval Digitization with an Integrated 32-Phase Oscillator | Elvi Räisänen-Ruotsalainen {Elvi Räisänen-Ruotsalainen Dblpjfxdejj}; Timo Rahkonen {Timo Rahkonen Dblphjxfhac}; Juha Kostamovaara {Juha Kostamovaara Dblpkxjuhakostamovaara}
+On Design of Analogue Multipliers using Gallium Arsenide MESFETs | R. Lecouls {R. Lecouls Dblpaaxgafe}; David G. Haigh {David G. Haigh Dblpgixgcac}; Paul M. Radmore {Paul M. Radmore Dblpcbxgfbi}; D. R. Webster {D. R. Webster Dblphixdahf}
+Mocromodelling Opterational Amplifiers | Jan H. A. Feijes {Jan H. A. Feijes Dblpiixffha}; Ron Hogervorst {Ron Hogervorst Dblpfaxfijc}; Johan H. Huijsing {Johan H. Huijsing Dblpcgxdaed}
+A General Purpose, Broadband Transimpedance Amplifier | Steven O. Smith {Steven O. Smith Dblpcaxgajg}
+The Design of Oscillators using the Cascode Circuit | Wing Shing Chan {Wing Shing Chan Dblpjixgfee}; Kim Fung Tsang {Kim Fung Tsang Dblpdjxbeec}; G. B. Morgan {G. B. Morgan Dblpeixdegh}
+Optimized Design of 4 Stage Dickson Voltage Multiplier | Giuseppe Di Cataldo {Giuseppe Di Cataldo Dblpcfxgifi}; Gaetano Palumbo {Gaetano Palumbo Dblpgaxggcj}
+Bifurcation and Chaos in CMOS Inverters Ring Oscillator | Cong-Kha Pham {Cong-Kha Pham Dblpecxfjga}; Mamoru Tanaka {Mamoru Tanaka Dblpejxbcie}; Katsufusa Shono {Katsufusa Shono Dblpjexcbgg}
+MOS Active Attenuators for Analog ICs and their Applications to FInite Gain Amplifiers | Joon-Yub Kim {Joon-Yub Kim Dblpddxfifd}; Randall L. Geiger {Randall L. Geiger Dblpadxejhd}
+ASP 12: Forum - Analog Electronics - a European Speciality? | Rudy J. van de Plassche {Rudy J. van de Plassche Dblpgdxbgi}; Bob Adams {Bob Adams Dblpaixgafe}; Gerson A. S. Machado {Gerson A. S. Machado Dblpbhxddbc}; Gabor C. Temes {Gabor C. Temes Dblpigxdgbd}; Hugo De Man {Hugo De Man Dblpaexcdhh}
+A Comparison Study of SC Biquads in the Realisation of SC Filters | Lu Yue {Lu Yue Dblpbhxdihc}; John I. Sewell {John I. Sewell Dblpfdxeabh}
+A Parallel Trimming Method of Offset Reduction for Comparators and Amplifiers | Ming Zhang {Ming Zhang Dblphdxbieeyh}; Francis Devos {Francis Devos Dblpdaxedfh}; Jean-François Pône {Jean-François Pône Dblpdcxfibj}; Yang Ni {Yang Ni Dblphaxhhg}
+Gain Enhancement Technique for High-Speed Switched-Capacitor Circuits | Simona Brigati {Simona Brigati Dblpfaxdhja}; Franco Maloberti {Franco Maloberti Dblpcbxejgi}; Guido Torelli {Guido Torelli Dblpggxcjac}
+SC FIR Interpolation Filters using Parallel Cyclic Networks | Kyoko Kato {Kyoko Kato Dblpiexeifb}; Toshiharu Kikui {Toshiharu Kikui Dblpbjxcch}; Yoshinori Hirata {Yoshinori Hirata Dblpjhxfhbb}; Toyoji Matsumoto {Toyoji Matsumoto Dblpfdxccjf}; Tsuyoshi Takebe {Tsuyoshi Takebe Dblpajxegdb}
+A Programmable Switched-Capacitor Filter | José Silva-Martínez {José Silva-Martínez Dblphexbhfa}
+High-Speed CMOS Current Comparators | João Pedro A. Carreira {João Pedro A. Carreira Dblpaexfccd}; José E. Franca {José E. Franca Dblpaexfeia}
+Q-Enhancing Technique for High Speed Active Inductors | Risto Kaunisto {Risto Kaunisto Dblpcaxfiae}; Petteri Alinikula {Petteri Alinikula Dblpcdxbacf}; Kari Stadius {Kari Stadius Dblphfxeijj}
+A High-Accuracy High-Speed CMOS Current Comparator | Giuseppe Palmisano {Giuseppe Palmisano Dblpfhxeabi}; Gaetano Palumbo {Gaetano Palumbo Dblpgaxggcj}; Salvatore Pennisi {Salvatore Pennisi Dblpgdxgijg}
+High Slew Rate, Low Voltage BiCMOS and Bipolar Operational Amplifier Architectures with Rail to Rrail Common Mode Input Voltage Swing | Jaime Ramírez-Angulo {Jaime Ramírez-Angulo Dblpecxcdhi}
+Charge Pump for optimal dynamic range filters | G. L. E. Monna {G. L. E. Monna Dblpffxbeec}; J. C. Sandee {J. C. Sandee Dblpahxfhbe}; Chris J. M. Verhoeven {Chris J. M. Verhoeven Dblpfbxcihi}; Gerrit Groenewold {Gerrit Groenewold Dblpccxcfbh}; Arthur H. M. van Roermund {Arthur H. M. van Roermund Dblpggxceca}
+New Single-Capacitor MOSFET-C Integrators: Analysis, Design & Applications | R. Brannen {R. Brannen Dblpdaxgjeg}; Shigetaka Takagi {Shigetaka Takagi Dblpjbxdbij}; Mohammed Ismail {Mohammed Ismail Dblpfaxfejjyb}; Nobuo Fujii {Nobuo Fujii Dblpahxcib}
+New Dual-Input Voltage Controlled Integrator/Differentiator and their Digital Control | Debajyoti Pal {Debajyoti Pal Dblpadxdebg}; Salil Kumar Sanyal {Salil Kumar Sanyal Dblpaixhgga}; Rabindranath Nandi {Rabindranath Nandi Dblphjxgcdj}
+Fully Balanced Second Order Active Filter Circuits Having Few Op-amps | David H. Horrocks {David H. Horrocks Dblpdhxfbia}
+A Method for Dynamic Range Maximization for a Class of Integrated Active-RC Filters | Nicholas G. Maratos {Nicholas G. Maratos Dblpbixbaij}; G. T. Ioannidis {G. T. Ioannidis Dblpefxebhi}
+Computation of Filters Derived from Lowpass Prototypes through Rational Transformations | Jean Le Bihan {Jean Le Bihan Dblpgjxgiia}; François Ropars {François Ropars Dblpdbxfjc}
+The Continuous-Time VHF Lowpass Filter Design Using Finite-Gain Current and Voltage Amplifiers and Special Q-Enhancement Circuit | Chung-Yu Wu {Chung-Yu Wu Dblpahxbaba}; Heng-Shou Hsu {Heng-Shou Hsu Dblpgdxbijc}
+Mixed-Mode Continuous-Time Video Acquisition Filters | Kamran Azadet {Kamran Azadet Dblphbxbfid}; J. Porte {J. Porte Dblphjxgdcj}; F. Yang {F. Yang Dblpfgxdahj}; J. E. D. Hurwitz {J. E. D. Hurwitz Dblpcexefjh}
+On the search for a "universal" active element | Alfonso Carlosena {Alfonso Carlosena Dblpiaxeggf}; Rafael Cabeza {Rafael Cabeza Dblpifxbacd}; Luis Serrano {Luis Serrano Dblpgdxceeh}
+Low Output Conductance Composite Mosfets for high Frequency Analog Design | Carlos Galup-Montoro {Carlos Galup-Montoro Dblpccxgeii}; Márcio C. Schneider {Márcio C. Schneider Dblpijxdehb}; Itamar J. B. Loss {Itamar J. B. Loss Dblphdxbaae}
+Analogue Active Filters with Two-Tone Large-Signal Excitation | P. Bowron {P. Bowron Dblphhxcada}; A. A. Muhieddine {A. A. Muhieddine Dblpihxdffc}
+Recursive Allpass Filter Design using Least-Squares Techniques | S. Sunder {S. Sunder Dblpgbxecji}; V. Ramachandran {V. Ramachandran Dblpfjxfhiayb}
